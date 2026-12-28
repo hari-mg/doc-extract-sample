@@ -6,7 +6,7 @@ What the code must offer:
       check key, and prints one line. Exit 0: fine, or not read only because another check is under way. Exit 1: what is
       wrong, a day that is paused included.
       main(env, argv) -> the exit code. Settings: CHECK_KEY, DEMO_URL; the flag --fail-on-purpose
-  .github/workflows/daily-check.yml: runs it, by hand only until the deploy
+  .github/workflows/daily-check.yml: runs it once a day, and by hand
 """
 import contextlib
 import http.server
@@ -428,15 +428,15 @@ class TheWorkflow(unittest.TestCase):
         self.text = WORKFLOW.read_text(encoding="utf-8")
         self.live = "\n".join(line for line in self.text.splitlines() if not line.lstrip().startswith("#"))
 
-    def test_by_hand_only_until_the_deploy(self):
+    def test_it_runs_on_its_schedule_and_by_hand_and_on_nothing_else(self):
         self.assertIn("workflow_dispatch:", self.live)
-        for trigger in ("schedule:", "cron:", "push:", "pull_request"):
+        for trigger in ("push:", "pull_request"):
             self.assertNotIn(trigger, self.live)
 
-    def test_the_daily_time_is_written_down_at_an_odd_minute(self):
-        (minute, hour), = re.findall(r"^\s*#\s*- cron: '(\d+) (\d+) \* \* \*'$", self.text, re.M)
+    def test_it_runs_once_a_day_at_an_odd_minute(self):
+        (minute, hour), = re.findall(r"^\s*- cron: '(\d+) (\d+) \* \* \*'$", self.live, re.M)
         self.assertEqual((int(minute) % 2, int(hour)), (1, 0))  # soon after the day's allowance starts again
-        self.assertRegex(self.text, r"(?m)^  # schedule:$")  # uncommenting the two lines puts it under `on`
+        self.assertRegex(self.live, r"(?m)^  schedule:\n    - cron:")
 
     def test_it_runs_the_script_with_the_key_from_the_secrets(self):
         self.assertIn("python3 -B deploy/daily_check.py", self.live)

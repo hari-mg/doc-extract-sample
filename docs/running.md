@@ -15,7 +15,7 @@
 | Secrets | Environment variables | Secret Manager (Google), used by the demo | Your host's secret store, handing them to the container as variables |
 | Robot check | Turnstile (Cloudflare) | A Cloudflare account, any host | Keep it, or change `doc_extract/live.py` and `web/app.js` |
 | Forwarder, `edge/worker.js`, `wrangler.jsonc` | Keeps out countries Anthropic does not serve | Cloudflare | Your own reverse proxy |
-| Daily check, `deploy/daily_check.py` | Reads one fixed page live; a failure emails the owner. Switched off | GitHub Actions | Any scheduler that reports a failed run. Set `DEMO_URL` and `CHECK_KEY` |
+| Daily check, `deploy/daily_check.py` | Reads one fixed page live; a failure emails the owner. Runs once a day | GitHub Actions | Any scheduler that reports a failed run. Set `DEMO_URL` and `CHECK_KEY` |
 
 `deploy/store_cloudflare_key.sh` is for Google's secret store only. `wrangler.jsonc` holds a Cloudflare account ID and a domain: put yours there.
 
