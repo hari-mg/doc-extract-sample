@@ -130,8 +130,8 @@ Files given together are read as one loan file and compared with each other. A f
 | --- | --- | --- |
 | `claude-code` | the `claude` command, signed in to a claude.ai plan | Yes, it made the figures above. **Made-up documents only**: it also sends the signed-in email address |
 | `openai-compatible` | `OPENAI_BASE_URL`, and `OPENAI_API_KEY` if the service wants one | A local Ollama only. OpenAI and Azure not tried |
-| `anthropic` | `ANTHROPIC_API_KEY` | No, recorded replies only |
-| `workers-ai` | `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_API_TOKEN` | Only in a small trial |
+| `anthropic` | `ANTHROPIC_API_KEY` | Yes, as the live demo's second reader |
+| `workers-ai` | `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_API_TOKEN` | Yes, as the live demo's first reader |
 
 To measure it on your files, write the right answers in a `labels.json` file, then:
 

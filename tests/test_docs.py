@@ -296,7 +296,8 @@ class TheScreenPromisesWhatIsBuilt(unittest.TestCase):
         (said,) = re.findall(r"<h2>On your own systems</h2><p>(.*?)</p>", screen)
         self.assertEqual(said, "A command-line tool reads your own files, and is designed to run on a laptop, Google "
                                "Cloud, AWS or Azure. You choose the two AI models: Claude, OpenAI, Azure, or models on "
-                               "your own machine, so documents need not leave it.")
+                               "your own machine, so documents need not leave it. OpenAI and Azure have not been tried "
+                               "yet.")
 
 
 class NoLicence(unittest.TestCase):
