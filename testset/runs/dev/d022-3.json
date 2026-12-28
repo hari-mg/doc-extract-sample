@@ -1,0 +1,156 @@
+{
+ "id": "d022",
+ "run": 3,
+ "read_at": "2026-12-25T15:54:29+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 8.0,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "ac5a0d5dc9adea49108e2ef361c4069100e54cdae6b9edb7b3390017d41c4b7b"
+ },
+ "found": {
+  "type": "application_form",
+  "problem": null,
+  "first": {
+   "values": {
+    "business_name": {
+     "value": "Barrowquay Bakery",
+     "words": "Barrowquay Bakery",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Jovan Duskell",
+     "words": "Jovan Duskell",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-10-24",
+     "words": "October 24, 2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "66000",
+     "words": "$66,000",
+     "page": 1
+    },
+    "term_months": {
+     "value": "36",
+     "words": "36",
+     "page": 1
+    },
+    "purpose": {
+     "value": "Vehicle",
+     "words": "Vehicle",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "406000",
+     "words": "$406,000",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "325",
+     "words": "$325",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "104500",
+     "words": "$104,500",
+     "page": 1
+    },
+    "signed": {
+     "value": "yes",
+     "words": "SIGNATURE OF APPLICANT",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "business_name": {
+     "value": "Barrowquay Bakery",
+     "words": "Barrowquay Bakery",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Jovan Duskell",
+     "words": "Jovan Duskell",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-10-24",
+     "words": "October 24, 2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "66000.00",
+     "words": "$66,000",
+     "page": 1
+    },
+    "term_months": {
+     "value": "36",
+     "words": "36",
+     "page": 1
+    },
+    "purpose": {
+     "value": "Vehicle",
+     "words": "Vehicle",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "406000.00",
+     "words": "$406,000",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "325.00",
+     "words": "$325",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "104500.00",
+     "words": "$104,500",
+     "page": 1
+    },
+    "signed": {
+     "value": "yes",
+     "words": null,
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5578,
+     "outputTokens": 373
+    },
+    "error": null,
+    "latencyMs": 3862,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5675,
+     "outputTokens": 1769
+    },
+    "error": null,
+    "latencyMs": 7993,
+    "detail": null
+   }
+  ]
+ }
+}

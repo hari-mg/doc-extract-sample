@@ -1,0 +1,156 @@
+{
+ "id": "d027",
+ "run": 2,
+ "read_at": "2026-12-25T15:58:28+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 10.0,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "69f162866f6961f24d819fdaf6e0dcb6c77c655ff6165b0c2ecc29b4c53ed8a9"
+ },
+ "found": {
+  "type": "application_form",
+  "problem": null,
+  "first": {
+   "values": {
+    "business_name": {
+     "value": "Kettlewisp Auto Repair",
+     "words": "Kettlewisp Auto Repair",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Wilhelmina Oyelaran-Brackenquist",
+     "words": "Wilhelmina Oyelaran-Brackenquist",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-10-09",
+     "words": "10/09/2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "58000",
+     "words": "58,000",
+     "page": 1
+    },
+    "term_months": {
+     "value": "30",
+     "words": "30",
+     "page": 1
+    },
+    "purpose": {
+     "value": null,
+     "words": null,
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "357000",
+     "words": "357,000",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "4525",
+     "words": "4,525",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "34000",
+     "words": "34,000",
+     "page": 1
+    },
+    "signed": {
+     "value": "no",
+     "words": "Signed",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "business_name": {
+     "value": "Kettlewisp Auto Repair",
+     "words": "Kettlewisp Auto Repair",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Wilhelmina Oyelaran-Brackenquist",
+     "words": "Wilhelmina Oyelaran-Brackenquist",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-10-09",
+     "words": "10/09/2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "58000.00",
+     "words": "58,000",
+     "page": 1
+    },
+    "term_months": {
+     "value": "30",
+     "words": "30",
+     "page": 1
+    },
+    "purpose": {
+     "value": "Fitting out premises",
+     "words": "Fitting out premises",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "357000.00",
+     "words": "357,000",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "4525.00",
+     "words": "4,525",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "34000.00",
+     "words": "34,000",
+     "page": 1
+    },
+    "signed": {
+     "value": "no",
+     "words": "Signed",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5578,
+     "outputTokens": 581
+    },
+    "error": null,
+    "latencyMs": 5129,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5675,
+     "outputTokens": 2069
+    },
+    "error": null,
+    "latencyMs": 9951,
+    "detail": null
+   }
+  ]
+ }
+}

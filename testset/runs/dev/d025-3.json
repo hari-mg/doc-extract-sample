@@ -1,0 +1,1162 @@
+{
+ "id": "d025",
+ "run": 3,
+ "read_at": "2026-12-25T15:57:08+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 22.8,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "18ecef46c5532272d22fc41f09b983f4b637acff3f7073ff3f1d5106851171e0"
+ },
+ "found": {
+  "type": "bank_statement",
+  "problem": null,
+  "first": {
+   "values": {
+    "bank": {
+     "value": "Tarnwhistle Credit Union",
+     "words": "Tarnwhistle Credit Union",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+     "words": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "1315",
+     "words": "1315",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-07-01",
+     "words": "Jul 1, 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-07-31",
+     "words": "Jul 31, 2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "4311.96",
+     "words": "$4,311.96",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "7787.75",
+     "words": "$7,787.75",
+     "page": 2
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-07-01",
+      "words": "Jul 1, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Monthly service fee",
+      "words": "Monthly service fee",
+      "page": 1
+     },
+     "amount": {
+      "value": "-37.12",
+      "words": "$37.12",
+      "page": 1
+     },
+     "balance": {
+      "value": "4274.84",
+      "words": "$4,274.84",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-03",
+      "words": "Jul 3, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "2047.72",
+      "words": "$2,047.72",
+      "page": 1
+     },
+     "balance": {
+      "value": "6322.56",
+      "words": "$6,322.56",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-03",
+      "words": "Jul 3, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "3331.41",
+      "words": "$3,331.41",
+      "page": 1
+     },
+     "balance": {
+      "value": "9653.97",
+      "words": "$9,653.97",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-03",
+      "words": "Jul 3, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-2085.67",
+      "words": "$2,085.67",
+      "page": 1
+     },
+     "balance": {
+      "value": "7568.30",
+      "words": "$7,568.30",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-04",
+      "words": "Jul 4, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Check no. 1349",
+      "words": "Check no. 1349",
+      "page": 1
+     },
+     "amount": {
+      "value": "-604.81",
+      "words": "$604.81",
+      "page": 1
+     },
+     "balance": {
+      "value": "6963.49",
+      "words": "$6,963.49",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-04",
+      "words": "Jul 4, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 1
+     },
+     "amount": {
+      "value": "-2496.08",
+      "words": "$2,496.08",
+      "page": 1
+     },
+     "balance": {
+      "value": "4467.41",
+      "words": "$4,467.41",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-06",
+      "words": "Jul 6, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-77.27",
+      "words": "$77.27",
+      "page": 1
+     },
+     "balance": {
+      "value": "4390.14",
+      "words": "$4,390.14",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-07",
+      "words": "Jul 7, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "3842.12",
+      "words": "$3,842.12",
+      "page": 1
+     },
+     "balance": {
+      "value": "8232.26",
+      "words": "$8,232.26",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-08",
+      "words": "Jul 8, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Harbourquill Mutual insurance premium",
+      "words": "Harbourquill Mutual insurance premium",
+      "page": 1
+     },
+     "amount": {
+      "value": "-470.70",
+      "words": "$470.70",
+      "page": 1
+     },
+     "balance": {
+      "value": "7761.56",
+      "words": "$7,761.56",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-09",
+      "words": "Jul 9, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-215.72",
+      "words": "$215.72",
+      "page": 1
+     },
+     "balance": {
+      "value": "7545.84",
+      "words": "$7,545.84",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-10",
+      "words": "Jul 10, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-55.10",
+      "words": "$55.10",
+      "page": 1
+     },
+     "balance": {
+      "value": "7490.74",
+      "words": "$7,490.74",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-11",
+      "words": "Jul 11, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Hollowreed Joinery",
+      "words": "ACH credit Hollowreed Joinery",
+      "page": 1
+     },
+     "amount": {
+      "value": "2374.07",
+      "words": "$2,374.07",
+      "page": 1
+     },
+     "balance": {
+      "value": "9864.81",
+      "words": "$9,864.81",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-12",
+      "words": "Jul 12, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-50.10",
+      "words": "$50.10",
+      "page": 1
+     },
+     "balance": {
+      "value": "9814.71",
+      "words": "$9,814.71",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-14",
+      "words": "Jul 14, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Lanternreed Community Hall",
+      "words": "ACH credit Lanternreed Community Hall",
+      "page": 1
+     },
+     "amount": {
+      "value": "631.52",
+      "words": "$631.52",
+      "page": 1
+     },
+     "balance": {
+      "value": "10446.23",
+      "words": "$10,446.23",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-15",
+      "words": "Jul 15, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Bill payment Fernquill Paper and Ink",
+      "words": "Bill payment Fernquill Paper and Ink",
+      "page": 1
+     },
+     "amount": {
+      "value": "-826.88",
+      "words": "$826.88",
+      "page": 1
+     },
+     "balance": {
+      "value": "9619.35",
+      "words": "$9,619.35",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-16",
+      "words": "Jul 16, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1738.52",
+      "words": "$1,738.52",
+      "page": 1
+     },
+     "balance": {
+      "value": "7880.83",
+      "words": "$7,880.83",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-18",
+      "words": "Jul 18, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "1260.91",
+      "words": "$1,260.91",
+      "page": 1
+     },
+     "balance": {
+      "value": "9141.74",
+      "words": "$9,141.74",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-19",
+      "words": "Jul 19, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 1
+     },
+     "amount": {
+      "value": "-2207.96",
+      "words": "$2,207.96",
+      "page": 2
+     },
+     "balance": {
+      "value": "6933.78",
+      "words": "$6,933.78",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-21",
+      "words": "Jul 21, 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 2
+     },
+     "amount": {
+      "value": "-98.26",
+      "words": "$98.26",
+      "page": 2
+     },
+     "balance": {
+      "value": "6835.52",
+      "words": "$6,835.52",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-23",
+      "words": "Jul 23, 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "ACH credit Lanternreed Community Hall",
+      "words": "ACH credit Lanternreed Community Hall",
+      "page": 2
+     },
+     "amount": {
+      "value": "817.19",
+      "words": "$817.19",
+      "page": 2
+     },
+     "balance": {
+      "value": "7652.71",
+      "words": "$7,652.71",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-25",
+      "words": "Jul 25, 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 2
+     },
+     "amount": {
+      "value": "1683.41",
+      "words": "$1,683.41",
+      "page": 2
+     },
+     "balance": {
+      "value": "9336.12",
+      "words": "$9,336.12",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-27",
+      "words": "Jul 27, 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Payment received Plumthatch Grocery inv 169",
+      "words": "Payment received Plumthatch Grocery inv 169",
+      "page": 2
+     },
+     "amount": {
+      "value": "629.81",
+      "words": "$629.81",
+      "page": 2
+     },
+     "balance": {
+      "value": "9965.93",
+      "words": "$9,965.93",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-28",
+      "words": "Jul 28, 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 2
+     },
+     "amount": {
+      "value": "-2178.18",
+      "words": "$2,178.18",
+      "page": 2
+     },
+     "balance": {
+      "value": "7787.75",
+      "words": "$7,787.75",
+      "page": 2
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "bank": {
+     "value": "Tarnwhistle Credit Union",
+     "words": "Tarnwhistle Credit Union",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+     "words": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "1315",
+     "words": "Account number ending 1315",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-07-01",
+     "words": "From Jul 1, 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-07-31",
+     "words": "Through Jul 31, 2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "4311.96",
+     "words": "Balance brought forward: $4,311.96",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "7787.75",
+     "words": "$7,787.75",
+     "page": 2
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-07-01",
+      "words": "Jul 1, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Monthly service fee",
+      "words": "Monthly service fee",
+      "page": 1
+     },
+     "amount": {
+      "value": "-37.12",
+      "words": "$37.12",
+      "page": 1
+     },
+     "balance": {
+      "value": "4274.84",
+      "words": "$4,274.84",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-03",
+      "words": "Jul 3, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "2047.72",
+      "words": "$2,047.72",
+      "page": 1
+     },
+     "balance": {
+      "value": "6322.56",
+      "words": "$6,322.56",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-03",
+      "words": "Jul 3, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "3331.41",
+      "words": "$3,331.41",
+      "page": 1
+     },
+     "balance": {
+      "value": "9653.97",
+      "words": "$9,653.97",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-03",
+      "words": "Jul 3, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-2085.67",
+      "words": "$2,085.67",
+      "page": 1
+     },
+     "balance": {
+      "value": "7568.30",
+      "words": "$7,568.30",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-04",
+      "words": "Jul 4, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Check no. 1349",
+      "words": "Check no. 1349",
+      "page": 1
+     },
+     "amount": {
+      "value": "-604.81",
+      "words": "$604.81",
+      "page": 1
+     },
+     "balance": {
+      "value": "6963.49",
+      "words": "$6,963.49",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-04",
+      "words": "Jul 4, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 1
+     },
+     "amount": {
+      "value": "-2496.08",
+      "words": "$2,496.08",
+      "page": 1
+     },
+     "balance": {
+      "value": "4467.41",
+      "words": "$4,467.41",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-06",
+      "words": "Jul 6, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-77.27",
+      "words": "$77.27",
+      "page": 1
+     },
+     "balance": {
+      "value": "4390.14",
+      "words": "$4,390.14",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-07",
+      "words": "Jul 7, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "3842.12",
+      "words": "$3,842.12",
+      "page": 1
+     },
+     "balance": {
+      "value": "8232.26",
+      "words": "$8,232.26",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-08",
+      "words": "Jul 8, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Harbourquill Mutual insurance premium",
+      "words": "Harbourquill Mutual insurance premium",
+      "page": 1
+     },
+     "amount": {
+      "value": "-470.70",
+      "words": "$470.70",
+      "page": 1
+     },
+     "balance": {
+      "value": "7761.56",
+      "words": "$7,761.56",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-09",
+      "words": "Jul 9, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-215.72",
+      "words": "$215.72",
+      "page": 1
+     },
+     "balance": {
+      "value": "7545.84",
+      "words": "$7,545.84",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-10",
+      "words": "Jul 10, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-55.10",
+      "words": "$55.10",
+      "page": 1
+     },
+     "balance": {
+      "value": "7490.74",
+      "words": "$7,490.74",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-11",
+      "words": "Jul 11, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Hollowreed Joinery",
+      "words": "ACH credit Hollowreed Joinery",
+      "page": 1
+     },
+     "amount": {
+      "value": "2374.07",
+      "words": "$2,374.07",
+      "page": 1
+     },
+     "balance": {
+      "value": "9864.81",
+      "words": "$9,864.81",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-12",
+      "words": "Jul 12, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-50.10",
+      "words": "$50.10",
+      "page": 1
+     },
+     "balance": {
+      "value": "9814.71",
+      "words": "$9,814.71",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-14",
+      "words": "Jul 14, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Lanternreed Community Hall",
+      "words": "ACH credit Lanternreed Community Hall",
+      "page": 1
+     },
+     "amount": {
+      "value": "631.52",
+      "words": "$631.52",
+      "page": 1
+     },
+     "balance": {
+      "value": "10446.23",
+      "words": "$10,446.23",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-15",
+      "words": "Jul 15, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Bill payment Fernquill Paper and Ink",
+      "words": "Bill payment Fernquill Paper and Ink",
+      "page": 1
+     },
+     "amount": {
+      "value": "-826.88",
+      "words": "$826.88",
+      "page": 1
+     },
+     "balance": {
+      "value": "9619.35",
+      "words": "$9,619.35",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-16",
+      "words": "Jul 16, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1738.52",
+      "words": "$1,738.52",
+      "page": 1
+     },
+     "balance": {
+      "value": "7880.83",
+      "words": "$7,880.83",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-18",
+      "words": "Jul 18, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "1260.91",
+      "words": "$1,260.91",
+      "page": 1
+     },
+     "balance": {
+      "value": "9141.74",
+      "words": "$9,141.74",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-19",
+      "words": "Jul 19, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 1
+     },
+     "amount": {
+      "value": null,
+      "words": null,
+      "page": 1
+     },
+     "balance": {
+      "value": null,
+      "words": null,
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": null,
+      "words": null,
+      "page": 2
+     },
+     "description": {
+      "value": null,
+      "words": null,
+      "page": 2
+     },
+     "amount": {
+      "value": "-2207.96",
+      "words": "$2,207.96",
+      "page": 2
+     },
+     "balance": {
+      "value": "6933.78",
+      "words": "$6,933.78",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-21",
+      "words": "Jul 21, 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 2
+     },
+     "amount": {
+      "value": "-98.26",
+      "words": "$98.26",
+      "page": 2
+     },
+     "balance": {
+      "value": "6835.52",
+      "words": "$6,835.52",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-23",
+      "words": "Jul 23, 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "ACH credit Lanternreed Community Hall",
+      "words": "ACH credit Lanternreed Community Hall",
+      "page": 2
+     },
+     "amount": {
+      "value": "817.19",
+      "words": "$817.19",
+      "page": 2
+     },
+     "balance": {
+      "value": "7652.71",
+      "words": "$7,652.71",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-25",
+      "words": "Jul 25, 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 2
+     },
+     "amount": {
+      "value": "1683.41",
+      "words": "$1,683.41",
+      "page": 2
+     },
+     "balance": {
+      "value": "9336.12",
+      "words": "$9,336.12",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-27",
+      "words": "Jul 27, 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Payment received Plumthatch Grocery inv 169",
+      "words": "Payment received Plumthatch Grocery inv 169",
+      "page": 2
+     },
+     "amount": {
+      "value": "629.81",
+      "words": "$629.81",
+      "page": 2
+     },
+     "balance": {
+      "value": "9965.93",
+      "words": "$9,965.93",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-07-28",
+      "words": "Jul 28, 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 2
+     },
+     "amount": {
+      "value": "-2178.18",
+      "words": "$2,178.18",
+      "page": 2
+     },
+     "balance": {
+      "value": "7787.75",
+      "words": "$7,787.75",
+      "page": 2
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 9325,
+     "outputTokens": 3390
+    },
+    "error": null,
+    "latencyMs": 17334,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 9423,
+     "outputTokens": 6812
+    },
+    "error": null,
+    "latencyMs": 22813,
+    "detail": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "id": "h010",
+ "run": 2,
+ "read_at": "2026-12-25T16:08:36+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 6.4,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "0727a5119656030d64db8ce087a6ac043a37a8b6913c558cdc6cb5abce751ef1"
+ },
+ "found": {
+  "type": "payslip",
+  "problem": null,
+  "first": {
+   "values": {
+    "employer": {
+     "value": "Pennywether Café",
+     "words": "Pennywether Café",
+     "page": 1
+    },
+    "employee": {
+     "value": "Lucan Bellwether-Ashby",
+     "words": "Lucan Bellwether-Ashby",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-09-30",
+     "words": "Sep 30, 2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-09-01",
+     "words": "Sep 1, 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-09-30",
+     "words": "Sep 30, 2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "5580.00",
+     "words": "5,580.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "1642.63",
+     "words": "1,642.63",
+     "page": 1
+    },
+    "net_pay": {
+     "value": null,
+     "words": null,
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "employer": {
+     "value": "Pennywether Café",
+     "words": "Pennywether Café",
+     "page": 1
+    },
+    "employee": {
+     "value": "Lucan Bellwether-Ashby",
+     "words": "Lucan Bellwether-Ashby",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-09-30",
+     "words": "CHECK DATE: Sep 30, 2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-09-01",
+     "words": "PERIOD BEGINNING: Sep 1, 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-09-30",
+     "words": "PERIOD ENDING: Sep 30, 2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "5580.00",
+     "words": "5,580.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "1642.63",
+     "words": "1,642.63",
+     "page": 1
+    },
+    "net_pay": {
+     "value": null,
+     "words": null,
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5648,
+     "outputTokens": 340
+    },
+    "error": null,
+    "latencyMs": 3685,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5746,
+     "outputTokens": 1489
+    },
+    "error": null,
+    "latencyMs": 6369,
+    "detail": null
+   }
+  ]
+ }
+}

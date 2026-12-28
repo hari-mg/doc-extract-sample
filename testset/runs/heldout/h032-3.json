@@ -1,0 +1,156 @@
+{
+ "id": "h032",
+ "run": 3,
+ "read_at": "2026-12-25T16:18:22+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 6.3,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "e53505abb0ed739025f6db2134b2f1e9bbce57d16015594235d2002d34ed0491"
+ },
+ "found": {
+  "type": "application_form",
+  "problem": null,
+  "first": {
+   "values": {
+    "business_name": {
+     "value": "Nettlespar Florists",
+     "words": "Nettlespar Florists",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Ilse Varnholt",
+     "words": "Ilse Varnholt",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-11-20",
+     "words": "11/20/2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "99500",
+     "words": "99,500",
+     "page": 1
+    },
+    "term_months": {
+     "value": "36",
+     "words": "36",
+     "page": 1
+    },
+    "purpose": {
+     "value": "Buying stock",
+     "words": "Buying stock",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "896000",
+     "words": "896,000",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "2300",
+     "words": "2,300",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "77500",
+     "words": "77,500",
+     "page": 1
+    },
+    "signed": {
+     "value": "no",
+     "words": "Signed",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "business_name": {
+     "value": "Nettlespar Florists",
+     "words": "Nettlespar Florists",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Ilse Varnholt",
+     "words": "Ilse Varnholt",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-11-20",
+     "words": "11/20/2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "99500",
+     "words": "99,500",
+     "page": 1
+    },
+    "term_months": {
+     "value": "36",
+     "words": "36",
+     "page": 1
+    },
+    "purpose": {
+     "value": "Buying stock",
+     "words": "Buying stock",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "896000",
+     "words": "896,000",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "2300",
+     "words": "2,300",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "77500",
+     "words": "77,500",
+     "page": 1
+    },
+    "signed": {
+     "value": "no",
+     "words": "",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 4590,
+     "outputTokens": 358
+    },
+    "error": null,
+    "latencyMs": 3644,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 4684,
+     "outputTokens": 1312
+    },
+    "error": null,
+    "latencyMs": 6279,
+    "detail": null
+   }
+  ]
+ }
+}

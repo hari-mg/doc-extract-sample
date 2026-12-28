@@ -1,0 +1,4 @@
+{
+ "corrections": [],
+ "changed_since": "One date rule was changed after the published run: it had swapped the day and month of a date both readings had right. The value had still gone to a person. Counted again with the new rule, the same readings give 493 of 495. The figures here are as measured, before the change."
+}

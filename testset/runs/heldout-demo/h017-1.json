@@ -1,0 +1,136 @@
+{
+ "id": "h017",
+ "run": 1,
+ "read_at": "2026-12-28T06:07:21+00:00",
+ "readers": [
+  "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 5.7,
+ "made_with": {
+  "code": "a99d33d3d471434b42518477f1c8c74ed3934da9102b76724a3ae747515e424d",
+  "file": "da782091378ba9b3727fff7c4811ff8d6e2eafc836c7a10c9d283eefc64297c2"
+ },
+ "found": {
+  "type": "payslip",
+  "problem": null,
+  "first": {
+   "values": {
+    "employer": {
+     "value": "Dimblestitch Alterations",
+     "words": "Dimblestitch Alterations",
+     "page": 1
+    },
+    "employee": {
+     "value": "Corwin Ashplume",
+     "words": "Corwin Ashplume",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-11-25",
+     "words": "11/25/2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-11-01",
+     "words": "11/01/2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-11-30",
+     "words": "11/30/2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "4000.0",
+     "words": "4,000.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "1248.0",
+     "words": "1,248.00",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "2752.0",
+     "words": "$2,752.00",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "employer": {
+     "value": "Dimblestitch Alterations",
+     "words": "Dimblestitch Alterations",
+     "page": 1
+    },
+    "employee": {
+     "value": "Corwin Ashplume",
+     "words": "Corwin Ashplume",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-11-25",
+     "words": "11/25/2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-11-01",
+     "words": "11/01/2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-11-30",
+     "words": "11/30/2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "4000.00",
+     "words": "4,000.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "1248.00",
+     "words": "1,248.00",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "2752.00",
+     "words": "$2,752.00",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "usage": {
+     "inputTokens": 1159,
+     "outputTokens": 317
+    },
+    "error": null,
+    "latencyMs": 5688,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5676,
+     "outputTokens": 962
+    },
+    "error": null,
+    "latencyMs": 5256,
+    "detail": null
+   }
+  ]
+ }
+}

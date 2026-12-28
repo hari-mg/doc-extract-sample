@@ -1,0 +1,55 @@
+# Starting values (judgment), to be set again from the development documents.
+[checks]
+file_tolerance = 0.05     # how far a figure on the form may differ from the same figure elsewhere in the file
+spot_check_one_in = 20    # about 1 in this many Sure values goes to a person at random; 0 turns it off
+date_order = ""           # how your documents write 03/04: "day first" or "month first"; unset, a person decides
+
+[pages]
+max_bytes = 10_000_000
+max_pages = 20
+max_pixels = 60_000_000   # of a photo or scan, before it is opened
+max_memory = 2_000_000_000 # bytes, for opening one file; works on Linux only
+max_seconds = 60          # for one whole file
+long_side = 2000          # dots on the longer side of a page's picture
+least_size = 3            # text smaller than this, in points, counts as hidden
+least_contrast = 40       # out of 255: text less lighter or darker than this than what is behind it counts as hidden
+least_sharp = 0.45        # these five send a scan's values to a person; below it, 8 and 6 start to look alike
+least_light = 0.55
+least_print = 0.25        # how much darker the print is than its paper, as a part of the paper's own lightness
+least_dots = 1000         # along the longer side of a scan, before it is enlarged; an A4 page at about 85 dots an inch
+most_tilt = 4             # degrees
+
+[model]
+second_reading = "all"     # "all" documents, "scans" only (a document with a scanned page), or "off"
+max_output_tokens = 16000  # for one reading; the live demo sets its own, lower
+timeout_seconds = 180      # for one call; the live demo sets its own, under [live]
+retries = 1
+
+[live]                     # a page read live under Try a hard page (SPEC sections 7 and 9)
+visitor_per_day = 3
+block_per_day = 15          # all of one IPv6 /48 together (a business's block); without it one holder could use the whole day
+readings_per_day = 75
+neurons_per_day = 1500     # of the 10,000 a day that all the demos on the Cloudflare account share
+check_neurons = 240        # of those, kept for the daily check; never less than one reading's full set-aside
+release_after_seconds = 300
+max_output_tokens = 2500   # for one reading. These two are starting figures (judgment), to be set from a measured call
+input_tokens_most = 4000   # a page's picture and the question, taken high
+timeout_seconds = 30       # for one call: gemma-4 has taken 19
+retry_within_seconds = 10  # a second try only if the first ended this soon: 5 s of Cloud Run's 60 stay spare
+retries = 1
+# A paid second reader (Claude Haiku 5.5). 34 of 180 one-page readings in the accuracy runs were over 2,500.
+paid_max_output_tokens = 8000
+paid_input_tokens_most = 8000  # about 5,800 a page through Claude Code, taken high
+paid_usd_per_day_most = 1.0    # the server will not start on Cloud Run if a full day of readings could cost more
+origins = ["https://doc-extract.hariharanmohan.com"]
+
+[live.neurons_per_million] # developers.cloudflare.com/workers-ai/platform/pricing/ (changed 2026-12-23), read 2026-12-26
+"@cf/google/gemma-4-26b-a4b-it" = { input = 9091, output = 27273 }
+
+[webhook]
+timeout_seconds = 20      # for one try
+waits_seconds = [5, 30]   # before the second and third try; after the last, the hand-over has failed
+
+[report.usd_per_million]  # list prices, platform.claude.com/docs/en/about-claude/pricing, read 2026-12-25
+"claude-sonnet-5-6" = { input = 2.0, output = 10.0 }
+"claude-haiku-5-5" = { input = 0.1, output = 0.5 }  # for a prompt of up to 100,000 tokens

@@ -1,0 +1,156 @@
+{
+ "id": "h036",
+ "run": 3,
+ "read_at": "2026-12-25T16:21:02+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 9.2,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "fa7af9e16392b12654d8e386ae9d74887eb07753148953f8a7cec4283856adf3"
+ },
+ "found": {
+  "type": "application_form",
+  "problem": null,
+  "first": {
+   "values": {
+    "business_name": {
+     "value": "Hollowreed Joinery",
+     "words": "Hollowreed Joinery",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Corwin Ashplume",
+     "words": "Corwin Ashplume",
+     "page": 1
+    },
+    "date": {
+     "value": null,
+     "words": "11-08-2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "82500.00",
+     "words": "82,500.00",
+     "page": 1
+    },
+    "term_months": {
+     "value": "36",
+     "words": "36",
+     "page": 1
+    },
+    "purpose": {
+     "value": null,
+     "words": "X",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "538500.00",
+     "words": "538,500.00",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "875.00",
+     "words": "875.00",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "68500.00",
+     "words": "68,500.00",
+     "page": 1
+    },
+    "signed": {
+     "value": "yes",
+     "words": "Sign here to confirm your answers are true",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "business_name": {
+     "value": "Hollowreed Joinery",
+     "words": "Hollowreed Joinery",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Corwin Ashplume",
+     "words": "Corwin Ashplume",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-11-08",
+     "words": "11-08-2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "82500.00",
+     "words": "82,500.00",
+     "page": 1
+    },
+    "term_months": {
+     "value": "36",
+     "words": "36",
+     "page": 1
+    },
+    "purpose": {
+     "value": null,
+     "words": null,
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "538500.00",
+     "words": "538,500.00",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "875.00",
+     "words": "875.00",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "68500.00",
+     "words": "68,500.00",
+     "page": 1
+    },
+    "signed": {
+     "value": "yes",
+     "words": null,
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5577,
+     "outputTokens": 768
+    },
+    "error": null,
+    "latencyMs": 6381,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5675,
+     "outputTokens": 1764
+    },
+    "error": null,
+    "latencyMs": 9189,
+    "detail": null
+   }
+  ]
+ }
+}

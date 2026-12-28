@@ -1,0 +1,136 @@
+{
+ "id": "h054",
+ "run": 1,
+ "read_at": "2026-12-28T06:24:51+00:00",
+ "readers": [
+  "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 19.6,
+ "made_with": {
+  "code": "a99d33d3d471434b42518477f1c8c74ed3934da9102b76724a3ae747515e424d",
+  "file": "c39e4d8565089b708c7ca95fa764300add9b6efcf5b19eaa72dc37f8f9b9527b"
+ },
+ "found": {
+  "type": "payslip",
+  "problem": null,
+  "first": {
+   "values": {
+    "employer": {
+     "value": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "words": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "page": 1
+    },
+    "employee": {
+     "value": "Piran Marlowick",
+     "words": "Piran Marlowick",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-06-25",
+     "words": "Jun 25, 2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-06-01",
+     "words": "Jun 1, 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-06-30",
+     "words": "Jun 30, 2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "5690.0",
+     "words": "5,690.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "1625.31",
+     "words": "1,625.31",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "4114.69",
+     "words": "4,114.69",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "employer": {
+     "value": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "words": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "page": 1
+    },
+    "employee": {
+     "value": "Piran Marlowick",
+     "words": "Piran Marlowick",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-06-25",
+     "words": "CHECK DATE: Jun 25, 2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-06-01",
+     "words": "PERIOD BEGINNING: Jun 1, 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-06-30",
+     "words": "PERIOD ENDING: Jun 30, 2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "5690.00",
+     "words": "5,690.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "1625.31",
+     "words": "1,625.31",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "4114.69",
+     "words": "4,114.69",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "usage": {
+     "inputTokens": 1158,
+     "outputTokens": 330
+    },
+    "error": null,
+    "latencyMs": 19575,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5675,
+     "outputTokens": 2056
+    },
+    "error": null,
+    "latencyMs": 8481,
+    "detail": null
+   }
+  ]
+ }
+}

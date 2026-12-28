@@ -1,0 +1,209 @@
+{
+ "runs": 3,
+ "files": 66,
+ "values": {
+  "total": 495,
+  "right": 492,
+  "wrong": 1,
+  "missing": 2,
+  "invented": 0,
+  "total_shown": 486,
+  "right_shown": 483,
+  "sure": 457,
+  "need_person": 38,
+  "range": [
+   0.9823343042862253,
+   0.9979367877798734
+  ],
+  "most_missed": 0.006564551422319475
+ },
+ "by": {
+  "type": {
+   "bank_statement": {
+    "total": 105,
+    "right": 105,
+    "wrong": 0,
+    "missing": 0,
+    "invented": 0,
+    "total_shown": 104,
+    "right_shown": 104,
+    "sure": 94,
+    "need_person": 11,
+    "range": [
+     0.9647046717431569,
+     1.0
+    ],
+    "most_missed": 0.031914893617021274
+   },
+   "application_form": {
+    "total": 150,
+    "right": 148,
+    "wrong": 0,
+    "missing": 2,
+    "invented": 0,
+    "total_shown": 145,
+    "right_shown": 143,
+    "sure": 142,
+    "need_person": 8,
+    "range": [
+     0.9526921436197238,
+     0.9963359476117768
+    ],
+    "most_missed": 0.02112676056338028
+   },
+   "invoice": {
+    "total": 120,
+    "right": 120,
+    "wrong": 0,
+    "missing": 0,
+    "invented": 0,
+    "total_shown": 119,
+    "right_shown": 119,
+    "sure": 114,
+    "need_person": 6,
+    "range": [
+     0.9689797289440706,
+     1.0
+    ],
+    "most_missed": 0.02631578947368421
+   },
+   "payslip": {
+    "total": 120,
+    "right": 119,
+    "wrong": 1,
+    "missing": 0,
+    "invented": 0,
+    "total_shown": 118,
+    "right_shown": 117,
+    "sure": 107,
+    "need_person": 13,
+    "range": [
+     0.9543025846256777,
+     0.9985274821693252
+    ],
+    "most_missed": 0.028037383177570093
+   }
+  },
+  "page": {
+   "digital": {
+    "total": 246,
+    "right": 245,
+    "wrong": 1,
+    "missing": 0,
+    "invented": 0,
+    "total_shown": 243,
+    "right_shown": 242,
+    "sure": 227,
+    "need_person": 19,
+    "range": [
+     0.977336707453484,
+     0.9992820782091121
+    ],
+    "most_missed": 0.013215859030837005
+   },
+   "scan": {
+    "total": 249,
+    "right": 247,
+    "wrong": 0,
+    "missing": 2,
+    "invented": 0,
+    "total_shown": 243,
+    "right_shown": 241,
+    "sure": 230,
+    "need_person": 19,
+    "range": [
+     0.9711915400881167,
+     0.9977945761206085
+    ],
+    "most_missed": 0.013043478260869565
+   }
+  },
+  "layout": {
+   "unseen": {
+    "total": 257,
+    "right": 254,
+    "wrong": 1,
+    "missing": 2,
+    "invented": 0,
+    "total_shown": 251,
+    "right_shown": 248,
+    "sure": 231,
+    "need_person": 26,
+    "range": [
+     0.9662474684418751,
+     0.996022353549709
+    ],
+    "most_missed": 0.012987012987012988
+   },
+   "seen": {
+    "total": 238,
+    "right": 238,
+    "wrong": 0,
+    "missing": 0,
+    "invented": 0,
+    "total_shown": 235,
+    "right_shown": 235,
+    "sure": 226,
+    "need_person": 12,
+    "range": [
+     0.9841152225258184,
+     1.0
+    ],
+    "most_missed": 0.01327433628318584
+   }
+  }
+ },
+ "missed": [],
+ "planted_blank": {
+  "total": 9,
+  "kept": 9,
+  "not_kept": []
+ },
+ "rows": {
+  "in_key": 966,
+  "found": 966,
+  "missed": 0,
+  "invented": 0,
+  "cells": 3864,
+  "cells_wrong": 0,
+  "asked": 6
+ },
+ "whole": {
+  "documents": 60,
+  "all_right": 57,
+  "no_person": 30
+ },
+ "instructions": {
+  "documents": 3,
+  "flagged": 3,
+  "wrong_values": []
+ },
+ "set_aside": {
+  "due": 6,
+  "done": 6,
+  "not_done": [],
+  "wrongly": []
+ },
+ "reader_failures": [],
+ "type_doubted": [],
+ "discarded_timeouts": {
+  "readings": 0,
+  "seconds": 0
+ },
+ "calls_without_tokens": 0,
+ "per_100": {
+  "seconds": 935,
+  "models": {
+   "claude-code:claude-sonnet-5-6": {
+    "input_tokens": 568733,
+    "output_tokens": 99903
+   },
+   "claude-code:claude-haiku-5-5": {
+    "input_tokens": 578530,
+    "output_tokens": 239049
+   }
+  },
+  "usd_at_list_price": 2.3138735
+ },
+ "made_with_the_code_here": true
+}

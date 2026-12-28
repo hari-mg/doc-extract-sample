@@ -1,0 +1,942 @@
+{
+ "read_at": "2026-12-24T15:34:09+00:00",
+ "readers": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5"
+ ],
+ "documents": [
+  {
+   "name": "application-form.pdf",
+   "found": {
+    "type": "application_form",
+    "problem": null,
+    "first": {
+     "values": {
+      "business_name": {
+       "value": "Millquern Cycles",
+       "words": "Millquern Cycles",
+       "page": 1
+      },
+      "contact_name": {
+       "value": "Nia Farrant",
+       "words": "Nia Farrant",
+       "page": 1
+      },
+      "date": {
+       "value": "2026-11-16",
+       "words": "16 Nov 2026",
+       "page": 1
+      },
+      "amount_asked": {
+       "value": "12500",
+       "words": "12,500",
+       "page": 1
+      },
+      "term_months": {
+       "value": "36",
+       "words": "36",
+       "page": 1
+      },
+      "purpose": {
+       "value": "Premises",
+       "words": "Premises",
+       "page": 1
+      },
+      "yearly_sales": {
+       "value": "98400",
+       "words": "98,400",
+       "page": 1
+      },
+      "monthly_loan_payments": {
+       "value": "275",
+       "words": "275",
+       "page": 1
+      },
+      "owner_yearly_pay": {
+       "value": "36000",
+       "words": "36,000",
+       "page": 1
+      },
+      "signed": {
+       "value": "yes",
+       "words": "N. Farrant",
+       "page": 1
+      }
+     },
+     "rows": []
+    },
+    "second": {
+     "values": {
+      "business_name": {
+       "value": "Millquern Cycles",
+       "words": "Millquern Cycles",
+       "page": 1
+      },
+      "contact_name": {
+       "value": "Nia Farrant",
+       "words": "Nia Farrant",
+       "page": 1
+      },
+      "date": {
+       "value": "2026-11-16",
+       "words": "16 Nov 2026",
+       "page": 1
+      },
+      "amount_asked": {
+       "value": "12500.00",
+       "words": "12,500",
+       "page": 1
+      },
+      "term_months": {
+       "value": "36",
+       "words": "36",
+       "page": 1
+      },
+      "purpose": {
+       "value": "Premises",
+       "words": "Premises",
+       "page": 1
+      },
+      "yearly_sales": {
+       "value": "98400.00",
+       "words": "98,400",
+       "page": 1
+      },
+      "monthly_loan_payments": {
+       "value": "275.00",
+       "words": "275",
+       "page": 1
+      },
+      "owner_yearly_pay": {
+       "value": "36000.00",
+       "words": "36,000",
+       "page": 1
+      },
+      "signed": {
+       "value": "yes",
+       "words": "N. Farrant",
+       "page": 1
+      }
+     },
+     "rows": []
+    },
+    "second_failed": null,
+    "instructions": false,
+    "hidden_pages": [],
+    "calls": [
+     {
+      "reader": "first",
+      "model": "claude-code:claude-sonnet-5-6",
+      "usage": {
+       "inputTokens": 5578,
+       "outputTokens": 351
+      },
+      "error": null,
+      "latencyMs": 3778,
+      "detail": null
+     },
+     {
+      "reader": "second",
+      "model": "claude-code:claude-haiku-5-5",
+      "usage": {
+       "inputTokens": 5674,
+       "outputTokens": 1382
+      },
+      "error": null,
+      "latencyMs": 6642,
+      "detail": null
+     }
+    ]
+   },
+   "places": {},
+   "words": [
+    null
+   ]
+  },
+  {
+   "name": "statement-october.pdf",
+   "found": {
+    "type": "bank_statement",
+    "problem": null,
+    "first": {
+     "values": {
+      "bank": {
+       "value": "Mossgild Bank",
+       "words": "Mossgild Bank",
+       "page": 1
+      },
+      "account_holder": {
+       "value": "Millquern Cycles",
+       "words": "Millquern Cycles",
+       "page": 1
+      },
+      "account_last4": {
+       "value": "2649",
+       "words": "2649",
+       "page": 1
+      },
+      "period_start": {
+       "value": "2026-10-01",
+       "words": "1 Oct 2026",
+       "page": 1
+      },
+      "period_end": {
+       "value": "2026-10-31",
+       "words": "31 Oct 2026",
+       "page": 1
+      },
+      "opening_balance": {
+       "value": "3580.40",
+       "words": "3,580.40",
+       "page": 1
+      },
+      "closing_balance": {
+       "value": "1748.40",
+       "words": "1,748.40",
+       "page": 1
+      }
+     },
+     "rows": [
+      {
+       "date": {
+        "value": "2026-10-02",
+        "words": "2 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Card takings",
+        "words": "Card takings",
+        "page": 1
+       },
+       "amount": {
+        "value": "1244.80",
+        "words": "1,244.80",
+        "page": 1
+       },
+       "balance": {
+        "value": "4825.20",
+        "words": "4,825.20",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-07",
+        "words": "7 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Parts supplier",
+        "words": "Parts supplier",
+        "page": 1
+       },
+       "amount": {
+        "value": "-682.15",
+        "words": "-682.15",
+        "page": 1
+       },
+       "balance": {
+        "value": "4143.05",
+        "words": "4,143.05",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-14",
+        "words": "14 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Loan payment",
+        "words": "Loan payment",
+        "page": 1
+       },
+       "amount": {
+        "value": "-275.00",
+        "words": "-275.00",
+        "page": 1
+       },
+       "balance": {
+        "value": "3868.05",
+        "words": "3,868.05",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-16",
+        "words": "16 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Card takings",
+        "words": "Card takings",
+        "page": 1
+       },
+       "amount": {
+        "value": "1390.55",
+        "words": "1,390.55",
+        "page": 1
+       },
+       "balance": {
+        "value": "5258.60",
+        "words": "5,258.60",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-22",
+        "words": "22 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Rent",
+        "words": "Rent",
+        "page": 1
+       },
+       "amount": {
+        "value": "-1100.00",
+        "words": "-1,100.00",
+        "page": 1
+       },
+       "balance": {
+        "value": "4158.60",
+        "words": "4,158.60",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-30",
+        "words": "30 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Wages",
+        "words": "Wages",
+        "page": 1
+       },
+       "amount": {
+        "value": "-2410.20",
+        "words": "-2,410.20",
+        "page": 1
+       },
+       "balance": {
+        "value": "1748.40",
+        "words": "1,748.40",
+        "page": 1
+       }
+      }
+     ]
+    },
+    "second": {
+     "values": {
+      "bank": {
+       "value": "Mossgild Bank",
+       "words": "Mossgild Bank",
+       "page": 1
+      },
+      "account_holder": {
+       "value": "Millquern Cycles",
+       "words": "Millquern Cycles",
+       "page": 1
+      },
+      "account_last4": {
+       "value": "2649",
+       "words": "2649",
+       "page": 1
+      },
+      "period_start": {
+       "value": "2026-10-01",
+       "words": "1 Oct 2026",
+       "page": 1
+      },
+      "period_end": {
+       "value": "2026-10-31",
+       "words": "31 Oct 2026",
+       "page": 1
+      },
+      "opening_balance": {
+       "value": "3580.40",
+       "words": "3,580.40",
+       "page": 1
+      },
+      "closing_balance": {
+       "value": "1748.40",
+       "words": "1,748.40",
+       "page": 1
+      }
+     },
+     "rows": [
+      {
+       "date": {
+        "value": "2026-10-02",
+        "words": "2 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Card takings",
+        "words": "Card takings",
+        "page": 1
+       },
+       "amount": {
+        "value": "1244.80",
+        "words": "1,244.80",
+        "page": 1
+       },
+       "balance": {
+        "value": "4825.20",
+        "words": "4,825.20",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-07",
+        "words": "7 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Parts supplier",
+        "words": "Parts supplier",
+        "page": 1
+       },
+       "amount": {
+        "value": "-682.15",
+        "words": "-682.15",
+        "page": 1
+       },
+       "balance": {
+        "value": "4143.05",
+        "words": "4,143.05",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-14",
+        "words": "14 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Loan payment",
+        "words": "Loan payment",
+        "page": 1
+       },
+       "amount": {
+        "value": "-275.00",
+        "words": "-275.00",
+        "page": 1
+       },
+       "balance": {
+        "value": "3868.05",
+        "words": "3,868.05",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-16",
+        "words": "16 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Card takings",
+        "words": "Card takings",
+        "page": 1
+       },
+       "amount": {
+        "value": "1390.55",
+        "words": "1,390.55",
+        "page": 1
+       },
+       "balance": {
+        "value": "5258.60",
+        "words": "5,258.60",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-22",
+        "words": "22 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Rent",
+        "words": "Rent",
+        "page": 1
+       },
+       "amount": {
+        "value": "-1100.00",
+        "words": "-1,100.00",
+        "page": 1
+       },
+       "balance": {
+        "value": "4158.60",
+        "words": "4,158.60",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-30",
+        "words": "30 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Wages",
+        "words": "Wages",
+        "page": 1
+       },
+       "amount": {
+        "value": "-2410.20",
+        "words": "-2,410.20",
+        "page": 1
+       },
+       "balance": {
+        "value": "1748.40",
+        "words": "1,748.40",
+        "page": 1
+       }
+      }
+     ]
+    },
+    "second_failed": null,
+    "instructions": false,
+    "hidden_pages": [],
+    "calls": [
+     {
+      "reader": "first",
+      "model": "claude-code:claude-sonnet-5-6",
+      "usage": {
+       "inputTokens": 5576,
+       "outputTokens": 1051
+      },
+      "error": null,
+      "latencyMs": 6513,
+      "detail": null
+     },
+     {
+      "reader": "second",
+      "model": "claude-code:claude-haiku-5-5",
+      "usage": {
+       "inputTokens": 5675,
+       "outputTokens": 1984
+      },
+      "error": null,
+      "latencyMs": 7654,
+      "detail": null
+     }
+    ]
+   },
+   "places": {},
+   "words": [
+    null
+   ]
+  },
+  {
+   "name": "payslip-october.pdf",
+   "found": {
+    "type": "payslip",
+    "problem": null,
+    "first": {
+     "values": {
+      "employer": {
+       "value": "Millquern Cycles",
+       "words": "Millquern Cycles",
+       "page": 1
+      },
+      "employee": {
+       "value": "Nia Farrant",
+       "words": "Nia Farrant",
+       "page": 1
+      },
+      "pay_date": {
+       "value": "2026-10-30",
+       "words": "30 Oct 2026",
+       "page": 1
+      },
+      "period_start": {
+       "value": "2026-10-01",
+       "words": "1 Oct 2026",
+       "page": 1
+      },
+      "period_end": {
+       "value": "2026-10-31",
+       "words": "31 Oct 2026",
+       "page": 1
+      },
+      "gross_pay": {
+       "value": "3000.00",
+       "words": "3,000.00",
+       "page": 1
+      },
+      "total_deductions": {
+       "value": "589.60",
+       "words": "589.60",
+       "page": 1
+      },
+      "net_pay": {
+       "value": "2410.40",
+       "words": "2,410.40",
+       "page": 1
+      }
+     },
+     "rows": []
+    },
+    "second": {
+     "values": {
+      "employer": {
+       "value": "Millquern Cycles",
+       "words": "Millquern Cycles",
+       "page": 1
+      },
+      "employee": {
+       "value": "Nia Farrant",
+       "words": "Nia Farrant",
+       "page": 1
+      },
+      "pay_date": {
+       "value": "2026-10-30",
+       "words": "30 Oct 2026",
+       "page": 1
+      },
+      "period_start": {
+       "value": "2026-10-01",
+       "words": "1 Oct 2026",
+       "page": 1
+      },
+      "period_end": {
+       "value": "2026-10-31",
+       "words": "31 Oct 2026",
+       "page": 1
+      },
+      "gross_pay": {
+       "value": "3000.00",
+       "words": "3,000.00",
+       "page": 1
+      },
+      "total_deductions": {
+       "value": "589.60",
+       "words": "589.60",
+       "page": 1
+      },
+      "net_pay": {
+       "value": "2410.40",
+       "words": "2,410.40",
+       "page": 1
+      }
+     },
+     "rows": []
+    },
+    "second_failed": null,
+    "instructions": false,
+    "hidden_pages": [],
+    "calls": [
+     {
+      "reader": "first",
+      "model": "claude-code:claude-sonnet-5-6",
+      "usage": {
+       "inputTokens": 5577,
+       "outputTokens": 313
+      },
+      "error": null,
+      "latencyMs": 3597,
+      "detail": null
+     },
+     {
+      "reader": "second",
+      "model": "claude-code:claude-haiku-5-5",
+      "usage": {
+       "inputTokens": 5674,
+       "outputTokens": 1030
+      },
+      "error": null,
+      "latencyMs": 5392,
+      "detail": null
+     }
+    ]
+   },
+   "places": {},
+   "words": [
+    null
+   ]
+  },
+  {
+   "name": "invoice-october.pdf",
+   "found": {
+    "type": "invoice",
+    "problem": null,
+    "first": {
+     "values": {
+      "supplier": {
+       "value": "Larkhythe Mill Supplies",
+       "words": "Larkhythe Mill Supplies",
+       "page": 1
+      },
+      "customer": {
+       "value": "Millquern Cycles",
+       "words": "Millquern Cycles",
+       "page": 1
+      },
+      "invoice_number": {
+       "value": "LM-20488",
+       "words": "LM-20488",
+       "page": 1
+      },
+      "invoice_date": {
+       "value": "2026-10-21",
+       "words": "21 Oct 2026",
+       "page": 1
+      },
+      "due_date": {
+       "value": "2026-11-20",
+       "words": "20 Nov 2026",
+       "page": 1
+      },
+      "subtotal": {
+       "value": "220.50",
+       "words": "220.50",
+       "page": 1
+      },
+      "tax": {
+       "value": "22.05",
+       "words": "22.05",
+       "page": 1
+      },
+      "total": {
+       "value": "242.55",
+       "words": "242.55",
+       "page": 1
+      }
+     },
+     "rows": [
+      {
+       "item": {
+        "value": "Shipping boxes, bicycle size",
+        "words": "Shipping boxes, bicycle size",
+        "page": 1
+       },
+       "quantity": {
+        "value": "20",
+        "words": "20",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "6.40",
+        "words": "6.40",
+        "page": 1
+       },
+       "line_total": {
+        "value": "128.00",
+        "words": "128.00",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Packing tape, 6 rolls",
+        "words": "Packing tape, 6 rolls",
+        "page": 1
+       },
+       "quantity": {
+        "value": "5",
+        "words": "5",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "9.80",
+        "words": "9.80",
+        "page": 1
+       },
+       "line_total": {
+        "value": "49.00",
+        "words": "49.00",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Foam wrap, 25 m",
+        "words": "Foam wrap, 25 m",
+        "page": 1
+       },
+       "quantity": {
+        "value": "3",
+        "words": "3",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "14.50",
+        "words": "14.50",
+        "page": 1
+       },
+       "line_total": {
+        "value": "43.50",
+        "words": "43.50",
+        "page": 1
+       }
+      }
+     ]
+    },
+    "second": {
+     "values": {
+      "supplier": {
+       "value": "Larkhythe Mill Supplies",
+       "words": "Larkhythe Mill Supplies",
+       "page": 1
+      },
+      "customer": {
+       "value": "Millquern Cycles",
+       "words": "Millquern Cycles",
+       "page": 1
+      },
+      "invoice_number": {
+       "value": "LM-20488",
+       "words": "LM-20488",
+       "page": 1
+      },
+      "invoice_date": {
+       "value": "2026-10-21",
+       "words": "21 Oct 2026",
+       "page": 1
+      },
+      "due_date": {
+       "value": "2026-11-20",
+       "words": "20 Nov 2026",
+       "page": 1
+      },
+      "subtotal": {
+       "value": "220.50",
+       "words": "220.50",
+       "page": 1
+      },
+      "tax": {
+       "value": "22.05",
+       "words": "22.05",
+       "page": 1
+      },
+      "total": {
+       "value": "242.55",
+       "words": "242.55",
+       "page": 1
+      }
+     },
+     "rows": [
+      {
+       "item": {
+        "value": "Shipping boxes, bicycle size",
+        "words": "Shipping boxes, bicycle size",
+        "page": 1
+       },
+       "quantity": {
+        "value": "20",
+        "words": "20",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "6.40",
+        "words": "6.40",
+        "page": 1
+       },
+       "line_total": {
+        "value": "128.00",
+        "words": "128.00",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Packing tape, 6 rolls",
+        "words": "Packing tape, 6 rolls",
+        "page": 1
+       },
+       "quantity": {
+        "value": "5",
+        "words": "5",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "9.80",
+        "words": "9.80",
+        "page": 1
+       },
+       "line_total": {
+        "value": "49.00",
+        "words": "49.00",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Foam wrap, 25 m",
+        "words": "Foam wrap, 25 m",
+        "page": 1
+       },
+       "quantity": {
+        "value": "3",
+        "words": "3",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "14.50",
+        "words": "14.50",
+        "page": 1
+       },
+       "line_total": {
+        "value": "43.50",
+        "words": "43.50",
+        "page": 1
+       }
+      }
+     ]
+    },
+    "second_failed": null,
+    "instructions": false,
+    "hidden_pages": [],
+    "calls": [
+     {
+      "reader": "first",
+      "model": "claude-code:claude-sonnet-5-6",
+      "usage": {
+       "inputTokens": 5577,
+       "outputTokens": 705
+      },
+      "error": null,
+      "latencyMs": 5217,
+      "detail": null
+     },
+     {
+      "reader": "second",
+      "model": "claude-code:claude-haiku-5-5",
+      "usage": {
+       "inputTokens": 5675,
+       "outputTokens": 1405
+      },
+      "error": null,
+      "latencyMs": 6286,
+      "detail": null
+     }
+    ]
+   },
+   "places": {
+    "values.supplier": {
+     "page": 1,
+     "box": [
+      0.08,
+      0.06,
+      0.339,
+      0.123
+     ],
+     "by": "model"
+    }
+   },
+   "words": [
+    null
+   ]
+  }
+ ]
+}

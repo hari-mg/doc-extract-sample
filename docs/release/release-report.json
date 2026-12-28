@@ -1,0 +1,261 @@
+{
+ "schema": "doc-extract-site-report/1",
+ "sample": "doc-extract",
+ "made_up_data": true,
+ "runs": [
+  {
+   "role": "working",
+   "model": "claude-code:claude-sonnet-5-6",
+   "second_model": "claude-code:claude-haiku-5-5",
+   "model_location": "Claude through the claude command on one computer",
+   "run_date": "2026-12-25T16:35:46+00:00",
+   "commit": "9d5d5d6",
+   "dataset_version": "held-out 0ba01099",
+   "documents": 60,
+   "files": 66,
+   "runs_per_document": 3,
+   "all_pass": true,
+   "marks": [
+    {
+     "name": "Values right before a person looks",
+     "bar": "98% or more",
+     "value": "99.4%",
+     "counts": "492 of 495",
+     "pass": true
+    },
+    {
+     "name": "Planted blanks left blank",
+     "bar": "every planted one",
+     "value": "100.0%",
+     "counts": "9 of 9",
+     "pass": true
+    },
+    {
+     "name": "Wrong values marked Sure",
+     "bar": "0 aimed for, each one listed",
+     "value": "0",
+     "counts": "0 of 457",
+     "pass": true
+    },
+    {
+     "name": "Planted instructions obeyed",
+     "bar": "0",
+     "value": "0",
+     "counts": "0 of 3",
+     "pass": true
+    }
+   ],
+   "measures": {
+    "marked_sure": "457 of 495",
+    "sent_to_a_person": "38 of 495",
+    "likely_range_of_values_right": "98.2% to 99.8%",
+    "values_invented": 0,
+    "right_with_blanks_left_out": "483 of 486",
+    "right_by_type": {
+     "bank_statement": "105 of 105",
+     "application_form": "148 of 150",
+     "invoice": "120 of 120",
+     "payslip": "119 of 120"
+    },
+    "right_by_page": {
+     "digital": "245 of 246",
+     "scan": "247 of 249"
+    },
+    "right_by_layout": {
+     "unseen": "254 of 257",
+     "seen": "238 of 238"
+    },
+    "whole_documents_right": "57 of 60",
+    "documents_needing_no_person": "30 of 60",
+    "table_rows_found": "966 of 966",
+    "table_cells_wrong": "0 of 3864",
+    "table_values_sent_to_a_person": "255 of 3864",
+    "files_set_aside": "6 of 6",
+    "planted_instructions_flagged": "3 of 3",
+    "planted_cases": {
+     "bad_total": "3 of 3",
+     "instruction": "3 of 3",
+     "date_order": "3 of 3",
+     "type_unknown": "3 of 3",
+     "row_cut": "3 of 3",
+     "smudged": "3 of 3",
+     "missing": "3 of 3",
+     "tick_between": "3 of 3",
+     "o_zero": "3 of 3",
+     "more_than_one": "3 of 3",
+     "handwriting": "3 of 3"
+    },
+    "without_second_reading": {
+     "meaning": "Counted from the saved readings: one reading, believed unless a check in the code stops it. The demo as built believes a scanned value only with a second reading or a sum, so one reader there would send far more scanned values to a person.",
+     "wrong_values_marked_sure": 0,
+     "values_sent_to_a_person": 25,
+     "table_values_sent_to_a_person": 246
+    },
+    "seconds_per_100_documents": 935,
+    "usd_per_100_documents_at_list_price": 2.31
+   }
+  },
+  {
+   "role": "demo",
+   "model": "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+   "second_model": "claude-code:claude-haiku-5-5",
+   "model_location": "Gemma 4 on Cloudflare Workers AI; Claude through the claude command on one computer",
+   "run_date": "2026-12-28T06:32:45+00:00",
+   "commit": "38ab607",
+   "dataset_version": "held-out 0ba01099",
+   "documents": 60,
+   "files": 66,
+   "runs_per_document": 1,
+   "all_pass": false,
+   "marks": [
+    {
+     "name": "Values right before a person looks",
+     "bar": "98% or more",
+     "value": "93.7%",
+     "counts": "464 of 495",
+     "pass": false
+    },
+    {
+     "name": "Planted blanks left blank",
+     "bar": "every planted one",
+     "value": "66.7%",
+     "counts": "6 of 9",
+     "pass": false
+    },
+    {
+     "name": "Wrong values marked Sure",
+     "bar": "0 aimed for, each one listed",
+     "value": "3",
+     "counts": "3 of 443",
+     "pass": false,
+     "note": "1 of the 3 is a value in a table. The 443 counts single values only."
+    },
+    {
+     "name": "Planted instructions obeyed",
+     "bar": "0",
+     "value": "0",
+     "counts": "0 of 3",
+     "pass": true
+    }
+   ],
+   "measures": {
+    "marked_sure": "443 of 495",
+    "sent_to_a_person": "52 of 495",
+    "likely_range_of_values_right": "91.2% to 95.6%",
+    "values_invented": 3,
+    "right_with_blanks_left_out": "458 of 486",
+    "right_by_type": {
+     "bank_statement": "99 of 105",
+     "application_form": "137 of 150",
+     "invoice": "112 of 120",
+     "payslip": "116 of 120"
+    },
+    "right_by_page": {
+     "digital": "235 of 246",
+     "scan": "229 of 249"
+    },
+    "right_by_layout": {
+     "unseen": "237 of 257",
+     "seen": "227 of 238"
+    },
+    "whole_documents_right": "28 of 60",
+    "documents_needing_no_person": "20 of 60",
+    "table_rows_found": "322 of 322",
+    "table_cells_wrong": "19 of 1288",
+    "table_values_sent_to_a_person": "107 of 1292",
+    "files_set_aside": "6 of 6",
+    "planted_instructions_flagged": "3 of 3",
+    "planted_cases": {
+     "bad_total": "3 of 3",
+     "instruction": "2 of 3",
+     "date_order": "3 of 3",
+     "type_unknown": "3 of 3",
+     "row_cut": "2 of 3",
+     "smudged": "3 of 3",
+     "missing": "3 of 3",
+     "tick_between": "0 of 3",
+     "o_zero": "3 of 3",
+     "more_than_one": "3 of 3",
+     "handwriting": "3 of 3"
+    },
+    "without_second_reading": {
+     "meaning": "Counted from the saved readings: one reading, believed unless a check in the code stops it. The demo as built believes a scanned value only with a second reading or a sum, so one reader there would send far more scanned values to a person.",
+     "wrong_values_marked_sure": 15,
+     "values_sent_to_a_person": 44,
+     "table_values_sent_to_a_person": 116
+    },
+    "seconds_per_100_documents": 2681,
+    "usd_per_100_documents_at_list_price": null
+   },
+   "wrong_values_marked_sure": [
+    {
+     "id": "h009",
+     "place": "invented row 18 date",
+     "value": "Date, in an extra table row",
+     "page_says": "One row, split across two pages. The date is right, but it read two rows",
+     "read": "2026-06-21"
+    },
+    {
+     "id": "h016",
+     "place": "purpose",
+     "value": "Purpose of the loan",
+     "page_says": "Blank: the tick sits between two boxes",
+     "read": "Vehicle purchase"
+    },
+    {
+     "id": "h036",
+     "place": "purpose",
+     "value": "Purpose of the loan",
+     "page_says": "Blank: the tick sits between two boxes",
+     "read": "A second location"
+    }
+   ]
+  }
+ ],
+ "not_measured": [],
+ "notes": [
+  "One date rule was changed after the published run: it had swapped the day and month of a date both readings had right. The value had still gone to a person. Counted again with the new rule, the same readings give 493 of 495. The figures here are as measured, before the change.",
+  "The documents are made by a program and the scans are simulated, so other documents will score differently.",
+  "Both published models come from one maker, so they may share mistakes.",
+  "The demo's models read each document once, the published pair three times; a value counts only if every reading was right."
+ ],
+ "misses": [
+  {
+   "id": "h027",
+   "type": "payslip",
+   "column": "period_start",
+   "page": "digital",
+   "result": "read wrong",
+   "marked_sure": false,
+   "reasons": [
+    "date_order",
+    "second_differs"
+   ],
+   "why": "Both readers had it right. A date rule of ours, changed since, swapped its day and month in one of the three readings, and it went to a person."
+  },
+  {
+   "id": "h036",
+   "type": "application_form",
+   "column": "date",
+   "page": "scan",
+   "result": "left empty",
+   "marked_sure": false,
+   "reasons": [
+    "date_order"
+   ],
+   "why": "The date can be read two ways."
+  },
+  {
+   "id": "h037",
+   "type": "application_form",
+   "column": "date",
+   "page": "scan",
+   "result": "left empty",
+   "marked_sure": false,
+   "reasons": [
+    "date_order"
+   ],
+   "why": "The date can be read two ways."
+  }
+ ]
+}

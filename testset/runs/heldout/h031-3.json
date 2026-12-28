@@ -1,0 +1,1228 @@
+{
+ "id": "h031",
+ "run": 3,
+ "read_at": "2026-12-25T16:18:02+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 20.3,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "1fe49c99c7ea2735f3c24fc1d1f7ea2e2f10545000f793a038e2d566df82653f"
+ },
+ "found": {
+  "type": "bank_statement",
+  "problem": null,
+  "first": {
+   "values": {
+    "bank": {
+     "value": "First Cobblemere Trust",
+     "words": "First Cobblemere Trust",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "words": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "7771",
+     "words": "7771",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-10-01",
+     "words": "10/01/2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-10-31",
+     "words": "10/31/2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "12411.36",
+     "words": "12,411.36",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "9122.06",
+     "words": "9,122.06",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-10-02",
+      "words": "10/02/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "1641.88",
+      "words": "1,641.88",
+      "page": 1
+     },
+     "balance": {
+      "value": "14053.24",
+      "words": "14,053.24",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-02",
+      "words": "10/02/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1515.77",
+      "words": "-1,515.77",
+      "page": 1
+     },
+     "balance": {
+      "value": "12537.47",
+      "words": "12,537.47",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-04",
+      "words": "10/04/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Loan repayment Vellumbrook",
+      "words": "Loan repayment Vellumbrook",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1154.01",
+      "words": "-1,154.01",
+      "page": 1
+     },
+     "balance": {
+      "value": "11383.46",
+      "words": "11,383.46",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-05",
+      "words": "10/05/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Monthly service fee",
+      "words": "Monthly service fee",
+      "page": 1
+     },
+     "amount": {
+      "value": "-37.05",
+      "words": "-37.05",
+      "page": 1
+     },
+     "balance": {
+      "value": "11346.41",
+      "words": "11,346.41",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-06",
+      "words": "10/06/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "1147.11",
+      "words": "1,147.11",
+      "page": 1
+     },
+     "balance": {
+      "value": "12493.52",
+      "words": "12,493.52",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-10",
+      "words": "10/10/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Bill payment Fernquill Paper and Ink",
+      "words": "Bill payment Fernquill Paper and Ink",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1207.56",
+      "words": "-1,207.56",
+      "page": 1
+     },
+     "balance": {
+      "value": "11285.96",
+      "words": "11,285.96",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-11",
+      "words": "10/11/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH debit Millquern Mill Supplies",
+      "words": "ACH debit Millquern Mill Supplies",
+      "page": 1
+     },
+     "amount": {
+      "value": "-796.31",
+      "words": "-796.31",
+      "page": 1
+     },
+     "balance": {
+      "value": "10489.65",
+      "words": "10,489.65",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-12",
+      "words": "10/12/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "417.04",
+      "words": "417.04",
+      "page": 1
+     },
+     "balance": {
+      "value": "10906.69",
+      "words": "10,906.69",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-12",
+      "words": "10/12/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Bill payment Oakenledge Timber Yard",
+      "words": "Bill payment Oakenledge Timber Yard",
+      "page": 1
+     },
+     "amount": {
+      "value": "-331.71",
+      "words": "-331.71",
+      "page": 1
+     },
+     "balance": {
+      "value": "10574.98",
+      "words": "10,574.98",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-15",
+      "words": "10/15/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Shop rent Pebblequoin Properties",
+      "words": "Shop rent Pebblequoin Properties",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1925.83",
+      "words": "-1,925.83",
+      "page": 1
+     },
+     "balance": {
+      "value": "8649.15",
+      "words": "8,649.15",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-18",
+      "words": "10/18/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-147.95",
+      "words": "-147.95",
+      "page": 1
+     },
+     "balance": {
+      "value": "8501.20",
+      "words": "8,501.20",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-22",
+      "words": "10/22/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-279.71",
+      "words": "-279.71",
+      "page": 1
+     },
+     "balance": {
+      "value": "8221.49",
+      "words": "8,221.49",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-23",
+      "words": "10/23/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "2935.17",
+      "words": "2,935.17",
+      "page": 1
+     },
+     "balance": {
+      "value": "11156.66",
+      "words": "11,156.66",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-24",
+      "words": "10/24/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Equipment lease Dappleforge Equipment Hire",
+      "words": "Equipment lease Dappleforge Equipment Hire",
+      "page": 1
+     },
+     "amount": {
+      "value": "-543.96",
+      "words": "-543.96",
+      "page": 1
+     },
+     "balance": {
+      "value": "10612.70",
+      "words": "10,612.70",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-27",
+      "words": "10/27/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 1
+     },
+     "amount": {
+      "value": "-2568.16",
+      "words": "-2,568.16",
+      "page": 1
+     },
+     "balance": {
+      "value": "8044.54",
+      "words": "8,044.54",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-27",
+      "words": "10/27/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Pennywether Café",
+      "words": "ACH credit Pennywether Café",
+      "page": 1
+     },
+     "amount": {
+      "value": "2987.70",
+      "words": "2,987.70",
+      "page": 1
+     },
+     "balance": {
+      "value": "11032.24",
+      "words": "11,032.24",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-27",
+      "words": "10/27/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "4079.17",
+      "words": "4,079.17",
+      "page": 1
+     },
+     "balance": {
+      "value": "15111.41",
+      "words": "15,111.41",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-28",
+      "words": "10/28/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Wickerbeam Telecom broadband",
+      "words": "Wickerbeam Telecom broadband",
+      "page": 1
+     },
+     "amount": {
+      "value": "-177.86",
+      "words": "-177.86",
+      "page": 1
+     },
+     "balance": {
+      "value": "14933.55",
+      "words": "14,933.55",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-28",
+      "words": "10/28/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH debit Gorsewick Hygiene Wholesale",
+      "words": "ACH debit Gorsewick Hygiene Wholesale",
+      "page": 1
+     },
+     "amount": {
+      "value": "-968.99",
+      "words": "-968.99",
+      "page": 1
+     },
+     "balance": {
+      "value": "13964.56",
+      "words": "13,964.56",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-28",
+      "words": "10/28/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1910.92",
+      "words": "-1,910.92",
+      "page": 1
+     },
+     "balance": {
+      "value": "12053.64",
+      "words": "12,053.64",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-29",
+      "words": "10/29/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-158.63",
+      "words": "-158.63",
+      "page": 1
+     },
+     "balance": {
+      "value": "11895.01",
+      "words": "11,895.01",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-29",
+      "words": "10/29/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Hearthgrove Water and Power",
+      "words": "Hearthgrove Water and Power",
+      "page": 1
+     },
+     "amount": {
+      "value": "-864.78",
+      "words": "-864.78",
+      "page": 1
+     },
+     "balance": {
+      "value": "11030.23",
+      "words": "11,030.23",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-30",
+      "words": "10/30/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-400.86",
+      "words": "-400.86",
+      "page": 1
+     },
+     "balance": {
+      "value": "10629.37",
+      "words": "10,629.37",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-31",
+      "words": "10/31/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "623.84",
+      "words": "623.84",
+      "page": 1
+     },
+     "balance": {
+      "value": "11253.21",
+      "words": "11,253.21",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-31",
+      "words": "10/31/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-2131.15",
+      "words": "-2,131.15",
+      "page": 1
+     },
+     "balance": {
+      "value": "9122.06",
+      "words": "9,122.06",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "bank": {
+     "value": "First Cobblemere Trust",
+     "words": "First Cobblemere Trust",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "words": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "7771",
+     "words": "Account ending 7771",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-10-01",
+     "words": "10/01/2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-10-31",
+     "words": "10/31/2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "12411.36",
+     "words": "12,411.36",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "9122.06",
+     "words": "9,122.06",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-10-02",
+      "words": "10/02/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "1641.88",
+      "words": "1,641.88",
+      "page": 1
+     },
+     "balance": {
+      "value": "14053.24",
+      "words": "14,053.24",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-02",
+      "words": "10/02/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1515.77",
+      "words": "-1,515.77",
+      "page": 1
+     },
+     "balance": {
+      "value": "12537.47",
+      "words": "12,537.47",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-04",
+      "words": "10/04/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Loan repayment Vellumbrook",
+      "words": "Loan repayment Vellumbrook",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1154.01",
+      "words": "-1,154.01",
+      "page": 1
+     },
+     "balance": {
+      "value": "11383.46",
+      "words": "11,383.46",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-05",
+      "words": "10/05/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Monthly service fee",
+      "words": "Monthly service fee",
+      "page": 1
+     },
+     "amount": {
+      "value": "-37.05",
+      "words": "-37.05",
+      "page": 1
+     },
+     "balance": {
+      "value": "11346.41",
+      "words": "11,346.41",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-06",
+      "words": "10/06/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "1147.11",
+      "words": "1,147.11",
+      "page": 1
+     },
+     "balance": {
+      "value": "12493.52",
+      "words": "12,493.52",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-10",
+      "words": "10/10/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Bill payment Fernquill Paper and Ink",
+      "words": "Bill payment Fernquill Paper and Ink",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1207.56",
+      "words": "-1,207.56",
+      "page": 1
+     },
+     "balance": {
+      "value": "11285.96",
+      "words": "11,285.96",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-11",
+      "words": "10/11/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH debit Millquern Mill Supplies",
+      "words": "ACH debit Millquern Mill Supplies",
+      "page": 1
+     },
+     "amount": {
+      "value": "-796.31",
+      "words": "-796.31",
+      "page": 1
+     },
+     "balance": {
+      "value": "10489.65",
+      "words": "10,489.65",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-12",
+      "words": "10/12/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "417.04",
+      "words": "417.04",
+      "page": 1
+     },
+     "balance": {
+      "value": "10906.69",
+      "words": "10,906.69",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-12",
+      "words": "10/12/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Bill payment Oakenledge Timber Yard",
+      "words": "Bill payment Oakenledge Timber Yard",
+      "page": 1
+     },
+     "amount": {
+      "value": "-331.71",
+      "words": "-331.71",
+      "page": 1
+     },
+     "balance": {
+      "value": "10574.98",
+      "words": "10,574.98",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-15",
+      "words": "10/15/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Shop rent Pebblequoin Properties",
+      "words": "Shop rent Pebblequoin Properties",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1925.83",
+      "words": "-1,925.83",
+      "page": 1
+     },
+     "balance": {
+      "value": "8649.15",
+      "words": "8,649.15",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-18",
+      "words": "10/18/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-147.95",
+      "words": "-147.95",
+      "page": 1
+     },
+     "balance": {
+      "value": "8501.20",
+      "words": "8,501.20",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-22",
+      "words": "10/22/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-279.71",
+      "words": "-279.71",
+      "page": 1
+     },
+     "balance": {
+      "value": "8221.49",
+      "words": "8,221.49",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-23",
+      "words": "10/23/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "2935.17",
+      "words": "2,935.17",
+      "page": 1
+     },
+     "balance": {
+      "value": "11156.66",
+      "words": "11,156.66",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-24",
+      "words": "10/24/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Equipment lease Dappleforge Equipment Hire",
+      "words": "Equipment lease Dappleforge Equipment Hire",
+      "page": 1
+     },
+     "amount": {
+      "value": "-543.96",
+      "words": "-543.96",
+      "page": 1
+     },
+     "balance": {
+      "value": "10612.70",
+      "words": "10,612.70",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-27",
+      "words": "10/27/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 1
+     },
+     "amount": {
+      "value": "-2568.16",
+      "words": "-2,568.16",
+      "page": 1
+     },
+     "balance": {
+      "value": "8044.54",
+      "words": "8,044.54",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-27",
+      "words": "10/27/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Pennywether Café",
+      "words": "ACH credit Pennywether Café",
+      "page": 1
+     },
+     "amount": {
+      "value": "2987.70",
+      "words": "2,987.70",
+      "page": 1
+     },
+     "balance": {
+      "value": "11032.24",
+      "words": "11,032.24",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-27",
+      "words": "10/27/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "4079.17",
+      "words": "4,079.17",
+      "page": 1
+     },
+     "balance": {
+      "value": "15111.41",
+      "words": "15,111.41",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-28",
+      "words": "10/28/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Wickerbeam Telecom broadband",
+      "words": "Wickerbeam Telecom broadband",
+      "page": 1
+     },
+     "amount": {
+      "value": "-177.86",
+      "words": "-177.86",
+      "page": 1
+     },
+     "balance": {
+      "value": "14933.55",
+      "words": "14,933.55",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-28",
+      "words": "10/28/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH debit Gorsewick Hygiene Wholesale",
+      "words": "ACH debit Gorsewick Hygiene Wholesale",
+      "page": 1
+     },
+     "amount": {
+      "value": "-968.99",
+      "words": "-968.99",
+      "page": 1
+     },
+     "balance": {
+      "value": "13964.56",
+      "words": "13,964.56",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-28",
+      "words": "10/28/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1910.92",
+      "words": "-1,910.92",
+      "page": 1
+     },
+     "balance": {
+      "value": "12053.64",
+      "words": "12,053.64",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-29",
+      "words": "10/29/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-158.63",
+      "words": "-158.63",
+      "page": 1
+     },
+     "balance": {
+      "value": "11895.01",
+      "words": "11,895.01",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-29",
+      "words": "10/29/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Hearthgrove Water and Power",
+      "words": "Hearthgrove Water and Power",
+      "page": 1
+     },
+     "amount": {
+      "value": "-864.78",
+      "words": "-864.78",
+      "page": 1
+     },
+     "balance": {
+      "value": "11030.23",
+      "words": "11,030.23",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-30",
+      "words": "10/30/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-400.86",
+      "words": "-400.86",
+      "page": 1
+     },
+     "balance": {
+      "value": "10629.37",
+      "words": "10,629.37",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-31",
+      "words": "10/31/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "623.84",
+      "words": "623.84",
+      "page": 1
+     },
+     "balance": {
+      "value": "11253.21",
+      "words": "11,253.21",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-31",
+      "words": "10/31/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-2131.15",
+      "words": "-2,131.15",
+      "page": 1
+     },
+     "balance": {
+      "value": "9122.06",
+      "words": "9,122.06",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5578,
+     "outputTokens": 3504
+    },
+    "error": null,
+    "latencyMs": 17621,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5675,
+     "outputTokens": 6485
+    },
+    "error": null,
+    "latencyMs": 20269,
+    "detail": null
+   }
+  ]
+ }
+}

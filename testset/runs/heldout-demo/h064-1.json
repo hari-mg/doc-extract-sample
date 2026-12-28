@@ -1,0 +1,226 @@
+{
+ "id": "h064",
+ "run": 1,
+ "read_at": "2026-12-28T06:31:28+00:00",
+ "readers": [
+  "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 12.5,
+ "made_with": {
+  "code": "a99d33d3d471434b42518477f1c8c74ed3934da9102b76724a3ae747515e424d",
+  "file": "54271578cbb99390baf09931180f97b4311a89486e3c7108996bfbb4d158a68e"
+ },
+ "found": {
+  "type": "invoice",
+  "problem": null,
+  "first": {
+   "values": {
+    "supplier": {
+     "value": "Larkhythe Packaging Co.",
+     "words": "Larkhythe Packaging Co.",
+     "page": 1
+    },
+    "customer": {
+     "value": "Marrowlark Print Studio",
+     "words": "Marrowlark Print Studio",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "LP68270",
+     "words": "LP68270",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-05-08",
+     "words": "08/05/2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": null,
+     "words": null,
+     "page": null
+    },
+    "subtotal": {
+     "value": "1829.75",
+     "words": "1,829.75",
+     "page": 1
+    },
+    "tax": {
+     "value": "164.68",
+     "words": "164.68",
+     "page": 1
+    },
+    "total": {
+     "value": "1994.43",
+     "words": "$1,994.43",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Cup lids, sleeve of 500",
+      "words": "Cup lids, sleeve of 500",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "150.75",
+      "words": "150.75",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1206.0",
+      "words": "1,206.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Tissue paper ream",
+      "words": "Tissue paper ream",
+      "page": 1
+     },
+     "quantity": {
+      "value": "5",
+      "words": "5",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "124.75",
+      "words": "124.75",
+      "page": 1
+     },
+     "line_total": {
+      "value": "623.75",
+      "words": "623.75",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "supplier": {
+     "value": "Larkhythe Packaging Co.",
+     "words": "Larkhythe Packaging Co.",
+     "page": 1
+    },
+    "customer": {
+     "value": "Marrowlark Print Studio",
+     "words": "Marrowlark Print Studio",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "LP68270",
+     "words": "LP68270",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-08-05",
+     "words": "08/05/2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": null,
+     "words": null,
+     "page": null
+    },
+    "subtotal": {
+     "value": "1829.75",
+     "words": "1,829.75",
+     "page": 1
+    },
+    "tax": {
+     "value": "164.68",
+     "words": "164.68",
+     "page": 1
+    },
+    "total": {
+     "value": "1994.43",
+     "words": "$1,994.43",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Cup lids, sleeve of 500",
+      "words": "Cup lids, sleeve of 500",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "150.75",
+      "words": "150.75",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1206.00",
+      "words": "1,206.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Tissue paper ream",
+      "words": "Tissue paper ream",
+      "page": 1
+     },
+     "quantity": {
+      "value": "5",
+      "words": "5",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "124.75",
+      "words": "124.75",
+      "page": 1
+     },
+     "line_total": {
+      "value": "623.75",
+      "words": "623.75",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "usage": {
+     "inputTokens": 1158,
+     "outputTokens": 507
+    },
+    "error": null,
+    "latencyMs": 12457,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5676,
+     "outputTokens": 1836
+    },
+    "error": null,
+    "latencyMs": 8336,
+    "detail": null
+   }
+  ]
+ }
+}

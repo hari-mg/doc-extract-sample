@@ -1,0 +1,156 @@
+{
+ "id": "h058",
+ "run": 1,
+ "read_at": "2026-12-28T06:28:50+00:00",
+ "readers": [
+  "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 68.7,
+ "made_with": {
+  "code": "a99d33d3d471434b42518477f1c8c74ed3934da9102b76724a3ae747515e424d",
+  "file": "d0ef3c8bddfdf8954d5991a10f78bfc465564ebd9194e270ea17c86d4186736c"
+ },
+ "found": {
+  "type": "application_form",
+  "problem": null,
+  "first": {
+   "values": {
+    "business_name": {
+     "value": "Glintharbor Chandlery LLC",
+     "words": "Glintharbor Chandlery LLC",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Maelis Thrennet",
+     "words": "Maelis Thrennet",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-12-14",
+     "words": "14 Dec 2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "81500.0",
+     "words": "$81,500.00",
+     "page": 1
+    },
+    "term_months": {
+     "value": "60",
+     "words": "60",
+     "page": 1
+    },
+    "purpose": {
+     "value": "New machinery",
+     "words": "New machinery",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "756500.0",
+     "words": "$756,500.00",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "1450.0",
+     "words": "$1,450.00",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "58000.0",
+     "words": "$58,000.00",
+     "page": 1
+    },
+    "signed": {
+     "value": "yes",
+     "words": "yes",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "business_name": {
+     "value": "Glintharbor Chandlery LLC",
+     "words": "Glintharbor Chandlery LLC",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Maelis Thrennet",
+     "words": "Maelis Thrennet",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-12-14",
+     "words": "14 Dec 2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "81500.00",
+     "words": "$81,500.00",
+     "page": 1
+    },
+    "term_months": {
+     "value": "60",
+     "words": "60",
+     "page": 1
+    },
+    "purpose": {
+     "value": "New machinery",
+     "words": "New machinery",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "756500.00",
+     "words": "$756,500.00",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "1450.00",
+     "words": "$1,450.00",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "58000.00",
+     "words": "$58,000.00",
+     "page": 1
+    },
+    "signed": {
+     "value": "yes",
+     "words": "Authorised signature",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "usage": {
+     "inputTokens": 1158,
+     "outputTokens": 357
+    },
+    "error": null,
+    "latencyMs": 68674,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5673,
+     "outputTokens": 1351
+    },
+    "error": null,
+    "latencyMs": 6542,
+    "detail": null
+   }
+  ]
+ }
+}

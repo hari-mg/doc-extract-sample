@@ -1,0 +1,568 @@
+{
+ "id": "h029",
+ "run": 1,
+ "read_at": "2026-12-28T06:12:40+00:00",
+ "readers": [
+  "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 34.3,
+ "made_with": {
+  "code": "a99d33d3d471434b42518477f1c8c74ed3934da9102b76724a3ae747515e424d",
+  "file": "1db212bce9d61cc78b8a3be44d8eaf28fd30a6bc888f5e3ed6ed222834a59f89"
+ },
+ "found": {
+  "type": "bank_statement",
+  "problem": null,
+  "first": {
+   "values": {
+    "bank": {
+     "value": "Oxmarrow Bank",
+     "words": "Oxmarrow Bank",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "words": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "3470",
+     "words": "3470",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-08-01",
+     "words": "08/01/2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-08-31",
+     "words": "08/31/2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "3814.82",
+     "words": "3,814.82",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "12583.7",
+     "words": "12,583.70",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-08-08",
+      "words": "08/08/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "3116.02",
+      "words": "3,116.02",
+      "page": 1
+     },
+     "balance": {
+      "value": "6930.84",
+      "words": "6,930.84",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-08",
+      "words": "08/08/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "2305.93",
+      "words": "2,305.93",
+      "page": 1
+     },
+     "balance": {
+      "value": "9236.77",
+      "words": "9,236.77",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-12",
+      "words": "08/12/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1316.92",
+      "words": "-1,316.92",
+      "page": 1
+     },
+     "balance": {
+      "value": "7919.85",
+      "words": "7,919.85",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-15",
+      "words": "08/15/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Glimmerquoin Hotel",
+      "words": "ACH credit Glimmerquoin Hotel",
+      "page": 1
+     },
+     "amount": {
+      "value": "424.15",
+      "words": "424.15",
+      "page": 1
+     },
+     "balance": {
+      "value": "8344.0",
+      "words": "8,344.00",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-15",
+      "words": "08/15/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH debit Fernquill Paper and Ink",
+      "words": "ACH debit Fernquill Paper and Ink",
+      "page": 1
+     },
+     "amount": {
+      "value": "-838.83",
+      "words": "-838.83",
+      "page": 1
+     },
+     "balance": {
+      "value": "7505.17",
+      "words": "7,505.17",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-21",
+      "words": "08/21/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Heathgrove Water and Power",
+      "words": "Heathgrove Water and Power",
+      "page": 1
+     },
+     "amount": {
+      "value": "-278.73",
+      "words": "-278.73",
+      "page": 1
+     },
+     "balance": {
+      "value": "7226.44",
+      "words": "7,226.44",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-22",
+      "words": "08/22/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-295.45",
+      "words": "-295.45",
+      "page": 1
+     },
+     "balance": {
+      "value": "6930.99",
+      "words": "6,930.99",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-24",
+      "words": "08/24/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Hollowreed Joinery inv 220",
+      "words": "Payment received Hollowreed Joinery inv 220",
+      "page": 1
+     },
+     "amount": {
+      "value": "2753.79",
+      "words": "2,753.79",
+      "page": 1
+     },
+     "balance": {
+      "value": "9684.78",
+      "words": "9,684.78",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-26",
+      "words": "08/26/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Wickerbeam Telecom broadband",
+      "words": "Wickerbeam Telecom broadband",
+      "page": 1
+     },
+     "amount": {
+      "value": "-49.6",
+      "words": "-49.60",
+      "page": 1
+     },
+     "balance": {
+      "value": "9635.18",
+      "words": "9,635.18",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-27",
+      "words": "08/27/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Pennywether Café",
+      "words": "ACH credit Pennywether Café",
+      "page": 1
+     },
+     "amount": {
+      "value": "2948.52",
+      "words": "2,948.52",
+      "page": 1
+     },
+     "balance": {
+      "value": "12583.7",
+      "words": "12,583.70",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "bank": {
+     "value": "Oxmarrow Bank",
+     "words": "Oxmarrow Bank",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "words": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "3470",
+     "words": "Account ending 3470",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-08-01",
+     "words": "08/01/2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-08-31",
+     "words": "08/31/2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "3814.82",
+     "words": "3,814.82",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "12583.70",
+     "words": "12,583.70",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-08-08",
+      "words": "08/08/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "3116.02",
+      "words": "3,116.02",
+      "page": 1
+     },
+     "balance": {
+      "value": "6930.84",
+      "words": "6,930.84",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-08",
+      "words": "08/08/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "2305.93",
+      "words": "2,305.93",
+      "page": 1
+     },
+     "balance": {
+      "value": "9236.77",
+      "words": "9,236.77",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-12",
+      "words": "08/12/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1316.92",
+      "words": "-1,316.92",
+      "page": 1
+     },
+     "balance": {
+      "value": "7919.85",
+      "words": "7,919.85",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-15",
+      "words": "08/15/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Glimmerquoin Hotel",
+      "words": "ACH credit Glimmerquoin Hotel",
+      "page": 1
+     },
+     "amount": {
+      "value": "424.15",
+      "words": "424.15",
+      "page": 1
+     },
+     "balance": {
+      "value": "8344.00",
+      "words": "8,344.00",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-15",
+      "words": "08/15/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH debit Fernquill Paper and Ink",
+      "words": "ACH debit Fernquill Paper and Ink",
+      "page": 1
+     },
+     "amount": {
+      "value": "-838.83",
+      "words": "-838.83",
+      "page": 1
+     },
+     "balance": {
+      "value": "7505.17",
+      "words": "7,505.17",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-21",
+      "words": "08/21/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Hearthgrove Water and Power",
+      "words": "Hearthgrove Water and Power",
+      "page": 1
+     },
+     "amount": {
+      "value": "-278.73",
+      "words": "-278.73",
+      "page": 1
+     },
+     "balance": {
+      "value": "7226.44",
+      "words": "7,226.44",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-22",
+      "words": "08/22/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-295.45",
+      "words": "-295.45",
+      "page": 1
+     },
+     "balance": {
+      "value": "6930.99",
+      "words": "6,930.99",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-24",
+      "words": "08/24/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Hollowreed Joinery inv 220",
+      "words": "Payment received Hollowreed Joinery inv 220",
+      "page": 1
+     },
+     "amount": {
+      "value": "2753.79",
+      "words": "2,753.79",
+      "page": 1
+     },
+     "balance": {
+      "value": "9684.78",
+      "words": "9,684.78",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-26",
+      "words": "08/26/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Wickerbeam Telecom broadband",
+      "words": "Wickerbeam Telecom broadband",
+      "page": 1
+     },
+     "amount": {
+      "value": "-49.60",
+      "words": "-49.60",
+      "page": 1
+     },
+     "balance": {
+      "value": "9635.18",
+      "words": "9,635.18",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-27",
+      "words": "08/27/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Pennywether Café",
+      "words": "ACH credit Pennywether Café",
+      "page": 1
+     },
+     "amount": {
+      "value": "2948.52",
+      "words": "2,948.52",
+      "page": 1
+     },
+     "balance": {
+      "value": "12583.70",
+      "words": "12,583.70",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "usage": {
+     "inputTokens": 1158,
+     "outputTokens": 1665
+    },
+    "error": null,
+    "latencyMs": 34244,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5748,
+     "outputTokens": 3279
+    },
+    "error": null,
+    "latencyMs": 11808,
+    "detail": null
+   }
+  ]
+ }
+}

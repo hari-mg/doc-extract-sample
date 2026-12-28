@@ -1,0 +1,136 @@
+{
+ "id": "d009",
+ "run": 2,
+ "read_at": "2026-12-25T15:48:35+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 5.9,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "dd2f165180676757e96c0f8b71a67ad07c4fae89765a55208e667be53902ba53"
+ },
+ "found": {
+  "type": "payslip",
+  "problem": null,
+  "first": {
+   "values": {
+    "employer": {
+     "value": "Barrowquay Bakery",
+     "words": "Barrowquay Bakery",
+     "page": 1
+    },
+    "employee": {
+     "value": "Ilse Varnholt",
+     "words": "Ilse Varnholt",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-09-25",
+     "words": "25/09/2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-09-01",
+     "words": "09/01/2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-09-30",
+     "words": "09/30/2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "7770.00",
+     "words": "7,770.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "2038.61",
+     "words": "2,038.61",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "5731.39",
+     "words": "$5,731.39",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "employer": {
+     "value": "Barrowquay Bakery",
+     "words": "Barrowquay Bakery",
+     "page": 1
+    },
+    "employee": {
+     "value": "Ilse Varnholt",
+     "words": "Ilse Varnholt",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-09-25",
+     "words": "25/09/2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-09-01",
+     "words": "09/01/2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-09-30",
+     "words": "09/30/2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "7770.00",
+     "words": "7,770.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "2038.61",
+     "words": "2,038.61",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "5731.39",
+     "words": "$5,731.39",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5577,
+     "outputTokens": 362
+    },
+    "error": null,
+    "latencyMs": 3861,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5675,
+     "outputTokens": 1257
+    },
+    "error": null,
+    "latencyMs": 5946,
+    "detail": null
+   }
+  ]
+ }
+}

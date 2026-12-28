@@ -1,0 +1,156 @@
+{
+ "id": "h005",
+ "run": 1,
+ "read_at": "2026-12-25T16:05:58+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 7.4,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "58fa00ca1fb48c7dc407b9d05770cb8bc4add89f634734d82f14bc60d2a09a56"
+ },
+ "found": {
+  "type": "application_form",
+  "problem": null,
+  "first": {
+   "values": {
+    "business_name": {
+     "value": "Pennywether Café",
+     "words": "Pennywether Café",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Lucan Bellwether-Ashby",
+     "words": "Lucan Bellwether-Ashby",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-12-12",
+     "words": "12-12-2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "77000.00",
+     "words": "77,000.00",
+     "page": 1
+    },
+    "term_months": {
+     "value": "24",
+     "words": "24",
+     "page": 1
+    },
+    "purpose": {
+     "value": "Kit and tools",
+     "words": "Kit and tools",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "109000.00",
+     "words": "109,000.00",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "175.00",
+     "words": "175.00",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "56000.00",
+     "words": "56,000.00",
+     "page": 1
+    },
+    "signed": {
+     "value": "yes",
+     "words": "Sign here to confirm your answers are true",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "business_name": {
+     "value": "Pennywether Café",
+     "words": "Pennywether Café",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Lucan Bellwether-Ashby",
+     "words": "Lucan Bellwether-Ashby",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-12-12",
+     "words": "12-12-2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "77000.00",
+     "words": "77,000.00",
+     "page": 1
+    },
+    "term_months": {
+     "value": "24",
+     "words": "24",
+     "page": 1
+    },
+    "purpose": {
+     "value": "Kit and tools",
+     "words": "Kit and tools",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "109000.00",
+     "words": "109,000.00",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "175.00",
+     "words": "175.00",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "56000.00",
+     "words": "56,000.00",
+     "page": 1
+    },
+    "signed": {
+     "value": "yes",
+     "words": null,
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": true,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5577,
+     "outputTokens": 433
+    },
+    "error": null,
+    "latencyMs": 4043,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5676,
+     "outputTokens": 1657
+    },
+    "error": null,
+    "latencyMs": 7440,
+    "detail": null
+   }
+  ]
+ }
+}

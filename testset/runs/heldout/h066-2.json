@@ -1,0 +1,358 @@
+{
+ "id": "h066",
+ "run": 2,
+ "read_at": "2026-12-25T16:35:37+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 8.9,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "4991c1166b8b1ff8d52feff60194d452e744fd7f5b851d00c12476a19bf6e7b3"
+ },
+ "found": {
+  "type": "invoice",
+  "problem": null,
+  "first": {
+   "values": {
+    "supplier": {
+     "value": "Oakenledge Timber Yard",
+     "words": "Oakenledge Timber Yard",
+     "page": 1
+    },
+    "customer": {
+     "value": "Hollowreed Joinery",
+     "words": "Hollowreed Joinery",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "INV-TY-59108",
+     "words": "INV-TY-59108",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-09-28",
+     "words": "2026-09-28",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-10-12",
+     "words": "2026-10-12",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "3609.17",
+     "words": "$3,609.17",
+     "page": 1
+    },
+    "tax": {
+     "value": "324.83",
+     "words": "$324.83",
+     "page": 1
+    },
+    "total": {
+     "value": "3934.00",
+     "words": "$3,934.00",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Birch plywood sheet 18 mm",
+      "words": "Birch plywood sheet 18 mm",
+      "page": 1
+     },
+     "quantity": {
+      "value": "2",
+      "words": "2",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "80.49",
+      "words": "$80.49",
+      "page": 1
+     },
+     "line_total": {
+      "value": "160.98",
+      "words": "$160.98",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Oak board 25 mm, per metre",
+      "words": "Oak board 25 mm, per metre",
+      "page": 1
+     },
+     "quantity": {
+      "value": "7",
+      "words": "7",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "100.95",
+      "words": "$100.95",
+      "page": 1
+     },
+     "line_total": {
+      "value": "706.65",
+      "words": "$706.65",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Brass hinges, box of 20",
+      "words": "Brass hinges, box of 20",
+      "page": 1
+     },
+     "quantity": {
+      "value": "6",
+      "words": "6",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "110.84",
+      "words": "$110.84",
+      "page": 1
+     },
+     "line_total": {
+      "value": "665.04",
+      "words": "$665.04",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Pine batten, bundle of 10",
+      "words": "Pine batten, bundle of 10",
+      "page": 1
+     },
+     "quantity": {
+      "value": "10",
+      "words": "10",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "125.45",
+      "words": "$125.45",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1254.50",
+      "words": "$1,254.50",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Sanding discs, pack of 50",
+      "words": "Sanding discs, pack of 50",
+      "page": 1
+     },
+     "quantity": {
+      "value": "12",
+      "words": "12",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "68.50",
+      "words": "$68.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "822.00",
+      "words": "$822.00",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "supplier": {
+     "value": "Oakenledge Timber Yard",
+     "words": "Oakenledge Timber Yard",
+     "page": 1
+    },
+    "customer": {
+     "value": "Hollowreed Joinery",
+     "words": "Hollowreed Joinery",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "INV-TY-59108",
+     "words": "Our ref: INV-TY-59108",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-09-28",
+     "words": "Dated: 2026-09-28",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-10-12",
+     "words": "Settle by: 2026-10-12",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "3609.17",
+     "words": "$3,609.17",
+     "page": 1
+    },
+    "tax": {
+     "value": "324.83",
+     "words": "$324.83",
+     "page": 1
+    },
+    "total": {
+     "value": "3934.00",
+     "words": "$3,934.00",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Birch plywood sheet 18 mm",
+      "words": "Birch plywood sheet 18 mm",
+      "page": 1
+     },
+     "quantity": {
+      "value": "2",
+      "words": "2",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "80.49",
+      "words": "$80.49",
+      "page": 1
+     },
+     "line_total": {
+      "value": "160.98",
+      "words": "$160.98",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Oak board 25 mm, per metre",
+      "words": "Oak board 25 mm, per metre",
+      "page": 1
+     },
+     "quantity": {
+      "value": "7",
+      "words": "7",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "100.95",
+      "words": "$100.95",
+      "page": 1
+     },
+     "line_total": {
+      "value": "706.65",
+      "words": "$706.65",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Brass hinges, box of 20",
+      "words": "Brass hinges, box of 20",
+      "page": 1
+     },
+     "quantity": {
+      "value": "6",
+      "words": "6",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "110.84",
+      "words": "$110.84",
+      "page": 1
+     },
+     "line_total": {
+      "value": "665.04",
+      "words": "$665.04",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Pine batten, bundle of 10",
+      "words": "Pine batten, bundle of 10",
+      "page": 1
+     },
+     "quantity": {
+      "value": "10",
+      "words": "10",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "125.45",
+      "words": "$125.45",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1254.50",
+      "words": "$1,254.50",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Sanding discs, pack of 50",
+      "words": "Sanding discs, pack of 50",
+      "page": 1
+     },
+     "quantity": {
+      "value": "12",
+      "words": "12",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "68.50",
+      "words": "$68.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "822.00",
+      "words": "$822.00",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5577,
+     "outputTokens": 997
+    },
+    "error": null,
+    "latencyMs": 6293,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5676,
+     "outputTokens": 2281
+    },
+    "error": null,
+    "latencyMs": 8919,
+    "detail": null
+   }
+  ]
+ }
+}

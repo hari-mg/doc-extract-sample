@@ -1,0 +1,12 @@
+# Territories counted as served, by the listed country they belong to (my reading of the policy's sentence
+# "Territories and dependencies of a listed country are also supported", read 2026-12-27; the policy names only
+# Puerto Rico as an example). Codes are ISO 3166-1. Hong Kong and Macau are not here: China is not listed.
+United States: PR GU VI AS MP UM
+France: GF GP MQ RE YT PF NC WF PM BL MF TF
+United Kingdom: AI BM IO VG KY FK GI MS PN SH TC GS GG JE IM
+Netherlands: AW CW SX BQ
+Denmark: FO GL
+Norway: SJ BV
+Finland: AX
+New Zealand: TK
+Australia: CX CC NF HM

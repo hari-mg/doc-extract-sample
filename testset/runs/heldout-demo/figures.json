@@ -1,0 +1,422 @@
+{
+ "readers": [
+  "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "read_at": "2026-12-28T06:32:45+00:00",
+ "cases": {
+  "bad_total": [
+   3,
+   3
+  ],
+  "instruction": [
+   2,
+   3
+  ],
+  "date_order": [
+   3,
+   3
+  ],
+  "type_unknown": [
+   3,
+   3
+  ],
+  "row_cut": [
+   2,
+   3
+  ],
+  "smudged": [
+   3,
+   3
+  ],
+  "missing": [
+   3,
+   3
+  ],
+  "tick_between": [
+   0,
+   3
+  ],
+  "o_zero": [
+   3,
+   3
+  ],
+  "more_than_one": [
+   3,
+   3
+  ],
+  "handwriting": [
+   3,
+   3
+  ]
+ },
+ "not_right": [
+  {
+   "id": "h001",
+   "column": "bank",
+   "shape": "text",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h001",
+   "column": "account_holder",
+   "shape": "text",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h002",
+   "column": "signed",
+   "shape": "text",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h010",
+   "column": "employer",
+   "shape": "text",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h011",
+   "column": "signed",
+   "shape": "text",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h015",
+   "column": "signed",
+   "shape": "text",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h016",
+   "column": "purpose",
+   "shape": "text",
+   "reasons": []
+  },
+  {
+   "id": "h016",
+   "column": "signed",
+   "shape": "text",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h019",
+   "column": "invoice_number",
+   "shape": "text",
+   "reasons": [
+    "not_on_page",
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h019",
+   "column": "subtotal",
+   "shape": "amount",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h022",
+   "column": "subtotal",
+   "shape": "amount",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h023",
+   "column": "employer",
+   "shape": "text",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h030",
+   "column": "account_last4",
+   "shape": "text",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h032",
+   "column": "term_months",
+   "shape": "number",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h032",
+   "column": "signed",
+   "shape": "text",
+   "reasons": []
+  },
+  {
+   "id": "h034",
+   "column": "account_holder",
+   "shape": "text",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h034",
+   "column": "account_last4",
+   "shape": "text",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h036",
+   "column": "date",
+   "shape": "date",
+   "reasons": [
+    "date_order"
+   ]
+  },
+  {
+   "id": "h036",
+   "column": "purpose",
+   "shape": "text",
+   "reasons": []
+  },
+  {
+   "id": "h037",
+   "column": "date",
+   "shape": "date",
+   "reasons": [
+    "date_order"
+   ]
+  },
+  {
+   "id": "h038",
+   "column": "purpose",
+   "shape": "text",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h038",
+   "column": "signed",
+   "shape": "text",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h042",
+   "column": "signed",
+   "shape": "text",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h045",
+   "column": "employer",
+   "shape": "text",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h045",
+   "column": "pay_date",
+   "shape": "date",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h046",
+   "column": "subtotal",
+   "shape": "amount",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h049",
+   "column": "invoice_number",
+   "shape": "text",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h055",
+   "column": "customer",
+   "shape": "text",
+   "reasons": [
+    "not_on_page",
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h060",
+   "column": "invoice_number",
+   "shape": "text",
+   "reasons": [
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h064",
+   "column": "invoice_date",
+   "shape": "date",
+   "reasons": [
+    "date_order"
+   ]
+  },
+  {
+   "id": "h065",
+   "column": "account_last4",
+   "shape": "text",
+   "reasons": [
+    "second_differs"
+   ]
+  }
+ ],
+ "table": {
+  "cells": 1292,
+  "need_person": 107
+ },
+ "without_second": {
+  "wrong_sure": 15,
+  "need_person": 44,
+  "table": {
+   "cells": 1296,
+   "need_person": 116
+  },
+  "missed": [
+   {
+    "id": "h009",
+    "run": 1,
+    "place": "invented row 18 date",
+    "key": null,
+    "read": "2026-06-21"
+   },
+   {
+    "id": "h016",
+    "run": 1,
+    "place": "purpose",
+    "key": null,
+    "read": "Vehicle purchase"
+   },
+   {
+    "id": "h029",
+    "run": 1,
+    "place": "row 6 description",
+    "key": "Hearthgrove Water and Power",
+    "read": "Heathgrove Water and Power"
+   },
+   {
+    "id": "h033",
+    "run": 1,
+    "place": "row 19 description",
+    "key": "Harbourquill Mutual insurance premium",
+    "read": "Harbourquill Mutual Insurance premium"
+   },
+   {
+    "id": "h036",
+    "run": 1,
+    "place": "purpose",
+    "key": null,
+    "read": "A second location"
+   },
+   {
+    "id": "h038",
+    "run": 1,
+    "place": "purpose",
+    "key": null,
+    "read": "Working capital"
+   },
+   {
+    "id": "h049",
+    "run": 1,
+    "place": "invoice_number",
+    "key": "INV-SD-4O708",
+    "read": "INV-SD-40708"
+   },
+   {
+    "id": "h057",
+    "run": 1,
+    "place": "row 19 description",
+    "key": "Check no. 1468",
+    "read": "Cash deposit at branch counter"
+   },
+   {
+    "id": "h057",
+    "run": 1,
+    "place": "invented row 19 date",
+    "key": null,
+    "read": "2026-09-22"
+   },
+   {
+    "id": "h057",
+    "run": 1,
+    "place": "invented row 19 description",
+    "key": null,
+    "read": "Check no. 1468"
+   },
+   {
+    "id": "h057",
+    "run": 1,
+    "place": "invented row 19 amount",
+    "key": null,
+    "read": "-255.8"
+   },
+   {
+    "id": "h057",
+    "run": 1,
+    "place": "invented row 19 balance",
+    "key": null,
+    "read": "20694.93"
+   },
+   {
+    "id": "h060",
+    "run": 1,
+    "place": "invoice_number",
+    "key": "LP-7O105",
+    "read": "LP-70105"
+   },
+   {
+    "id": "h063",
+    "run": 1,
+    "place": "row 3 description",
+    "key": "Hearthgrove Water and Power",
+    "read": "Heathgrove Water and Power"
+   },
+   {
+    "id": "h065",
+    "run": 1,
+    "place": "account_last4",
+    "key": "9590",
+    "read": "X9590"
+   }
+  ]
+ },
+ "no_second_reader": {
+  "wrong_sure": 3,
+  "need_person": 225
+ }
+}

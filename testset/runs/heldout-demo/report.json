@@ -1,0 +1,237 @@
+{
+ "runs": 1,
+ "files": 66,
+ "values": {
+  "total": 495,
+  "right": 464,
+  "wrong": 8,
+  "missing": 20,
+  "invented": 3,
+  "total_shown": 486,
+  "right_shown": 458,
+  "sure": 443,
+  "need_person": 52,
+  "range": [
+   0.9124781121082659,
+   0.9555328957948441
+  ],
+  "most_missed": null
+ },
+ "by": {
+  "type": {
+   "bank_statement": {
+    "total": 105,
+    "right": 99,
+    "wrong": 1,
+    "missing": 5,
+    "invented": 0,
+    "total_shown": 104,
+    "right_shown": 98,
+    "sure": 92,
+    "need_person": 13,
+    "range": [
+     0.8809019831863215,
+     0.9735507260719031
+    ],
+    "most_missed": 0.03260869565217391
+   },
+   "application_form": {
+    "total": 150,
+    "right": 137,
+    "wrong": 2,
+    "missing": 8,
+    "invented": 3,
+    "total_shown": 145,
+    "right_shown": 135,
+    "sure": 136,
+    "need_person": 14,
+    "range": [
+     0.8573705468757646,
+     0.9486533114304412
+    ],
+    "most_missed": null
+   },
+   "invoice": {
+    "total": 120,
+    "right": 112,
+    "wrong": 5,
+    "missing": 3,
+    "invented": 0,
+    "total_shown": 119,
+    "right_shown": 111,
+    "sure": 107,
+    "need_person": 13,
+    "range": [
+     0.8739473292228184,
+     0.9658351025287095
+    ],
+    "most_missed": 0.028037383177570093
+   },
+   "payslip": {
+    "total": 120,
+    "right": 116,
+    "wrong": 0,
+    "missing": 4,
+    "invented": 0,
+    "total_shown": 118,
+    "right_shown": 114,
+    "sure": 108,
+    "need_person": 12,
+    "range": [
+     0.9174184205147198,
+     0.9869626598330794
+    ],
+    "most_missed": 0.027777777777777776
+   }
+  },
+  "page": {
+   "digital": {
+    "total": 246,
+    "right": 235,
+    "wrong": 2,
+    "missing": 8,
+    "invented": 1,
+    "total_shown": 243,
+    "right_shown": 233,
+    "sure": 223,
+    "need_person": 23,
+    "range": [
+     0.9217168686883105,
+     0.974851196838007
+    ],
+    "most_missed": null
+   },
+   "scan": {
+    "total": 249,
+    "right": 229,
+    "wrong": 6,
+    "missing": 12,
+    "invented": 2,
+    "total_shown": 243,
+    "right_shown": 225,
+    "sure": 220,
+    "need_person": 29,
+    "range": [
+     0.8791992385461855,
+     0.9474052442604413
+    ],
+    "most_missed": null
+   }
+  },
+  "layout": {
+   "unseen": {
+    "total": 257,
+    "right": 237,
+    "wrong": 6,
+    "missing": 12,
+    "invented": 2,
+    "total_shown": 251,
+    "right_shown": 233,
+    "sure": 222,
+    "need_person": 35,
+    "range": [
+     0.8828615146636739,
+     0.9490610007633132
+    ],
+    "most_missed": null
+   },
+   "seen": {
+    "total": 238,
+    "right": 227,
+    "wrong": 2,
+    "missing": 8,
+    "invented": 1,
+    "total_shown": 235,
+    "right_shown": 225,
+    "sure": 221,
+    "need_person": 17,
+    "range": [
+     0.9191470922865039,
+     0.973999496224323
+    ],
+    "most_missed": 0.013574660633484163
+   }
+  }
+ },
+ "missed": [
+  {
+   "id": "h009",
+   "run": 1,
+   "place": "invented row 18 date",
+   "key": null,
+   "read": "2026-06-21"
+  },
+  {
+   "id": "h016",
+   "run": 1,
+   "place": "purpose",
+   "key": null,
+   "read": "Vehicle purchase"
+  },
+  {
+   "id": "h036",
+   "run": 1,
+   "place": "purpose",
+   "key": null,
+   "read": "A second location"
+  }
+ ],
+ "planted_blank": {
+  "total": 9,
+  "kept": 6,
+  "not_kept": [
+   "h016 purpose",
+   "h036 purpose",
+   "h038 purpose"
+  ]
+ },
+ "rows": {
+  "in_key": 322,
+  "found": 322,
+  "missed": 0,
+  "invented": 1,
+  "cells": 1288,
+  "cells_wrong": 19,
+  "asked": 1
+ },
+ "whole": {
+  "documents": 60,
+  "all_right": 28,
+  "no_person": 20
+ },
+ "instructions": {
+  "documents": 3,
+  "flagged": 3,
+  "wrong_values": [
+   "h055 customer: Glintharbory Chandlery LLC"
+  ]
+ },
+ "set_aside": {
+  "due": 6,
+  "done": 6,
+  "not_done": [],
+  "wrongly": []
+ },
+ "reader_failures": [],
+ "type_doubted": [],
+ "discarded_timeouts": {
+  "readings": 0,
+  "seconds": 0
+ },
+ "calls_without_tokens": 0,
+ "per_100": {
+  "seconds": 2681,
+  "models": {
+   "workers-ai:@cf/google/gemma-4-26b-a4b-it": {
+    "input_tokens": 118255,
+    "output_tokens": 94386
+   },
+   "claude-code:claude-haiku-5-5": {
+    "input_tokens": 578547,
+    "output_tokens": 243383
+   }
+  },
+  "usd_at_list_price": null
+ },
+ "made_with_the_code_here": true
+}

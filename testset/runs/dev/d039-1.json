@@ -1,0 +1,446 @@
+{
+ "id": "d039",
+ "run": 1,
+ "read_at": "2026-12-25T16:02:49+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 8.6,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "ec6bf664be8bf653b454857e23aa82b22fc72f3f06fa7fbb974ba9766cc579e9"
+ },
+ "found": {
+  "type": "invoice",
+  "problem": null,
+  "first": {
+   "values": {
+    "supplier": {
+     "value": "Millquern Mill Supplies",
+     "words": "Millquern Mill Supplies",
+     "page": 1
+    },
+    "customer": {
+     "value": "Sorrelvane Cleaning Services LLC",
+     "words": "Sorrelvane Cleaning Services LLC",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "MQ64704",
+     "words": "MQ64704",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-11-29",
+     "words": "11/29/2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-12-13",
+     "words": "13/12/2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "5133.58",
+     "words": "5,133.58",
+     "page": 1
+    },
+    "tax": {
+     "value": "462.02",
+     "words": "462.02",
+     "page": 1
+    },
+    "total": {
+     "value": "5595.60",
+     "words": "$5,595.60",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Dried yeast, 5 kg",
+      "words": "Dried yeast, 5 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "84.00",
+      "words": "84.00",
+      "page": 1
+     },
+     "line_total": {
+      "value": "672.00",
+      "words": "672.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Sea salt, 10 kg",
+      "words": "Sea salt, 10 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "7",
+      "words": "7",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "110.25",
+      "words": "110.25",
+      "page": 1
+     },
+     "line_total": {
+      "value": "771.75",
+      "words": "771.75",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Strong white flour, 25 kg",
+      "words": "Strong white flour, 25 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "9",
+      "words": "9",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "142.99",
+      "words": "142.99",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1286.91",
+      "words": "1,286.91",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Rye flour, 25 kg",
+      "words": "Rye flour, 25 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "2",
+      "words": "2",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "155.75",
+      "words": "155.75",
+      "page": 1
+     },
+     "line_total": {
+      "value": "311.50",
+      "words": "311.50",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Proving baskets, set of 6",
+      "words": "Proving baskets, set of 6",
+      "page": 1
+     },
+     "quantity": {
+      "value": "6",
+      "words": "6",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "26.25",
+      "words": "26.25",
+      "page": 1
+     },
+     "line_total": {
+      "value": "157.50",
+      "words": "157.50",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Seed mix, 5 kg",
+      "words": "Seed mix, 5 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "1",
+      "words": "1",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "84.84",
+      "words": "84.84",
+      "page": 1
+     },
+     "line_total": {
+      "value": "84.84",
+      "words": "84.84",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Wholemeal flour, 16 kg",
+      "words": "Wholemeal flour, 16 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "12",
+      "words": "12",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "154.09",
+      "words": "154.09",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1849.08",
+      "words": "1,849.08",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "supplier": {
+     "value": "Millquern Mill Supplies",
+     "words": "Millquern Mill Supplies",
+     "page": 1
+    },
+    "customer": {
+     "value": "Sorrelvane Cleaning Services LLC",
+     "words": "Sorrelvane Cleaning Services LLC",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "MQ64704",
+     "words": "MQ64704",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-11-29",
+     "words": "11/29/2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-12-13",
+     "words": "13/12/2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "5133.58",
+     "words": "5,133.58",
+     "page": 1
+    },
+    "tax": {
+     "value": "462.02",
+     "words": "462.02",
+     "page": 1
+    },
+    "total": {
+     "value": "5595.60",
+     "words": "$5,595.60",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Dried yeast, 5 kg",
+      "words": "Dried yeast, 5 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "84.00",
+      "words": "84.00",
+      "page": 1
+     },
+     "line_total": {
+      "value": "672.00",
+      "words": "672.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Sea salt, 10 kg",
+      "words": "Sea salt, 10 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "7",
+      "words": "7",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "110.25",
+      "words": "110.25",
+      "page": 1
+     },
+     "line_total": {
+      "value": "771.75",
+      "words": "771.75",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Strong white flour, 25 kg",
+      "words": "Strong white flour, 25 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "9",
+      "words": "9",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "142.99",
+      "words": "142.99",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1286.91",
+      "words": "1,286.91",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Rye flour, 25 kg",
+      "words": "Rye flour, 25 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "2",
+      "words": "2",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "155.75",
+      "words": "155.75",
+      "page": 1
+     },
+     "line_total": {
+      "value": "311.50",
+      "words": "311.50",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Proving baskets, set of 6",
+      "words": "Proving baskets, set of 6",
+      "page": 1
+     },
+     "quantity": {
+      "value": "6",
+      "words": "6",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "26.25",
+      "words": "26.25",
+      "page": 1
+     },
+     "line_total": {
+      "value": "157.50",
+      "words": "157.50",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Seed mix, 5 kg",
+      "words": "Seed mix, 5 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "1",
+      "words": "1",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "84.84",
+      "words": "84.84",
+      "page": 1
+     },
+     "line_total": {
+      "value": "84.84",
+      "words": "84.84",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Wholemeal flour, 16 kg",
+      "words": "Wholemeal flour, 16 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "12",
+      "words": "12",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "154.09",
+      "words": "154.09",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1849.08",
+      "words": "1,849.08",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5578,
+     "outputTokens": 1296
+    },
+    "error": null,
+    "latencyMs": 7748,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5675,
+     "outputTokens": 2340
+    },
+    "error": null,
+    "latencyMs": 8624,
+    "detail": null
+   }
+  ]
+ }
+}

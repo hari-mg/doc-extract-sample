@@ -1,0 +1,136 @@
+{
+ "id": "d029",
+ "run": 3,
+ "read_at": "2026-12-25T15:59:16+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 7.7,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "eb0631c6d6240c9dab8afd2700cf114ac9acb011b965fd6a2c01a8485cb5fa82"
+ },
+ "found": {
+  "type": "payslip",
+  "problem": null,
+  "first": {
+   "values": {
+    "employer": {
+     "value": "Glintharbor Chandlery LLC",
+     "words": "Glintharbor Chandlery LLC",
+     "page": 1
+    },
+    "employee": {
+     "value": "Jovan Duskell",
+     "words": "Jovan Duskell",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-10-31",
+     "words": "10/31/2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-10-01",
+     "words": "10/01/2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-10-31",
+     "words": "10/31/2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "3415.00",
+     "words": "3,415.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "1142.73",
+     "words": "1,142.73",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "2317.27",
+     "words": "$2,317.27",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "employer": {
+     "value": "Glintharbor Chandlery LLC",
+     "words": "Glintharbor Chandlery LLC",
+     "page": 1
+    },
+    "employee": {
+     "value": "Jovan Duskell",
+     "words": "Jovan Duskell",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-10-31",
+     "words": "10/31/2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-10-01",
+     "words": "10/01/2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-10-31",
+     "words": "10/31/2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "3415.00",
+     "words": "3,415.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "1142.73",
+     "words": "1,142.73",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "2317.27",
+     "words": "$2,317.27",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 4587,
+     "outputTokens": 325
+    },
+    "error": null,
+    "latencyMs": 3405,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 4687,
+     "outputTokens": 1504
+    },
+    "error": null,
+    "latencyMs": 7655,
+    "detail": null
+   }
+  ]
+ }
+}

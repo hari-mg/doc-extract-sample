@@ -1,0 +1,270 @@
+{
+ "id": "h024",
+ "run": 1,
+ "read_at": "2026-12-28T06:11:28+00:00",
+ "readers": [
+  "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 17.6,
+ "made_with": {
+  "code": "a99d33d3d471434b42518477f1c8c74ed3934da9102b76724a3ae747515e424d",
+  "file": "8c89ab6a8ec32e047f21c8aace06ee6d1df356019a0516a97765545abb8055c0"
+ },
+ "found": {
+  "type": "invoice",
+  "problem": null,
+  "first": {
+   "values": {
+    "supplier": {
+     "value": "Fernquill Paper and Ink",
+     "words": "Fernquill Paper and Ink",
+     "page": 1
+    },
+    "customer": {
+     "value": "Barrowquay Bakery",
+     "words": "Barrowquay Bakery",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "INV-FP-45798",
+     "words": "INV-FP-45798",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-10-28",
+     "words": "2026-10-28",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-11-18",
+     "words": "2026-11-18",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "2454.16",
+     "words": "$2,454.16",
+     "page": 1
+    },
+    "tax": {
+     "value": "220.87",
+     "words": "$220.87",
+     "page": 1
+    },
+    "total": {
+     "value": "2675.03",
+     "words": "$2,675.03",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "A3 silk card, 250 sheets",
+      "words": "A3 silk card, 250 sheets",
+      "page": 1
+     },
+     "quantity": {
+      "value": "3",
+      "words": "3",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "34.2",
+      "words": "$34.20",
+      "page": 1
+     },
+     "line_total": {
+      "value": "102.6",
+      "words": "$102.60",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Recycled A4, box of 5 reams",
+      "words": "Recycled A4, box of 5 reams",
+      "page": 1
+     },
+     "quantity": {
+      "value": "9",
+      "words": "9",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "158.84",
+      "words": "$158.84",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1429.56",
+      "words": "$1,429.56",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Binding combs, 50",
+      "words": "Binding combs, 50",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "115.25",
+      "words": "$115.25",
+      "page": 1
+     },
+     "line_total": {
+      "value": "922.0",
+      "words": "$922.00",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "supplier": {
+     "value": "Fernquill Paper and Ink",
+     "words": "Fernquill Paper and Ink",
+     "page": 1
+    },
+    "customer": {
+     "value": "Barrowquay Bakery",
+     "words": "Barrowquay Bakery",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "INV-FP-45798",
+     "words": "INV-FP-45798",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-10-28",
+     "words": "2026-10-28",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-11-18",
+     "words": "2026-11-18",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "2454.16",
+     "words": "$2,454.16",
+     "page": 1
+    },
+    "tax": {
+     "value": "220.87",
+     "words": "$220.87",
+     "page": 1
+    },
+    "total": {
+     "value": "2675.03",
+     "words": "$2,675.03",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "A3 silk card, 250 sheets",
+      "words": "A3 silk card, 250 sheets",
+      "page": 1
+     },
+     "quantity": {
+      "value": "3",
+      "words": "3",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "34.20",
+      "words": "$34.20",
+      "page": 1
+     },
+     "line_total": {
+      "value": "102.60",
+      "words": "$102.60",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Recycled A4, box of 5 reams",
+      "words": "Recycled A4, box of 5 reams",
+      "page": 1
+     },
+     "quantity": {
+      "value": "9",
+      "words": "9",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "158.84",
+      "words": "$158.84",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1429.56",
+      "words": "$1,429.56",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Binding combs, 50",
+      "words": "Binding combs, 50",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "115.25",
+      "words": "$115.25",
+      "page": 1
+     },
+     "line_total": {
+      "value": "922.00",
+      "words": "$922.00",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "usage": {
+     "inputTokens": 1158,
+     "outputTokens": 676
+    },
+    "error": null,
+    "latencyMs": 17578,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5675,
+     "outputTokens": 1783
+    },
+    "error": null,
+    "latencyMs": 7343,
+    "detail": null
+   }
+  ]
+ }
+}

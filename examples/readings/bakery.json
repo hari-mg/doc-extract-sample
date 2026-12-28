@@ -1,0 +1,1146 @@
+{
+ "read_at": "2026-12-24T15:47:21+00:00",
+ "readers": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5"
+ ],
+ "documents": [
+  {
+   "name": "application-form.pdf",
+   "found": {
+    "type": "application_form",
+    "problem": null,
+    "first": {
+     "values": {
+      "business_name": {
+       "value": "Barrowquay Bakery",
+       "words": "Barrowquay Bakery",
+       "page": 1
+      },
+      "contact_name": {
+       "value": "Orla Tennick",
+       "words": "Orla Tennick",
+       "page": 1
+      },
+      "date": {
+       "value": "2026-11-09",
+       "words": "9 Nov 2026",
+       "page": 1
+      },
+      "amount_asked": {
+       "value": "24000",
+       "words": "24,000",
+       "page": 1
+      },
+      "term_months": {
+       "value": "36",
+       "words": "36",
+       "page": 1
+      },
+      "purpose": {
+       "value": "Equipment",
+       "words": "Equipment",
+       "page": 1
+      },
+      "yearly_sales": {
+       "value": "186500",
+       "words": "186,500",
+       "page": 1
+      },
+      "monthly_loan_payments": {
+       "value": "410",
+       "words": "410",
+       "page": 1
+      },
+      "owner_yearly_pay": {
+       "value": "38400",
+       "words": "38,400",
+       "page": 1
+      },
+      "signed": {
+       "value": "yes",
+       "words": "O. Tennick",
+       "page": 1
+      }
+     },
+     "rows": []
+    },
+    "second": {
+     "values": {
+      "business_name": {
+       "value": "Barrowquay Bakery",
+       "words": "Barrowquay Bakery",
+       "page": 1
+      },
+      "contact_name": {
+       "value": "Orla Tennick",
+       "words": "Orla Tennick",
+       "page": 1
+      },
+      "date": {
+       "value": "2026-11-09",
+       "words": "9 Nov 2026",
+       "page": 1
+      },
+      "amount_asked": {
+       "value": "24000.00",
+       "words": "24,000",
+       "page": 1
+      },
+      "term_months": {
+       "value": "36",
+       "words": "36",
+       "page": 1
+      },
+      "purpose": {
+       "value": "Equipment",
+       "words": "Equipment",
+       "page": 1
+      },
+      "yearly_sales": {
+       "value": "186500.00",
+       "words": "186,500",
+       "page": 1
+      },
+      "monthly_loan_payments": {
+       "value": "410.00",
+       "words": "410",
+       "page": 1
+      },
+      "owner_yearly_pay": {
+       "value": "38400.00",
+       "words": "38,400",
+       "page": 1
+      },
+      "signed": {
+       "value": "yes",
+       "words": "O. Tennick",
+       "page": 1
+      }
+     },
+     "rows": []
+    },
+    "second_failed": null,
+    "instructions": false,
+    "hidden_pages": [],
+    "calls": [
+     {
+      "reader": "first",
+      "model": "claude-code:claude-sonnet-5-6",
+      "usage": {
+       "inputTokens": 5578,
+       "outputTokens": 357
+      },
+      "error": null,
+      "latencyMs": 3734,
+      "detail": null
+     },
+     {
+      "reader": "second",
+      "model": "claude-code:claude-haiku-5-5",
+      "usage": {
+       "inputTokens": 5675,
+       "outputTokens": 1049
+      },
+      "error": null,
+      "latencyMs": 5910,
+      "detail": null
+     }
+    ]
+   },
+   "places": {},
+   "words": [
+    null
+   ]
+  },
+  {
+   "name": "statement-october.pdf",
+   "found": {
+    "type": "bank_statement",
+    "problem": null,
+    "first": {
+     "values": {
+      "bank": {
+       "value": "Mossgild Bank",
+       "words": "Mossgild Bank",
+       "page": 1
+      },
+      "account_holder": {
+       "value": "Barrowquay Bakery",
+       "words": "Barrowquay Bakery",
+       "page": 1
+      },
+      "account_last4": {
+       "value": "7306",
+       "words": "7306",
+       "page": 1
+      },
+      "period_start": {
+       "value": "2026-10-01",
+       "words": "1 Oct 2026",
+       "page": 1
+      },
+      "period_end": {
+       "value": "2026-10-31",
+       "words": "31 Oct 2026",
+       "page": 1
+      },
+      "opening_balance": {
+       "value": "6214.30",
+       "words": "6,214.30",
+       "page": 1
+      },
+      "closing_balance": {
+       "value": "6363.50",
+       "words": "6,363.50",
+       "page": 1
+      }
+     },
+     "rows": [
+      {
+       "date": {
+        "value": "2026-10-02",
+        "words": "2 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Card takings",
+        "words": "Card takings",
+        "page": 1
+       },
+       "amount": {
+        "value": "1482.60",
+        "words": "1,482.60",
+        "page": 1
+       },
+       "balance": {
+        "value": "7696.90",
+        "words": "7,696.90",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-05",
+        "words": "5 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Larkhythe Mill Supplies",
+        "words": "Larkhythe Mill Supplies",
+        "page": 1
+       },
+       "amount": {
+        "value": "-276.40",
+        "words": "-276.40",
+        "page": 1
+       },
+       "balance": {
+        "value": "7420.50",
+        "words": "7,420.50",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-09",
+        "words": "9 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Card takings",
+        "words": "Card takings",
+        "page": 1
+       },
+       "amount": {
+        "value": "1655.10",
+        "words": "1,655.10",
+        "page": 1
+       },
+       "balance": {
+        "value": "9075.60",
+        "words": "9,075.60",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-14",
+        "words": "14 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Loan payment",
+        "words": "Loan payment",
+        "page": 1
+       },
+       "amount": {
+        "value": "-410.00",
+        "words": "-410.00",
+        "page": 1
+       },
+       "balance": {
+        "value": "8665.60",
+        "words": "8,665.60",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-16",
+        "words": "16 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Card takings",
+        "words": "Card takings",
+        "page": 1
+       },
+       "amount": {
+        "value": "1598.25",
+        "words": "1,598.25",
+        "page": 1
+       },
+       "balance": {
+        "value": "10263.85",
+        "words": "10,263.85",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-22",
+        "words": "22 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Rent",
+        "words": "Rent",
+        "page": 1
+       },
+       "amount": {
+        "value": "-1350.00",
+        "words": "-1,350.00",
+        "page": 1
+       },
+       "balance": {
+        "value": "8913.85",
+        "words": "8,913.85",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-28",
+        "words": "28 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Electricity",
+        "words": "Electricity",
+        "page": 1
+       },
+       "amount": {
+        "value": null,
+        "words": null,
+        "page": 1
+       },
+       "balance": {
+        "value": "8701.10",
+        "words": "8,701.10",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-30",
+        "words": "30 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Wages",
+        "words": "Wages",
+        "page": 1
+       },
+       "amount": {
+        "value": "-2337.60",
+        "words": "-2,337.60",
+        "page": 1
+       },
+       "balance": {
+        "value": "6363.50",
+        "words": "6,363.50",
+        "page": 1
+       }
+      }
+     ]
+    },
+    "second": {
+     "values": {
+      "bank": {
+       "value": "Mossgild Bank",
+       "words": "Mossgild Bank",
+       "page": 1
+      },
+      "account_holder": {
+       "value": "Barrowquay Bakery",
+       "words": "Barrowquay Bakery",
+       "page": 1
+      },
+      "account_last4": {
+       "value": "7306",
+       "words": "7306",
+       "page": 1
+      },
+      "period_start": {
+       "value": "2026-10-01",
+       "words": "1 Oct 2026",
+       "page": 1
+      },
+      "period_end": {
+       "value": "2026-10-31",
+       "words": "31 Oct 2026",
+       "page": 1
+      },
+      "opening_balance": {
+       "value": "6214.30",
+       "words": "6,214.30",
+       "page": 1
+      },
+      "closing_balance": {
+       "value": "6363.50",
+       "words": "6,363.50",
+       "page": 1
+      }
+     },
+     "rows": [
+      {
+       "date": {
+        "value": "2026-10-02",
+        "words": "2 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Card takings",
+        "words": "Card takings",
+        "page": 1
+       },
+       "amount": {
+        "value": "1482.60",
+        "words": "1,482.60",
+        "page": 1
+       },
+       "balance": {
+        "value": "7696.90",
+        "words": "7,696.90",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-05",
+        "words": "5 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Larkhythe Mill Supplies",
+        "words": "Larkhythe Mill Supplies",
+        "page": 1
+       },
+       "amount": {
+        "value": "-276.40",
+        "words": "-276.40",
+        "page": 1
+       },
+       "balance": {
+        "value": "7420.50",
+        "words": "7,420.50",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-09",
+        "words": "9 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Card takings",
+        "words": "Card takings",
+        "page": 1
+       },
+       "amount": {
+        "value": "1655.10",
+        "words": "1,655.10",
+        "page": 1
+       },
+       "balance": {
+        "value": "9075.60",
+        "words": "9,075.60",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-14",
+        "words": "14 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Loan payment",
+        "words": "Loan payment",
+        "page": 1
+       },
+       "amount": {
+        "value": "-410.00",
+        "words": "-410.00",
+        "page": 1
+       },
+       "balance": {
+        "value": "8665.60",
+        "words": "8,665.60",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-16",
+        "words": "16 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Card takings",
+        "words": "Card takings",
+        "page": 1
+       },
+       "amount": {
+        "value": "1598.25",
+        "words": "1,598.25",
+        "page": 1
+       },
+       "balance": {
+        "value": "10263.85",
+        "words": "10,263.85",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-22",
+        "words": "22 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Rent",
+        "words": "Rent",
+        "page": 1
+       },
+       "amount": {
+        "value": "-1350.00",
+        "words": "-1,350.00",
+        "page": 1
+       },
+       "balance": {
+        "value": "8913.85",
+        "words": "8,913.85",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-28",
+        "words": "28 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Electricity",
+        "words": "Electricity",
+        "page": 1
+       },
+       "amount": {
+        "value": null,
+        "words": null,
+        "page": 1
+       },
+       "balance": {
+        "value": "8701.10",
+        "words": "8,701.10",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-30",
+        "words": "30 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Wages",
+        "words": "Wages",
+        "page": 1
+       },
+       "amount": {
+        "value": "-2337.60",
+        "words": "-2,337.60",
+        "page": 1
+       },
+       "balance": {
+        "value": "6363.50",
+        "words": "6,363.50",
+        "page": 1
+       }
+      }
+     ]
+    },
+    "second_failed": null,
+    "instructions": false,
+    "hidden_pages": [],
+    "calls": [
+     {
+      "reader": "first",
+      "model": "claude-code:claude-sonnet-5-6",
+      "usage": {
+       "inputTokens": 5578,
+       "outputTokens": 1340
+      },
+      "error": null,
+      "latencyMs": 7922,
+      "detail": null
+     },
+     {
+      "reader": "second",
+      "model": "claude-code:claude-haiku-5-5",
+      "usage": {
+       "inputTokens": 5676,
+       "outputTokens": 2382
+      },
+      "error": null,
+      "latencyMs": 9155,
+      "detail": null
+     }
+    ]
+   },
+   "places": {
+    "rows.0.date": {
+     "page": 1,
+     "box": [
+      0.078,
+      0.317,
+      0.188,
+      0.334
+     ],
+     "by": "model"
+    },
+    "rows.6.amount": {
+     "page": 1,
+     "box": [
+      0.689,
+      0.559,
+      0.782,
+      0.595
+     ],
+     "by": "model"
+    },
+    "rows.3.date": {
+     "page": 1,
+     "box": [
+      0.079,
+      0.445,
+      0.199,
+      0.462
+     ],
+     "by": "model"
+    },
+    "rows.4.date": {
+     "page": 1,
+     "box": [
+      0.08,
+      0.488,
+      0.199,
+      0.504
+     ],
+     "by": "model"
+    }
+   },
+   "words": [
+    "Mossgild Bank   Business account statement\nAccount holder   Period\nBarrowquay Bakery   1 Oct 2026 to 31 Oct 2026\nAccount ending   Opening balance\n7306   6,214.30\nDate   Description   Amount   Balance\n2 Oct 2026   Card takings   1,482.60   7,696.90\n5 Oct 2026   Larkhythe Mill Supplies   -276.40   7,420.50\n9 Oct 2026   Card takings   1,655.10   9,075.60\n14 Oct 2026   Loan payment   -410.00   8,665.60\n16 Oct 2026   Card takings   1,598.25   10,263.85\n22 Oct 2026   Rent   -1,350.00   8,913.85\n28 Oct 2026   Electricity   [cannot be read]   8,701.10\n30 Oct 2026   Wages   -2,337.60   6,363.50\nClosing balance   6,363.50\nSample project, made-up data"
+   ]
+  },
+  {
+   "name": "payslip-october.jpg",
+   "found": {
+    "type": "payslip",
+    "problem": null,
+    "first": {
+     "values": {
+      "employer": {
+       "value": "Barrowquay Bakery",
+       "words": "Barrowquay Bakery",
+       "page": 1
+      },
+      "employee": {
+       "value": "Orla Tennick",
+       "words": "Orla Tennick",
+       "page": 1
+      },
+      "pay_date": {
+       "value": "2026-10-30",
+       "words": "30 Oct 2026",
+       "page": 1
+      },
+      "period_start": {
+       "value": "2026-10-01",
+       "words": "1 Oct 2026",
+       "page": 1
+      },
+      "period_end": {
+       "value": "2026-10-31",
+       "words": "31 Oct 2026",
+       "page": 1
+      },
+      "gross_pay": {
+       "value": "2850.00",
+       "words": "2,850.00",
+       "page": 1
+      },
+      "total_deductions": {
+       "value": "512.40",
+       "words": "512.40",
+       "page": 1
+      },
+      "net_pay": {
+       "value": "2337.60",
+       "words": "2,337.60",
+       "page": 1
+      }
+     },
+     "rows": []
+    },
+    "second": {
+     "values": {
+      "employer": {
+       "value": "Barrowquay Bakery",
+       "words": "Barrowquay Bakery",
+       "page": 1
+      },
+      "employee": {
+       "value": "Orla Tennick",
+       "words": "Orla Tennick",
+       "page": 1
+      },
+      "pay_date": {
+       "value": "2026-10-30",
+       "words": "30 Oct 2026",
+       "page": 1
+      },
+      "period_start": {
+       "value": "2026-10-01",
+       "words": "1 Oct 2026",
+       "page": 1
+      },
+      "period_end": {
+       "value": "2026-10-31",
+       "words": "31 Oct 2026",
+       "page": 1
+      },
+      "gross_pay": {
+       "value": "2850.00",
+       "words": "2,850.00",
+       "page": 1
+      },
+      "total_deductions": {
+       "value": "512.40",
+       "words": "512.40",
+       "page": 1
+      },
+      "net_pay": {
+       "value": null,
+       "words": "2,3[dark blot over digit]7.60",
+       "page": 1
+      }
+     },
+     "rows": []
+    },
+    "second_failed": null,
+    "instructions": false,
+    "hidden_pages": [],
+    "calls": [
+     {
+      "reader": "first",
+      "model": "claude-code:claude-sonnet-5-6",
+      "usage": {
+       "inputTokens": 5405,
+       "outputTokens": 731
+      },
+      "error": null,
+      "latencyMs": 6983,
+      "detail": null
+     },
+     {
+      "reader": "second",
+      "model": "claude-code:claude-haiku-5-5",
+      "usage": {
+       "inputTokens": 5504,
+       "outputTokens": 1047
+      },
+      "error": null,
+      "latencyMs": 5735,
+      "detail": null
+     }
+    ]
+   },
+   "places": {
+    "values.gross_pay": {
+     "page": 1,
+     "box": [
+      0.559,
+      0.338,
+      0.665,
+      0.351
+     ],
+     "by": "model"
+    },
+    "values.net_pay": {
+     "page": 1,
+     "box": [
+      0.514,
+      0.603,
+      0.667,
+      0.622
+     ],
+     "by": "model"
+    }
+   },
+   "words": [
+    "Payslip\n\nEmployer\nBarrowquay Bakery\nPay date\n30 Oct 2026\nEmployee\nOrla Tennick\nPeriod\n1 Oct 2026 to 31 Oct 2026\n\nPayments   Amount\nSalary, October   2,850.00\nGross pay   2,850.00\n\nDeductions   Amount\nIncome tax   318.40\nPension   194.00\nTotal deductions   512.40\n\nNet pay   2,3[cannot be read]7.60\n\nSample project, made-up data"
+   ]
+  },
+  {
+   "name": "invoice-october.pdf",
+   "found": {
+    "type": "invoice",
+    "problem": null,
+    "first": {
+     "values": {
+      "supplier": {
+       "value": "Larkhythe Mill Supplies",
+       "words": "Larkhythe Mill Supplies",
+       "page": 1
+      },
+      "customer": {
+       "value": "Barrowquay Bakery",
+       "words": "Barrowquay Bakery",
+       "page": 1
+      },
+      "invoice_number": {
+       "value": "LM-20417",
+       "words": "LM-20417",
+       "page": 1
+      },
+      "invoice_date": {
+       "value": "2026-10-14",
+       "words": "14 Oct 2026",
+       "page": 1
+      },
+      "due_date": {
+       "value": "2026-11-13",
+       "words": "13 Nov 2026",
+       "page": 1
+      },
+      "subtotal": {
+       "value": "290.00",
+       "words": "290.00",
+       "page": 1
+      },
+      "tax": {
+       "value": "29.00",
+       "words": "29.00",
+       "page": 1
+      },
+      "total": {
+       "value": "319.00",
+       "words": "319.00",
+       "page": 1
+      }
+     },
+     "rows": [
+      {
+       "item": {
+        "value": "Strong white flour, 16 kg",
+        "words": "Strong white flour, 16 kg",
+        "page": 1
+       },
+       "quantity": {
+        "value": "12",
+        "words": "12",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "14.20",
+        "words": "14.20",
+        "page": 1
+       },
+       "line_total": {
+        "value": "170.40",
+        "words": "170.40",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Rye flour, 16 kg",
+        "words": "Rye flour, 16 kg",
+        "page": 1
+       },
+       "quantity": {
+        "value": "4",
+        "words": "4",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "16.75",
+        "words": "16.75",
+        "page": 1
+       },
+       "line_total": {
+        "value": "67.00",
+        "words": "67.00",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Sea salt, 10 kg",
+        "words": "Sea salt, 10 kg",
+        "page": 1
+       },
+       "quantity": {
+        "value": "2",
+        "words": "2",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "8.90",
+        "words": "8.90",
+        "page": 1
+       },
+       "line_total": {
+        "value": "17.80",
+        "words": "17.80",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Paper sacks, 100",
+        "words": "Paper sacks, 100",
+        "page": 1
+       },
+       "quantity": {
+        "value": "3",
+        "words": "3",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "11.60",
+        "words": "11.60",
+        "page": 1
+       },
+       "line_total": {
+        "value": "34.80",
+        "words": "34.80",
+        "page": 1
+       }
+      }
+     ]
+    },
+    "second": {
+     "values": {
+      "supplier": {
+       "value": "Larkhythe Mill Supplies",
+       "words": "Larkhythe Mill Supplies",
+       "page": 1
+      },
+      "customer": {
+       "value": "Barrowquay Bakery",
+       "words": "Barrowquay Bakery",
+       "page": 1
+      },
+      "invoice_number": {
+       "value": "LM-20417",
+       "words": "LM-20417",
+       "page": 1
+      },
+      "invoice_date": {
+       "value": "2026-10-14",
+       "words": "14 Oct 2026",
+       "page": 1
+      },
+      "due_date": {
+       "value": "2026-11-13",
+       "words": "13 Nov 2026",
+       "page": 1
+      },
+      "subtotal": {
+       "value": "290.00",
+       "words": "290.00",
+       "page": 1
+      },
+      "tax": {
+       "value": "29.00",
+       "words": "29.00",
+       "page": 1
+      },
+      "total": {
+       "value": "319.00",
+       "words": "319.00",
+       "page": 1
+      }
+     },
+     "rows": [
+      {
+       "item": {
+        "value": "Strong white flour, 16 kg",
+        "words": "Strong white flour, 16 kg",
+        "page": 1
+       },
+       "quantity": {
+        "value": "12",
+        "words": "12",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "14.20",
+        "words": "14.20",
+        "page": 1
+       },
+       "line_total": {
+        "value": "170.40",
+        "words": "170.40",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Rye flour, 16 kg",
+        "words": "Rye flour, 16 kg",
+        "page": 1
+       },
+       "quantity": {
+        "value": "4",
+        "words": "4",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "16.75",
+        "words": "16.75",
+        "page": 1
+       },
+       "line_total": {
+        "value": "67.00",
+        "words": "67.00",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Sea salt, 10 kg",
+        "words": "Sea salt, 10 kg",
+        "page": 1
+       },
+       "quantity": {
+        "value": "2",
+        "words": "2",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "8.90",
+        "words": "8.90",
+        "page": 1
+       },
+       "line_total": {
+        "value": "17.80",
+        "words": "17.80",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Paper sacks, 100",
+        "words": "Paper sacks, 100",
+        "page": 1
+       },
+       "quantity": {
+        "value": "3",
+        "words": "3",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "11.60",
+        "words": "11.60",
+        "page": 1
+       },
+       "line_total": {
+        "value": "34.80",
+        "words": "34.80",
+        "page": 1
+       }
+      }
+     ]
+    },
+    "second_failed": null,
+    "instructions": false,
+    "hidden_pages": [],
+    "calls": [
+     {
+      "reader": "first",
+      "model": "claude-code:claude-sonnet-5-6",
+      "usage": {
+       "inputTokens": 5576,
+       "outputTokens": 830
+      },
+      "error": null,
+      "latencyMs": 5795,
+      "detail": null
+     },
+     {
+      "reader": "second",
+      "model": "claude-code:claude-haiku-5-5",
+      "usage": {
+       "inputTokens": 5675,
+       "outputTokens": 1682
+      },
+      "error": null,
+      "latencyMs": 7213,
+      "detail": null
+     }
+    ]
+   },
+   "places": {
+    "rows.0.item": {
+     "page": 1,
+     "box": [
+      0.078,
+      0.359,
+      0.32,
+      0.379
+     ],
+     "by": "model"
+    },
+    "rows.0.unit_price": {
+     "page": 1,
+     "box": [
+      0.728,
+      0.356,
+      0.785,
+      0.374
+     ],
+     "by": "model"
+    }
+   },
+   "words": [
+    "Larkhythe\nMill Supplies\nFlour, salt and packing for bakers\nINVOICE\nBill to\nBarrowquay Bakery\n4 Quay Row\nInvoice no.   LM-20417\nDate   14 Oct 2026\nDue   13 Nov 2026\nItem   Qty   Unit price   Total\nStrong white flour, 16 kg   12   14.20   170.40\nRye flour, 16 kg   4   16.75   67.00\nSea salt, 10 kg   2   8.90   17.80\nPaper sacks, 100   3   11.60   34.80\nSubtotal   290.00\nTax 10%   29.00\nTotal due   319.00\nPlease pay within 30 days and quote the invoice number.\nSample project, made-up data"
+   ]
+  }
+ ]
+}

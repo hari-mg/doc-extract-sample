@@ -1,0 +1,149 @@
+{
+ "_note": "Sample project, made-up data. Written by design/tools/site-shots.mjs.",
+ "shots": [
+  {
+   "file": "docs/shots/hero.png",
+   "use": "hero",
+   "alt": "The first screen: a date from the accuracy test that the two readers took differently, 5 August and 8 May, one in each colour, with three steps for trying it below.",
+   "dark": "docs/shots/hero-dark.png"
+  },
+  {
+   "file": "docs/shots/home.png",
+   "use": "home",
+   "alt": "A value in doubt: the owner's yearly pay on the form and on the payslip, printed one over the other so that the digits that differ stand apart.",
+   "dark": "docs/shots/home-dark.png"
+  },
+  {
+   "file": "docs/shots/two-readings.png",
+   "feature": "two-readings",
+   "alt": "One date read twice from the same words: the first reader says 5 August, the second says 8 May, each in its own colour, black where they agree.",
+   "dark": "docs/shots/two-readings-dark.png"
+  },
+  {
+   "file": "docs/shots/reasons.png",
+   "feature": "reasons",
+   "alt": "The review screen for net pay: a strip of the payslip with the value marked, the reading, one line saying why it is in doubt, and the queue.",
+   "dark": "docs/shots/reasons-dark.png"
+  },
+  {
+   "file": "docs/shots/checks.png",
+   "feature": "checks",
+   "alt": "The table of six checks, a second reading and five done by code: what each one does, whether it can make a value sure, and which documents it is used on.",
+   "dark": "docs/shots/checks-dark.png"
+  },
+  {
+   "file": "docs/shots/blank.png",
+   "feature": "blank",
+   "alt": "A smudged amount on a bank statement left blank, with the strip of the page that shows the smudge and the choices a person has.",
+   "dark": "docs/shots/blank-dark.png"
+  },
+  {
+   "file": "docs/shots/across-file.png",
+   "feature": "across-file",
+   "alt": "The application form says 38,400 a year and the payslip works out to 34,200: both strips of the pages, side by side, with the reason.",
+   "dark": "docs/shots/across-file-dark.png"
+  },
+  {
+   "file": "docs/shots/spot-check.png",
+   "feature": "spot-check",
+   "alt": "A spot check: a strip of the page and an empty box to type what it says, with both readings kept back until then.",
+   "dark": "docs/shots/spot-check-dark.png"
+  },
+  {
+   "file": "docs/shots/unknown-document.png",
+   "feature": "unknown-document",
+   "alt": "A page that is not clearly one of the four kinds of document, shown to a person who can name its kind or set it aside.",
+   "dark": "docs/shots/unknown-document-dark.png"
+  },
+  {
+   "file": "docs/shots/hidden-words.png",
+   "feature": "hidden-words",
+   "alt": "An invoice with hidden words: a line above the value says so, and that no value was confirmed from them.",
+   "dark": "docs/shots/hidden-words-dark.png"
+  },
+  {
+   "file": "docs/shots/answer.png",
+   "feature": "answer",
+   "alt": "One line saying why a value is in doubt, and the buttons that settle it, each with its shortcut key: accept it, correct it, not on the page, or cannot read it.",
+   "dark": "docs/shots/answer-dark.png"
+  },
+  {
+   "file": "docs/shots/change-history.png",
+   "feature": "change-history",
+   "alt": "The list of changes on a loan file: each answer and each undo, with the value, what it became, who did it and when.",
+   "dark": "docs/shots/change-history-dark.png"
+  },
+  {
+   "file": "docs/shots/whole-document.png",
+   "feature": "whole-document",
+   "alt": "The payslip zoomed in on the value in question, which is marked, with a switch between the picture of the page and its words as text.",
+   "dark": "docs/shots/whole-document-dark.png"
+  },
+  {
+   "file": "docs/shots/results-download.png",
+   "feature": "results-download",
+   "alt": "The results of a loan file as a spreadsheet, with tabs for rows, exceptions and changes, and buttons to download Excel, CSV or JSON.",
+   "dark": "docs/shots/results-download-dark.png"
+  },
+  {
+   "file": "docs/shots/own-types.png",
+   "feature": "own-types",
+   "alt": "The short settings file that describes a payslip, its columns and its sum, beside the values it gives for one payslip.",
+   "dark": "docs/shots/own-types-dark.png"
+  },
+  {
+   "file": "docs/shots/try-a-hard-page.png",
+   "feature": "try-a-hard-page",
+   "alt": "A made-up invoice with a smudged total and a blur, beside the saved reading of it that leaves the total blank and says why.",
+   "dark": "docs/shots/try-a-hard-page-dark.png"
+  },
+  {
+   "file": "docs/shots/accuracy-report.png",
+   "feature": "accuracy-report",
+   "alt": "The accuracy report inside the demo: how many values came out right on documents held back for the test, and how many went to a person.",
+   "dark": "docs/shots/accuracy-report-dark.png"
+  },
+  {
+   "file": "docs/shots/privacy.png",
+   "feature": "privacy",
+   "alt": "The part of How it works headed What is kept: the demo takes no files, and answers stay in the visitor's own browser.",
+   "dark": "docs/shots/privacy-dark.png"
+  },
+  {
+   "file": "docs/shots/live-reading.png",
+   "feature": "live-reading",
+   "alt": "Try a hard page with live reading on: ways to spoil a made-up invoice, a button that reads it, and three live readings left today.",
+   "dark": "docs/shots/live-reading-dark.png"
+  },
+  {
+   "file": "docs/shots/swap-model.png",
+   "feature": "swap-model",
+   "alt": "The part of How it works headed On your own systems: a command-line tool, and a choice of the two AI models that read.",
+   "dark": "docs/shots/swap-model-dark.png"
+  },
+  {
+   "file": "docs/shots/phone.png",
+   "feature": "phone-and-laptop",
+   "alt": "The review screen on a phone: the two strips of the pages, the value in two colours and the buttons to answer it.",
+   "dark": "docs/shots/phone-dark.png"
+  },
+  {
+   "file": "docs/shots/count-store.png",
+   "feature": "count-store",
+   "alt": "The server's settings for where the day's counts are kept: a file on one machine, a PostgreSQL database shared by several, or Firestore on Google Cloud.",
+   "dark": "docs/shots/count-store-dark.png"
+  },
+  {
+   "file": "docs/shots/own-files.png",
+   "feature": "own-files",
+   "alt": "The command-line tool before it reads anything: it names the two models and where the files would go, asks, and on no sends nothing.",
+   "dark": "docs/shots/own-files-dark.png"
+  },
+  {
+   "file": "docs/shots/webhook.png",
+   "feature": "webhook",
+   "alt": "The signed message that carries a loan file's results to another system: its headers, then the values with their state and reason.",
+   "dark": "docs/shots/webhook-dark.png"
+  }
+ ]
+}

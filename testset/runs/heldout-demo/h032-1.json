@@ -1,0 +1,156 @@
+{
+ "id": "h032",
+ "run": 1,
+ "read_at": "2026-12-28T06:14:53+00:00",
+ "readers": [
+  "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 7.9,
+ "made_with": {
+  "code": "a99d33d3d471434b42518477f1c8c74ed3934da9102b76724a3ae747515e424d",
+  "file": "e53505abb0ed739025f6db2134b2f1e9bbce57d16015594235d2002d34ed0491"
+ },
+ "found": {
+  "type": "application_form",
+  "problem": null,
+  "first": {
+   "values": {
+    "business_name": {
+     "value": "Nettlespar Florists",
+     "words": "Nettlespar Florists",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Ilse Varnholt",
+     "words": "Ilse Varnholt",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-11-20",
+     "words": "11/20/2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "99500",
+     "words": "99,500",
+     "page": 1
+    },
+    "term_months": {
+     "value": null,
+     "words": null,
+     "page": null
+    },
+    "purpose": {
+     "value": "Buying stock",
+     "words": "Buying stock",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "896000",
+     "words": "896,000",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "2300",
+     "words": "2,300",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "77500",
+     "words": "77,500",
+     "page": 1
+    },
+    "signed": {
+     "value": null,
+     "words": null,
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "business_name": {
+     "value": "Nettlespar Florists",
+     "words": "Nettlespar Florists",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Ilse Varnholt",
+     "words": "Ilse Varnholt",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-11-20",
+     "words": "11/20/2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "99500.00",
+     "words": "99,500",
+     "page": 1
+    },
+    "term_months": {
+     "value": "36",
+     "words": "36",
+     "page": 1
+    },
+    "purpose": {
+     "value": "Buying stock",
+     "words": "Buying stock",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "896000.00",
+     "words": "896,000",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "2300.00",
+     "words": "2,300",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "77500.00",
+     "words": "77,500",
+     "page": 1
+    },
+    "signed": {
+     "value": null,
+     "words": null,
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "usage": {
+     "inputTokens": 1158,
+     "outputTokens": 309
+    },
+    "error": null,
+    "latencyMs": 7928,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 4686,
+     "outputTokens": 1263
+    },
+    "error": null,
+    "latencyMs": 6077,
+    "detail": null
+   }
+  ]
+ }
+}

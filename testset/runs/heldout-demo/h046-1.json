@@ -1,0 +1,446 @@
+{
+ "id": "h046",
+ "run": 1,
+ "read_at": "2026-12-28T06:21:06+00:00",
+ "readers": [
+  "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 27.9,
+ "made_with": {
+  "code": "a99d33d3d471434b42518477f1c8c74ed3934da9102b76724a3ae747515e424d",
+  "file": "5dff9302ad052e3ee572aca931e19edeec8f578eb9d8c2bfd3cdc4cb1cf3238e"
+ },
+ "found": {
+  "type": "invoice",
+  "problem": null,
+  "first": {
+   "values": {
+    "supplier": {
+     "value": "Cindergale and Sons Commercial Kitchen Equipment and Refrigeration Services",
+     "words": "Cindergale and Sons Commercial Kitchen Equipment and Refrigeration Services",
+     "page": 1
+    },
+    "customer": {
+     "value": "Sorrelvane Cleaning Services LLC",
+     "words": "Sorrelvane Cleaning Services LLC",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "CS/26/10512",
+     "words": "CS/26/10512",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-08-13",
+     "words": "13-Aug-2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-09-12",
+     "words": "12-Sep-2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": null,
+     "words": null,
+     "page": 1
+    },
+    "tax": {
+     "value": "162.76",
+     "words": "162.76",
+     "page": 1
+    },
+    "total": {
+     "value": "3418.03",
+     "words": "3,418.03",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Door seal, upright chiller",
+      "words": "Door seal, upright chiller",
+      "page": 1
+     },
+     "quantity": {
+      "value": "5",
+      "words": "5",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "13.45",
+      "words": "13.45",
+      "page": 1
+     },
+     "line_total": {
+      "value": "67.25",
+      "words": "67.25",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Labour, per hour",
+      "words": "Labour, per hour",
+      "page": 1
+     },
+     "quantity": {
+      "value": "1",
+      "words": "1",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "91.0",
+      "words": "91.00",
+      "page": 1
+     },
+     "line_total": {
+      "value": "91.0",
+      "words": "91.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Compressor service visit",
+      "words": "Compressor service visit",
+      "page": 1
+     },
+     "quantity": {
+      "value": "6",
+      "words": "6",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "134.25",
+      "words": "134.25",
+      "page": 1
+     },
+     "line_total": {
+      "value": "805.5",
+      "words": "805.50",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Oven element, replacement",
+      "words": "Oven element, replacement",
+      "page": 1
+     },
+     "quantity": {
+      "value": "7",
+      "words": "7",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "28.74",
+      "words": "28.74",
+      "page": 1
+     },
+     "line_total": {
+      "value": "201.18",
+      "words": "201.18",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Extraction filter set",
+      "words": "Extraction filter set",
+      "page": 1
+     },
+     "quantity": {
+      "value": "2",
+      "words": "2",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "60.75",
+      "words": "60.75",
+      "page": 1
+     },
+     "line_total": {
+      "value": "121.5",
+      "words": "121.50",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Refrigerant top-up",
+      "words": "Refrigerant top-up",
+      "page": 1
+     },
+     "quantity": {
+      "value": "6",
+      "words": "6",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "86.24",
+      "words": "86.24",
+      "page": 1
+     },
+     "line_total": {
+      "value": "517.44",
+      "words": "517.44",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Call-out charge",
+      "words": "Call-out charge",
+      "page": 1
+     },
+     "quantity": {
+      "value": "12",
+      "words": "12",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "120.95",
+      "words": "120.95",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1451.4",
+      "words": "1,451.40",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "supplier": {
+     "value": "Cindergale and Sons Commercial Kitchen Equipment and Refrigeration Services",
+     "words": "Cindergale and Sons Commercial Kitchen Equipment and Refrigeration Services",
+     "page": 1
+    },
+    "customer": {
+     "value": "Sorrelvane Cleaning Services LLC",
+     "words": "Sorrelvane Cleaning Services LLC",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "CS/26/10512",
+     "words": "CS/26/10512",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-08-13",
+     "words": "13-Aug-2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-09-12",
+     "words": "12-Sep-2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "3255.27",
+     "words": "3,255.27",
+     "page": 1
+    },
+    "tax": {
+     "value": "162.76",
+     "words": "162.76",
+     "page": 1
+    },
+    "total": {
+     "value": "3418.03",
+     "words": "3,418.03",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Door seal, upright chiller",
+      "words": "Door seal, upright chiller",
+      "page": 1
+     },
+     "quantity": {
+      "value": "5",
+      "words": "5",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "13.45",
+      "words": "13.45",
+      "page": 1
+     },
+     "line_total": {
+      "value": "67.25",
+      "words": "67.25",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Labour, per hour",
+      "words": "Labour, per hour",
+      "page": 1
+     },
+     "quantity": {
+      "value": "1",
+      "words": "1",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "91.00",
+      "words": "91.00",
+      "page": 1
+     },
+     "line_total": {
+      "value": "91.00",
+      "words": "91.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Compressor service visit",
+      "words": "Compressor service visit",
+      "page": 1
+     },
+     "quantity": {
+      "value": "6",
+      "words": "6",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "134.25",
+      "words": "134.25",
+      "page": 1
+     },
+     "line_total": {
+      "value": "805.50",
+      "words": "805.50",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Oven element, replacement",
+      "words": "Oven element, replacement",
+      "page": 1
+     },
+     "quantity": {
+      "value": "7",
+      "words": "7",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "28.74",
+      "words": "28.74",
+      "page": 1
+     },
+     "line_total": {
+      "value": "201.18",
+      "words": "201.18",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Extraction filter set",
+      "words": "Extraction filter set",
+      "page": 1
+     },
+     "quantity": {
+      "value": "2",
+      "words": "2",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "60.75",
+      "words": "60.75",
+      "page": 1
+     },
+     "line_total": {
+      "value": "121.50",
+      "words": "121.50",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Refrigerant top-up",
+      "words": "Refrigerant top-up",
+      "page": 1
+     },
+     "quantity": {
+      "value": "6",
+      "words": "6",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "86.24",
+      "words": "86.24",
+      "page": 1
+     },
+     "line_total": {
+      "value": "517.44",
+      "words": "517.44",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Call-out charge",
+      "words": "Call-out charge",
+      "page": 1
+     },
+     "quantity": {
+      "value": "12",
+      "words": "12",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "120.95",
+      "words": "120.95",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1451.40",
+      "words": "1,451.40",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "usage": {
+     "inputTokens": 1158,
+     "outputTokens": 1103
+    },
+    "error": null,
+    "latencyMs": 27883,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5673,
+     "outputTokens": 2406
+    },
+    "error": null,
+    "latencyMs": 9230,
+    "detail": null
+   }
+  ]
+ }
+}

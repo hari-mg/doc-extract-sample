@@ -1,0 +1,136 @@
+{
+ "id": "h014",
+ "run": 2,
+ "read_at": "2026-12-25T16:09:57+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 6.0,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "d75cc9bd73808dccd88344068fcfff12c5b8cea547589a916d99e009765d5ba1"
+ },
+ "found": {
+  "type": "payslip",
+  "problem": null,
+  "first": {
+   "values": {
+    "employer": {
+     "value": "Hollowreed Joinery",
+     "words": "Hollowreed Joinery",
+     "page": 1
+    },
+    "employee": {
+     "value": "Tamsin Vorrelly",
+     "words": "Tamsin Vorrelly",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-08-25",
+     "words": "25 August 2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": null,
+     "words": null,
+     "page": null
+    },
+    "period_end": {
+     "value": "2026-08-31",
+     "words": "31 August 2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "8000.00",
+     "words": "$8,000.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "1731.00",
+     "words": "$1,731.00",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "6269.00",
+     "words": "$6,269.00",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "employer": {
+     "value": "Hollowreed Joinery",
+     "words": "Hollowreed Joinery",
+     "page": 1
+    },
+    "employee": {
+     "value": "Tamsin Vorrelly",
+     "words": "Tamsin Vorrelly",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-08-25",
+     "words": "Paid on 25 August 2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": null,
+     "words": null,
+     "page": null
+    },
+    "period_end": {
+     "value": "2026-08-31",
+     "words": "For the period ending 31 August 2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "8000.00",
+     "words": "$8,000.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "1731.00",
+     "words": "$1,731.00",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "6269.00",
+     "words": "$6,269.00",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5577,
+     "outputTokens": 338
+    },
+    "error": null,
+    "latencyMs": 3664,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5676,
+     "outputTokens": 1358
+    },
+    "error": null,
+    "latencyMs": 6032,
+    "detail": null
+   }
+  ]
+ }
+}

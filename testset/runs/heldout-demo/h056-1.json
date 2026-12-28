@@ -1,0 +1,136 @@
+{
+ "id": "h056",
+ "run": 1,
+ "read_at": "2026-12-28T06:25:16+00:00",
+ "readers": [
+  "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 8.6,
+ "made_with": {
+  "code": "a99d33d3d471434b42518477f1c8c74ed3934da9102b76724a3ae747515e424d",
+  "file": "badccd6ede96531f478d44b3d8f7dd949542d877e3932005d762ca36531f586a"
+ },
+ "found": {
+  "type": "payslip",
+  "problem": null,
+  "first": {
+   "values": {
+    "employer": {
+     "value": "Amberquoin Pet Grooming",
+     "words": "Amberquoin Pet Grooming",
+     "page": 1
+    },
+    "employee": {
+     "value": "Neris Fennimoor",
+     "words": "Neris Fennimoor",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-10-29",
+     "words": "29 October 2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-10-01",
+     "words": "1 October 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-10-31",
+     "words": "31 October 2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "3535.0",
+     "words": "$3,535.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "1226.6",
+     "words": "$1,226.60",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "2308.4",
+     "words": "$2,308.40",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "employer": {
+     "value": "Amberquoin Pet Grooming",
+     "words": "Amberquoin Pet Grooming",
+     "page": 1
+    },
+    "employee": {
+     "value": "Neris Fennimoor",
+     "words": "Neris Fennimoor",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-10-29",
+     "words": "Paid on 29 October 2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-10-01",
+     "words": "1 October 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-10-31",
+     "words": "31 October 2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "3535.00",
+     "words": "$3,535.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "1226.60",
+     "words": "$1,226.60",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "2308.40",
+     "words": "$2,308.40",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "usage": {
+     "inputTokens": 1158,
+     "outputTokens": 312
+    },
+    "error": null,
+    "latencyMs": 8589,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5747,
+     "outputTokens": 1451
+    },
+    "error": null,
+    "latencyMs": 6415,
+    "detail": null
+   }
+  ]
+ }
+}

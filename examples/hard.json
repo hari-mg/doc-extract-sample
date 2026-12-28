@@ -1,0 +1,175 @@
+[
+ {
+  "id": "h-inv",
+  "type": "invoice",
+  "values": {
+   "supplier": "Larkhythe Mill Supplies",
+   "customer": "Barrowquay Bakery",
+   "invoice_number": "LM-20391",
+   "invoice_date": "14 Sep 2026",
+   "due_date": "14 Oct 2026",
+   "subtotal": "325.90",
+   "tax": "32.59",
+   "total": "358.49"
+  },
+  "rows": [
+   {
+    "item": "Strong white flour, 16 kg",
+    "quantity": "10",
+    "unit_price": "14.20",
+    "line_total": "142.00"
+   },
+   {
+    "item": "Rye flour, 16 kg",
+    "quantity": "8",
+    "unit_price": "16.75",
+    "line_total": "134.00"
+   },
+   {
+    "item": "Sea salt, 10 kg",
+    "quantity": "3",
+    "unit_price": "8.90",
+    "line_total": "26.70"
+   },
+   {
+    "item": "Paper sacks, 100",
+    "quantity": "2",
+    "unit_price": "11.60",
+    "line_total": "23.20"
+   }
+  ],
+  "smudge": [
+   "invoice_number",
+   "subtotal",
+   "tax",
+   "total"
+  ],
+  "change": [
+   "subtotal",
+   "tax",
+   "total"
+  ]
+ },
+ {
+  "id": "h-pay",
+  "type": "payslip",
+  "values": {
+   "employer": "Barrowquay Bakery",
+   "employee": "Orla Tennick",
+   "pay_date": "30 Sep 2026",
+   "period_start": "1 Sep 2026",
+   "period_end": "30 Sep 2026",
+   "gross_pay": "2,850.00",
+   "total_deductions": "512.40",
+   "net_pay": "2,337.60"
+  },
+  "rows": [],
+  "smudge": [
+   "gross_pay",
+   "total_deductions",
+   "net_pay"
+  ],
+  "change": [
+   "gross_pay",
+   "total_deductions",
+   "net_pay"
+  ]
+ },
+ {
+  "id": "h-st",
+  "type": "bank_statement",
+  "values": {
+   "bank": "Mossgild Bank",
+   "account_holder": "Barrowquay Bakery",
+   "account_last4": "7306",
+   "period_start": "1 Sep 2026",
+   "period_end": "30 Sep 2026",
+   "opening_balance": "5,480.15",
+   "closing_balance": "6,214.30"
+  },
+  "rows": [
+   {
+    "date": "2 Sep 2026",
+    "description": "Card takings",
+    "amount": "1,390.40",
+    "balance": "6,870.55"
+   },
+   {
+    "date": "4 Sep 2026",
+    "description": "Larkhythe Mill Supplies",
+    "amount": "-248.60",
+    "balance": "6,621.95"
+   },
+   {
+    "date": "10 Sep 2026",
+    "description": "Card takings",
+    "amount": "1,512.25",
+    "balance": "8,134.20"
+   },
+   {
+    "date": "14 Sep 2026",
+    "description": "Loan payment",
+    "amount": "-410.00",
+    "balance": "7,724.20"
+   },
+   {
+    "date": "17 Sep 2026",
+    "description": "Card takings",
+    "amount": "2,376.00",
+    "balance": "10,100.20"
+   },
+   {
+    "date": "22 Sep 2026",
+    "description": "Rent",
+    "amount": "-1,350.00",
+    "balance": "8,750.20"
+   },
+   {
+    "date": "25 Sep 2026",
+    "description": "Electricity",
+    "amount": "-198.30",
+    "balance": "8,551.90"
+   },
+   {
+    "date": "30 Sep 2026",
+    "description": "Wages",
+    "amount": "-2,337.60",
+    "balance": "6,214.30"
+   }
+  ],
+  "smudge": [
+   "account_last4",
+   "opening_balance",
+   "closing_balance"
+  ],
+  "change": [
+   "opening_balance",
+   "closing_balance"
+  ]
+ },
+ {
+  "id": "h-form",
+  "type": "application_form",
+  "values": {
+   "business_name": "Barrowquay Bakery",
+   "contact_name": "Orla Tennick",
+   "date": "4 Mar 2024",
+   "amount_asked": "12,000",
+   "term_months": "24",
+   "purpose": "Stock",
+   "yearly_sales": "158,500",
+   "monthly_loan_payments": "260",
+   "owner_yearly_pay": "31,200",
+   "signed": "yes"
+  },
+  "rows": [],
+  "smudge": [
+   "amount_asked",
+   "term_months",
+   "yearly_sales",
+   "monthly_loan_payments",
+   "owner_yearly_pay"
+  ],
+  "change": []
+ }
+]

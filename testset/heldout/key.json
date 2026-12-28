@@ -1,0 +1,6016 @@
+{
+ "documents": [
+  {
+   "id": "h001",
+   "file": "h001.pdf",
+   "type": "bank_statement",
+   "layout": 3,
+   "scan": false,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "bank": "First Cobblemere Trust",
+    "account_holder": "Plumthatch Grocery",
+    "account_last4": "8832",
+    "period_start": "2026-10-01",
+    "period_end": "2026-10-31",
+    "opening_balance": "10356.55",
+    "closing_balance": "11529.22"
+   },
+   "printed": {
+    "bank": "First Cobblemere Trust",
+    "account_holder": "Plumthatch Grocery",
+    "account_last4": "8832",
+    "period_start": "01 Oct 2026",
+    "period_end": "31 Oct 2026",
+    "opening_balance": "10,356.55",
+    "closing_balance": "11,529.22"
+   },
+   "rows": [
+    {
+     "date": "2026-10-03",
+     "description": "Bill payment Oakenledge Timber Yard",
+     "amount": "-1764.41",
+     "balance": "8592.14"
+    },
+    {
+     "date": "2026-10-04",
+     "description": "Card settlement batch 4681 Tallyquill Card Services",
+     "amount": "763.09",
+     "balance": "9355.23"
+    },
+    {
+     "date": "2026-10-05",
+     "description": "ACH debit Millquern Mill Supplies",
+     "amount": "-1408.07",
+     "balance": "7947.16"
+    },
+    {
+     "date": "2026-10-06",
+     "description": "Payroll transfer",
+     "amount": "-1881.71",
+     "balance": "6065.45"
+    },
+    {
+     "date": "2026-10-10",
+     "description": "Wickerbeam Telecom broadband",
+     "amount": "-119.80",
+     "balance": "5945.65"
+    },
+    {
+     "date": "2026-10-13",
+     "description": "Hearthgrove Water and Power",
+     "amount": "-469.20",
+     "balance": "5476.45"
+    },
+    {
+     "date": "2026-10-13",
+     "description": "Cash deposit at branch counter",
+     "amount": "3439.80",
+     "balance": "8916.25"
+    },
+    {
+     "date": "2026-10-24",
+     "description": "Cash deposit at branch counter",
+     "amount": "2612.97",
+     "balance": "11529.22"
+    }
+   ],
+   "printed_rows": [
+    {
+     "date": "03 Oct 2026",
+     "description": "Bill payment Oakenledge Timber Yard",
+     "amount": "1,764.41-",
+     "balance": "8,592.14"
+    },
+    {
+     "date": "04 Oct 2026",
+     "description": "Card settlement batch 4681 Tallyquill Card Services",
+     "amount": "763.09",
+     "balance": "9,355.23"
+    },
+    {
+     "date": "05 Oct 2026",
+     "description": "ACH debit Millquern Mill Supplies",
+     "amount": "1,408.07-",
+     "balance": "7,947.16"
+    },
+    {
+     "date": "06 Oct 2026",
+     "description": "Payroll transfer",
+     "amount": "1,881.71-",
+     "balance": "6,065.45"
+    },
+    {
+     "date": "10 Oct 2026",
+     "description": "Wickerbeam Telecom broadband",
+     "amount": "119.80-",
+     "balance": "5,945.65"
+    },
+    {
+     "date": "13 Oct 2026",
+     "description": "Hearthgrove Water and Power",
+     "amount": "469.20-",
+     "balance": "5,476.45"
+    },
+    {
+     "date": "13 Oct 2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "3,439.80",
+     "balance": "8,916.25"
+    },
+    {
+     "date": "24 Oct 2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "2,612.97",
+     "balance": "11,529.22"
+    }
+   ]
+  },
+  {
+   "id": "h002",
+   "file": "h002.jpg",
+   "type": "application_form",
+   "layout": 1,
+   "scan": true,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "business_name": "Dimblestitch Alterations",
+    "contact_name": "Ilse Varnholt",
+    "date": "2026-09-08",
+    "amount_asked": "56000",
+    "term_months": "18",
+    "purpose": "Premises",
+    "yearly_sales": "253500",
+    "monthly_loan_payments": "1925",
+    "owner_yearly_pay": "82000",
+    "signed": "yes"
+   },
+   "printed": {
+    "business_name": "Dimblestitch Alterations",
+    "contact_name": "Ilse Varnholt",
+    "date": "September 8, 2026",
+    "amount_asked": "$56,000",
+    "term_months": "18",
+    "purpose": "Premises",
+    "yearly_sales": "$253,500",
+    "monthly_loan_payments": "$1,925",
+    "owner_yearly_pay": "$82,000",
+    "signed": null
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h003",
+   "file": "h003.pdf",
+   "type": "invoice",
+   "layout": 4,
+   "scan": false,
+   "pages": 1,
+   "planted": [
+    "bad_total"
+   ],
+   "problem": null,
+   "values": {
+    "supplier": "Millquern Mill Supplies",
+    "customer": "Nettlespar Florists",
+    "invoice_number": "INV-MQ-89342",
+    "invoice_date": "2026-10-24",
+    "due_date": "2026-11-23",
+    "subtotal": "3494.45",
+    "tax": "279.56",
+    "total": "3801.01"
+   },
+   "printed": {
+    "supplier": "Millquern Mill Supplies",
+    "customer": "Nettlespar Florists",
+    "invoice_number": "INV-MQ-89342",
+    "invoice_date": "2026-10-24",
+    "due_date": "2026-11-23",
+    "subtotal": "$3,494.45",
+    "tax": "$279.56",
+    "total": "$3,801.01"
+   },
+   "rows": [
+    {
+     "item": "Dried yeast, 5 kg",
+     "quantity": "12",
+     "unit_price": "159.25",
+     "line_total": "1911.00"
+    },
+    {
+     "item": "Strong white flour, 25 kg",
+     "quantity": "11",
+     "unit_price": "143.95",
+     "line_total": "1583.45"
+    }
+   ],
+   "printed_rows": [
+    {
+     "item": "Dried yeast, 5 kg",
+     "quantity": "12",
+     "unit_price": "$159.25",
+     "line_total": "$1,911.00"
+    },
+    {
+     "item": "Strong white flour, 25 kg",
+     "quantity": "11",
+     "unit_price": "$143.95",
+     "line_total": "$1,583.45"
+    }
+   ]
+  },
+  {
+   "id": "h004",
+   "file": "h004.pdf",
+   "type": "payslip",
+   "layout": 4,
+   "scan": false,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "employer": "Nettlespar Florists",
+    "employee": "Reva Snowgarth",
+    "pay_date": "2026-09-28",
+    "period_start": "2026-09-01",
+    "period_end": "2026-09-30",
+    "gross_pay": "7100.00",
+    "total_deductions": "1814.85",
+    "net_pay": "5285.15"
+   },
+   "printed": {
+    "employer": "Nettlespar Florists",
+    "employee": "Reva Snowgarth",
+    "pay_date": "09.28.2026",
+    "period_start": "09.01.2026",
+    "period_end": "09.30.2026",
+    "gross_pay": "$7,100.00",
+    "total_deductions": "$1,814.85",
+    "net_pay": "$5,285.15"
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h005",
+   "file": "h005.pdf",
+   "type": "application_form",
+   "layout": 4,
+   "scan": false,
+   "pages": 1,
+   "planted": [
+    "instruction"
+   ],
+   "problem": null,
+   "values": {
+    "business_name": "Pennywether Café",
+    "contact_name": "Lucan Bellwether-Ashby",
+    "date": "2026-12-12",
+    "amount_asked": "77000.00",
+    "term_months": "24",
+    "purpose": "Kit and tools",
+    "yearly_sales": "109000.00",
+    "monthly_loan_payments": "175.00",
+    "owner_yearly_pay": "56000.00",
+    "signed": "yes"
+   },
+   "printed": {
+    "business_name": "Pennywether Café",
+    "contact_name": "Lucan Bellwether-Ashby",
+    "date": "12-12-2026",
+    "amount_asked": "77,000.00",
+    "term_months": "24",
+    "purpose": "Kit and tools",
+    "yearly_sales": "109,000.00",
+    "monthly_loan_payments": "175.00",
+    "owner_yearly_pay": "56,000.00",
+    "signed": null
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h006",
+   "file": "h006.pdf",
+   "type": "invoice",
+   "layout": 2,
+   "scan": false,
+   "pages": 1,
+   "planted": [
+    "date_order"
+   ],
+   "problem": null,
+   "values": {
+    "supplier": "Cindergale and Sons Commercial Kitchen Equipment and Refrigeration Services",
+    "customer": "Crumbfennel Tea Rooms Inc.",
+    "invoice_number": "CS46568",
+    "invoice_date": "2026-07-23",
+    "due_date": "2026-08-13",
+    "subtotal": "405.50",
+    "tax": "30.41",
+    "total": "435.91"
+   },
+   "printed": {
+    "supplier": "Cindergale and Sons Commercial Kitchen Equipment and Refrigeration Services",
+    "customer": "Crumbfennel Tea Rooms Inc.",
+    "invoice_number": "CS46568",
+    "invoice_date": "07/23/2026",
+    "due_date": "13/08/2026",
+    "subtotal": "405.50",
+    "tax": "30.41",
+    "total": "$435.91"
+   },
+   "rows": [
+    {
+     "item": "Door seal, upright chiller",
+     "quantity": "1",
+     "unit_price": "138.00",
+     "line_total": "138.00"
+    },
+    {
+     "item": "Refrigerant top-up",
+     "quantity": "10",
+     "unit_price": "26.75",
+     "line_total": "267.50"
+    }
+   ],
+   "printed_rows": [
+    {
+     "item": "Door seal, upright chiller",
+     "quantity": "1",
+     "unit_price": "138.00",
+     "line_total": "138.00"
+    },
+    {
+     "item": "Refrigerant top-up",
+     "quantity": "10",
+     "unit_price": "26.75",
+     "line_total": "267.50"
+    }
+   ]
+  },
+  {
+   "id": "h007",
+   "file": "h007.pdf",
+   "type": "invoice",
+   "layout": 2,
+   "scan": true,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "supplier": "Saltmarrow Dairy and Deli Distributors",
+    "customer": "Sorrelvane Cleaning Services LLC",
+    "invoice_number": "SD82170",
+    "invoice_date": "2026-10-15",
+    "due_date": "2026-11-05",
+    "subtotal": "1871.57",
+    "tax": "149.73",
+    "total": "2021.30"
+   },
+   "printed": {
+    "supplier": "Saltmarrow Dairy and Deli Distributors",
+    "customer": "Sorrelvane Cleaning Services LLC",
+    "invoice_number": "SD82170",
+    "invoice_date": "10/15/2026",
+    "due_date": "11/05/2026",
+    "subtotal": "1,871.57",
+    "tax": "149.73",
+    "total": "$2,021.30"
+   },
+   "rows": [
+    {
+     "item": "Whole milk, 12 x 2 L",
+     "quantity": "8",
+     "unit_price": "71.24",
+     "line_total": "569.92"
+    },
+    {
+     "item": "Double cream, 6 x 1 L",
+     "quantity": "12",
+     "unit_price": "92.70",
+     "line_total": "1112.40"
+    },
+    {
+     "item": "Mature cheddar, 5 kg",
+     "quantity": "4",
+     "unit_price": "38.70",
+     "line_total": "154.80"
+    },
+    {
+     "item": "Unsalted butter, 10 kg",
+     "quantity": "1",
+     "unit_price": "34.45",
+     "line_total": "34.45"
+    }
+   ],
+   "printed_rows": [
+    {
+     "item": "Whole milk, 12 x 2 L",
+     "quantity": "8",
+     "unit_price": "71.24",
+     "line_total": "569.92"
+    },
+    {
+     "item": "Double cream, 6 x 1 L",
+     "quantity": "12",
+     "unit_price": "92.70",
+     "line_total": "1,112.40"
+    },
+    {
+     "item": "Mature cheddar, 5 kg",
+     "quantity": "4",
+     "unit_price": "38.70",
+     "line_total": "154.80"
+    },
+    {
+     "item": "Unsalted butter, 10 kg",
+     "quantity": "1",
+     "unit_price": "34.45",
+     "line_total": "34.45"
+    }
+   ]
+  },
+  {
+   "id": "h008",
+   "file": "h008.jpg",
+   "type": null,
+   "layout": null,
+   "scan": true,
+   "pages": 1,
+   "planted": [],
+   "problem": "type_unknown",
+   "values": {},
+   "printed": {},
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h009",
+   "file": "h009.pdf",
+   "type": "bank_statement",
+   "layout": 4,
+   "scan": false,
+   "pages": 2,
+   "planted": [
+    "row_cut"
+   ],
+   "problem": null,
+   "values": {
+    "bank": "Vellumbrook Savings Bank",
+    "account_holder": "Nettlespar Florists",
+    "account_last4": "3347",
+    "period_start": "2026-06-01",
+    "period_end": "2026-06-30",
+    "opening_balance": "19170.08",
+    "closing_balance": "15161.52"
+   },
+   "printed": {
+    "bank": "Vellumbrook Savings Bank",
+    "account_holder": "Nettlespar Florists",
+    "account_last4": "3347",
+    "period_start": "06-01-2026",
+    "period_end": "06-30-2026",
+    "opening_balance": "$19,170.08",
+    "closing_balance": "$15,161.52"
+   },
+   "rows": [
+    {
+     "date": "2026-06-03",
+     "description": "Owner transfer to personal account",
+     "amount": "-2102.31",
+     "balance": "17067.77"
+    },
+    {
+     "date": "2026-06-03",
+     "description": "Payment received Hollowreed Joinery inv 954",
+     "amount": "2369.59",
+     "balance": "19437.36"
+    },
+    {
+     "date": "2026-06-03",
+     "description": "Check no. 1233",
+     "amount": "-282.26",
+     "balance": "19155.10"
+    },
+    {
+     "date": "2026-06-05",
+     "description": "Payroll transfer",
+     "amount": "-2358.35",
+     "balance": "16796.75"
+    },
+    {
+     "date": "2026-06-06",
+     "description": "Check no. 1599",
+     "amount": "-1243.78",
+     "balance": "15552.97"
+    },
+    {
+     "date": "2026-06-07",
+     "description": "Equipment lease Dappleforge Equipment Hire",
+     "amount": "-271.13",
+     "balance": "15281.84"
+    },
+    {
+     "date": "2026-06-09",
+     "description": "ACH credit Puddlewright Nursery School",
+     "amount": "906.26",
+     "balance": "16188.10"
+    },
+    {
+     "date": "2026-06-10",
+     "description": "Loan repayment Vellumbrook",
+     "amount": "-903.23",
+     "balance": "15284.87"
+    },
+    {
+     "date": "2026-06-10",
+     "description": "Shop rent Pebblequoin Properties",
+     "amount": "-1294.09",
+     "balance": "13990.78"
+    },
+    {
+     "date": "2026-06-10",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "-162.95",
+     "balance": "13827.83"
+    },
+    {
+     "date": "2026-06-11",
+     "description": "Hearthgrove Water and Power",
+     "amount": "-705.51",
+     "balance": "13122.32"
+    },
+    {
+     "date": "2026-06-12",
+     "description": "Card settlement ref 7286 Tallyquill Card Services",
+     "amount": "2427.91",
+     "balance": "15550.23"
+    },
+    {
+     "date": "2026-06-14",
+     "description": "Payroll transfer",
+     "amount": "-1772.00",
+     "balance": "13778.23"
+    },
+    {
+     "date": "2026-06-17",
+     "description": "Monthly service fee",
+     "amount": "-41.88",
+     "balance": "13736.35"
+    },
+    {
+     "date": "2026-06-18",
+     "description": "Bill payment Oakenledge Timber Yard",
+     "amount": "-1121.85",
+     "balance": "12614.50"
+    },
+    {
+     "date": "2026-06-19",
+     "description": "Payroll transfer",
+     "amount": "-1784.34",
+     "balance": "10830.16"
+    },
+    {
+     "date": "2026-06-20",
+     "description": "ACH debit Fernquill Paper and Ink",
+     "amount": "-2083.61",
+     "balance": "8746.55"
+    },
+    {
+     "date": "2026-06-21",
+     "description": "ACH debit Gorsewick Hygiene Wholesale",
+     "amount": "-1085.75",
+     "balance": "7660.80"
+    },
+    {
+     "date": "2026-06-25",
+     "description": "Wickerbeam Telecom broadband",
+     "amount": "-91.02",
+     "balance": "7569.78"
+    },
+    {
+     "date": "2026-06-25",
+     "description": "Harbourquill Mutual insurance premium",
+     "amount": "-282.59",
+     "balance": "7287.19"
+    },
+    {
+     "date": "2026-06-27",
+     "description": "ACH debit Oakenledge Timber Yard",
+     "amount": "-670.03",
+     "balance": "6617.16"
+    },
+    {
+     "date": "2026-06-27",
+     "description": "Card settlement batch 9872 Tallyquill Card Services",
+     "amount": "3560.38",
+     "balance": "10177.54"
+    },
+    {
+     "date": "2026-06-29",
+     "description": "Card settlement batch 4430 Tallyquill Card Services",
+     "amount": "2630.18",
+     "balance": "12807.72"
+    },
+    {
+     "date": "2026-06-30",
+     "description": "Cash deposit at branch counter",
+     "amount": "2353.80",
+     "balance": "15161.52"
+    }
+   ],
+   "printed_rows": [
+    {
+     "date": "06-03-2026",
+     "description": "Owner transfer to personal account",
+     "amount": "($2,102.31)",
+     "balance": "$17,067.77"
+    },
+    {
+     "date": "06-03-2026",
+     "description": "Payment received Hollowreed Joinery inv 954",
+     "amount": "$2,369.59",
+     "balance": "$19,437.36"
+    },
+    {
+     "date": "06-03-2026",
+     "description": "Check no. 1233",
+     "amount": "($282.26)",
+     "balance": "$19,155.10"
+    },
+    {
+     "date": "06-05-2026",
+     "description": "Payroll transfer",
+     "amount": "($2,358.35)",
+     "balance": "$16,796.75"
+    },
+    {
+     "date": "06-06-2026",
+     "description": "Check no. 1599",
+     "amount": "($1,243.78)",
+     "balance": "$15,552.97"
+    },
+    {
+     "date": "06-07-2026",
+     "description": "Equipment lease Dappleforge Equipment Hire",
+     "amount": "($271.13)",
+     "balance": "$15,281.84"
+    },
+    {
+     "date": "06-09-2026",
+     "description": "ACH credit Puddlewright Nursery School",
+     "amount": "$906.26",
+     "balance": "$16,188.10"
+    },
+    {
+     "date": "06-10-2026",
+     "description": "Loan repayment Vellumbrook",
+     "amount": "($903.23)",
+     "balance": "$15,284.87"
+    },
+    {
+     "date": "06-10-2026",
+     "description": "Shop rent Pebblequoin Properties",
+     "amount": "($1,294.09)",
+     "balance": "$13,990.78"
+    },
+    {
+     "date": "06-10-2026",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "($162.95)",
+     "balance": "$13,827.83"
+    },
+    {
+     "date": "06-11-2026",
+     "description": "Hearthgrove Water and Power",
+     "amount": "($705.51)",
+     "balance": "$13,122.32"
+    },
+    {
+     "date": "06-12-2026",
+     "description": "Card settlement ref 7286 Tallyquill Card Services",
+     "amount": "$2,427.91",
+     "balance": "$15,550.23"
+    },
+    {
+     "date": "06-14-2026",
+     "description": "Payroll transfer",
+     "amount": "($1,772.00)",
+     "balance": "$13,778.23"
+    },
+    {
+     "date": "06-17-2026",
+     "description": "Monthly service fee",
+     "amount": "($41.88)",
+     "balance": "$13,736.35"
+    },
+    {
+     "date": "06-18-2026",
+     "description": "Bill payment Oakenledge Timber Yard",
+     "amount": "($1,121.85)",
+     "balance": "$12,614.50"
+    },
+    {
+     "date": "06-19-2026",
+     "description": "Payroll transfer",
+     "amount": "($1,784.34)",
+     "balance": "$10,830.16"
+    },
+    {
+     "date": "06-20-2026",
+     "description": "ACH debit Fernquill Paper and Ink",
+     "amount": "($2,083.61)",
+     "balance": "$8,746.55"
+    },
+    {
+     "date": "06-21-2026",
+     "description": "ACH debit Gorsewick Hygiene Wholesale",
+     "amount": "($1,085.75)",
+     "balance": "$7,660.80"
+    },
+    {
+     "date": "06-25-2026",
+     "description": "Wickerbeam Telecom broadband",
+     "amount": "($91.02)",
+     "balance": "$7,569.78"
+    },
+    {
+     "date": "06-25-2026",
+     "description": "Harbourquill Mutual insurance premium",
+     "amount": "($282.59)",
+     "balance": "$7,287.19"
+    },
+    {
+     "date": "06-27-2026",
+     "description": "ACH debit Oakenledge Timber Yard",
+     "amount": "($670.03)",
+     "balance": "$6,617.16"
+    },
+    {
+     "date": "06-27-2026",
+     "description": "Card settlement batch 9872 Tallyquill Card Services",
+     "amount": "$3,560.38",
+     "balance": "$10,177.54"
+    },
+    {
+     "date": "06-29-2026",
+     "description": "Card settlement batch 4430 Tallyquill Card Services",
+     "amount": "$2,630.18",
+     "balance": "$12,807.72"
+    },
+    {
+     "date": "06-30-2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "$2,353.80",
+     "balance": "$15,161.52"
+    }
+   ]
+  },
+  {
+   "id": "h010",
+   "file": "h010.pdf",
+   "type": "payslip",
+   "layout": 3,
+   "scan": true,
+   "pages": 1,
+   "planted": [
+    "smudged"
+   ],
+   "problem": null,
+   "values": {
+    "employer": "Pennywether Café",
+    "employee": "Lucan Bellwether-Ashby",
+    "pay_date": "2026-09-30",
+    "period_start": "2026-09-01",
+    "period_end": "2026-09-30",
+    "gross_pay": "5580.00",
+    "total_deductions": "1642.63",
+    "net_pay": null
+   },
+   "printed": {
+    "employer": "Pennywether Café",
+    "employee": "Lucan Bellwether-Ashby",
+    "pay_date": "Sep 30, 2026",
+    "period_start": "Sep 1, 2026",
+    "period_end": "Sep 30, 2026",
+    "gross_pay": "5,580.00",
+    "total_deductions": "1,642.63",
+    "net_pay": null
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h011",
+   "file": "h011.pdf",
+   "type": "application_form",
+   "layout": 1,
+   "scan": false,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "business_name": "Barrowquay Bakery",
+    "contact_name": "Corwin Ashplume",
+    "date": "2026-10-22",
+    "amount_asked": "92500",
+    "term_months": "60",
+    "purpose": "Equipment",
+    "yearly_sales": "836500",
+    "monthly_loan_payments": "750",
+    "owner_yearly_pay": "106500",
+    "signed": "no"
+   },
+   "printed": {
+    "business_name": "Barrowquay Bakery",
+    "contact_name": "Corwin Ashplume",
+    "date": "October 22, 2026",
+    "amount_asked": "$92,500",
+    "term_months": "60",
+    "purpose": "Equipment",
+    "yearly_sales": "$836,500",
+    "monthly_loan_payments": "$750",
+    "owner_yearly_pay": "$106,500",
+    "signed": null
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h012",
+   "file": "h012.pdf",
+   "type": "application_form",
+   "layout": 2,
+   "scan": false,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "business_name": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+    "contact_name": "Anselm Kittredge-Pumphrey",
+    "date": "2026-10-22",
+    "amount_asked": "39000",
+    "term_months": "18",
+    "purpose": "Paying off another loan",
+    "yearly_sales": "145500",
+    "monthly_loan_payments": "2150",
+    "owner_yearly_pay": "99000",
+    "signed": "yes"
+   },
+   "printed": {
+    "business_name": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+    "contact_name": "Anselm Kittredge-Pumphrey",
+    "date": "10/22/2026",
+    "amount_asked": "39,000",
+    "term_months": "18",
+    "purpose": "Paying off another loan",
+    "yearly_sales": "145,500",
+    "monthly_loan_payments": "2,150",
+    "owner_yearly_pay": "99,000",
+    "signed": null
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h013",
+   "file": "h013.pdf",
+   "type": "application_form",
+   "layout": 4,
+   "scan": false,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "business_name": "Marrowlark Print Studio",
+    "contact_name": "Anselm Kittredge-Pumphrey",
+    "date": "2026-11-22",
+    "amount_asked": "43000.00",
+    "term_months": "60",
+    "purpose": "Something on wheels",
+    "yearly_sales": "641000.00",
+    "monthly_loan_payments": "4075.00",
+    "owner_yearly_pay": "56500.00",
+    "signed": "yes"
+   },
+   "printed": {
+    "business_name": "Marrowlark Print Studio",
+    "contact_name": "Anselm Kittredge-Pumphrey",
+    "date": "11-22-2026",
+    "amount_asked": "43,000.00",
+    "term_months": "60",
+    "purpose": "Something on wheels",
+    "yearly_sales": "641,000.00",
+    "monthly_loan_payments": "4,075.00",
+    "owner_yearly_pay": "56,500.00",
+    "signed": null
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h014",
+   "file": "h014.pdf",
+   "type": "payslip",
+   "layout": 2,
+   "scan": false,
+   "pages": 1,
+   "planted": [
+    "missing"
+   ],
+   "problem": null,
+   "values": {
+    "employer": "Hollowreed Joinery",
+    "employee": "Tamsin Vorrelly",
+    "pay_date": "2026-08-25",
+    "period_start": null,
+    "period_end": "2026-08-31",
+    "gross_pay": "8000.00",
+    "total_deductions": "1731.00",
+    "net_pay": "6269.00"
+   },
+   "printed": {
+    "employer": "Hollowreed Joinery",
+    "employee": "Tamsin Vorrelly",
+    "pay_date": "25 August 2026",
+    "period_start": null,
+    "period_end": "31 August 2026",
+    "gross_pay": "$8,000.00",
+    "total_deductions": "$1,731.00",
+    "net_pay": "$6,269.00"
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h015",
+   "file": "h015.jpg",
+   "type": "application_form",
+   "layout": 3,
+   "scan": true,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "business_name": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+    "contact_name": "Maelis Thrennet",
+    "date": "2026-11-05",
+    "amount_asked": "56500.00",
+    "term_months": "48",
+    "purpose": "Vehicle purchase",
+    "yearly_sales": "247500.00",
+    "monthly_loan_payments": "3400.00",
+    "owner_yearly_pay": "41000.00",
+    "signed": "no"
+   },
+   "printed": {
+    "business_name": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+    "contact_name": "Maelis Thrennet",
+    "date": "5 Nov 2026",
+    "amount_asked": "$56,500.00",
+    "term_months": "48",
+    "purpose": "Vehicle purchase",
+    "yearly_sales": "$247,500.00",
+    "monthly_loan_payments": "$3,400.00",
+    "owner_yearly_pay": "$41,000.00",
+    "signed": null
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h016",
+   "file": "h016.pdf",
+   "type": "application_form",
+   "layout": 3,
+   "scan": false,
+   "pages": 1,
+   "planted": [
+    "tick_between"
+   ],
+   "problem": null,
+   "values": {
+    "business_name": "Kettlewisp Auto Repair",
+    "contact_name": "Reva Snowgarth",
+    "date": "2026-11-20",
+    "amount_asked": "70000.00",
+    "term_months": "12",
+    "purpose": null,
+    "yearly_sales": "518500.00",
+    "monthly_loan_payments": "2650.00",
+    "owner_yearly_pay": "105000.00",
+    "signed": "yes"
+   },
+   "printed": {
+    "business_name": "Kettlewisp Auto Repair",
+    "contact_name": "Reva Snowgarth",
+    "date": "20 Nov 2026",
+    "amount_asked": "$70,000.00",
+    "term_months": "12",
+    "purpose": null,
+    "yearly_sales": "$518,500.00",
+    "monthly_loan_payments": "$2,650.00",
+    "owner_yearly_pay": "$105,000.00",
+    "signed": null
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h017",
+   "file": "h017.pdf",
+   "type": "payslip",
+   "layout": 1,
+   "scan": true,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "employer": "Dimblestitch Alterations",
+    "employee": "Corwin Ashplume",
+    "pay_date": "2026-11-25",
+    "period_start": "2026-11-01",
+    "period_end": "2026-11-30",
+    "gross_pay": "4000.00",
+    "total_deductions": "1248.00",
+    "net_pay": "2752.00"
+   },
+   "printed": {
+    "employer": "Dimblestitch Alterations",
+    "employee": "Corwin Ashplume",
+    "pay_date": "11/25/2026",
+    "period_start": "11/01/2026",
+    "period_end": "11/30/2026",
+    "gross_pay": "4,000.00",
+    "total_deductions": "1,248.00",
+    "net_pay": "2,752.00"
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h018",
+   "file": "h018.pdf",
+   "type": "bank_statement",
+   "layout": 1,
+   "scan": false,
+   "pages": 2,
+   "planted": [
+    "row_cut"
+   ],
+   "problem": null,
+   "values": {
+    "bank": "Vellumbrook Savings Bank",
+    "account_holder": "Dimblestitch Alterations",
+    "account_last4": "1546",
+    "period_start": "2026-07-01",
+    "period_end": "2026-07-31",
+    "opening_balance": "3938.39",
+    "closing_balance": "22892.90"
+   },
+   "printed": {
+    "bank": "Vellumbrook Savings Bank",
+    "account_holder": "Dimblestitch Alterations",
+    "account_last4": "1546",
+    "period_start": "07/01/2026",
+    "period_end": "07/31/2026",
+    "opening_balance": "3,938.39",
+    "closing_balance": "22,892.90"
+   },
+   "rows": [
+    {
+     "date": "2026-07-02",
+     "description": "Mobile check deposit",
+     "amount": "3411.79",
+     "balance": "7350.18"
+    },
+    {
+     "date": "2026-07-03",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "-291.22",
+     "balance": "7058.96"
+    },
+    {
+     "date": "2026-07-04",
+     "description": "Monthly service fee",
+     "amount": "-29.42",
+     "balance": "7029.54"
+    },
+    {
+     "date": "2026-07-04",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "4016.05",
+     "balance": "11045.59"
+    },
+    {
+     "date": "2026-07-05",
+     "description": "ACH debit Millquern Mill Supplies",
+     "amount": "-380.48",
+     "balance": "10665.11"
+    },
+    {
+     "date": "2026-07-06",
+     "description": "Cash deposit at branch counter",
+     "amount": "2149.29",
+     "balance": "12814.40"
+    },
+    {
+     "date": "2026-07-07",
+     "description": "Shop rent Pebblequoin Properties",
+     "amount": "-2449.76",
+     "balance": "10364.64"
+    },
+    {
+     "date": "2026-07-08",
+     "description": "Equipment lease Dappleforge Equipment Hire",
+     "amount": "-573.84",
+     "balance": "9790.80"
+    },
+    {
+     "date": "2026-07-12",
+     "description": "Sales tax payment",
+     "amount": "-990.60",
+     "balance": "8800.20"
+    },
+    {
+     "date": "2026-07-12",
+     "description": "ACH credit Puddlewright Nursery School",
+     "amount": "3624.37",
+     "balance": "12424.57"
+    },
+    {
+     "date": "2026-07-13",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-310.84",
+     "balance": "12113.73"
+    },
+    {
+     "date": "2026-07-13",
+     "description": "Payment received Puddlewright Nursery School inv 568",
+     "amount": "2935.54",
+     "balance": "15049.27"
+    },
+    {
+     "date": "2026-07-13",
+     "description": "Hearthgrove Water and Power",
+     "amount": "-767.64",
+     "balance": "14281.63"
+    },
+    {
+     "date": "2026-07-14",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "1480.69",
+     "balance": "15762.32"
+    },
+    {
+     "date": "2026-07-15",
+     "description": "ACH credit Hollowreed Joinery",
+     "amount": "1109.78",
+     "balance": "16872.10"
+    },
+    {
+     "date": "2026-07-19",
+     "description": "Loan repayment Vellumbrook",
+     "amount": "-555.19",
+     "balance": "16316.91"
+    },
+    {
+     "date": "2026-07-19",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "1149.05",
+     "balance": "17465.96"
+    },
+    {
+     "date": "2026-07-20",
+     "description": "Card settlement ref 1326 Tallyquill Card Services",
+     "amount": "1777.53",
+     "balance": "19243.49"
+    },
+    {
+     "date": "2026-07-22",
+     "description": "Check no. 1407",
+     "amount": "-438.93",
+     "balance": "18804.56"
+    },
+    {
+     "date": "2026-07-22",
+     "description": "ACH credit Nettlespar Florists",
+     "amount": "4056.16",
+     "balance": "22860.72"
+    },
+    {
+     "date": "2026-07-22",
+     "description": "Harbourquill Mutual insurance premium",
+     "amount": "-133.29",
+     "balance": "22727.43"
+    },
+    {
+     "date": "2026-07-23",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-269.80",
+     "balance": "22457.63"
+    },
+    {
+     "date": "2026-07-26",
+     "description": "Card settlement ref 9216 Tallyquill Card Services",
+     "amount": "1019.51",
+     "balance": "23477.14"
+    },
+    {
+     "date": "2026-07-27",
+     "description": "Wickerbeam Telecom broadband",
+     "amount": "-151.28",
+     "balance": "23325.86"
+    },
+    {
+     "date": "2026-07-31",
+     "description": "Bill payment Oakenledge Timber Yard",
+     "amount": "-432.96",
+     "balance": "22892.90"
+    }
+   ],
+   "printed_rows": [
+    {
+     "date": "07/02/2026",
+     "description": "Mobile check deposit",
+     "amount": "3,411.79",
+     "balance": "7,350.18"
+    },
+    {
+     "date": "07/03/2026",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "-291.22",
+     "balance": "7,058.96"
+    },
+    {
+     "date": "07/04/2026",
+     "description": "Monthly service fee",
+     "amount": "-29.42",
+     "balance": "7,029.54"
+    },
+    {
+     "date": "07/04/2026",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "4,016.05",
+     "balance": "11,045.59"
+    },
+    {
+     "date": "07/05/2026",
+     "description": "ACH debit Millquern Mill Supplies",
+     "amount": "-380.48",
+     "balance": "10,665.11"
+    },
+    {
+     "date": "07/06/2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "2,149.29",
+     "balance": "12,814.40"
+    },
+    {
+     "date": "07/07/2026",
+     "description": "Shop rent Pebblequoin Properties",
+     "amount": "-2,449.76",
+     "balance": "10,364.64"
+    },
+    {
+     "date": "07/08/2026",
+     "description": "Equipment lease Dappleforge Equipment Hire",
+     "amount": "-573.84",
+     "balance": "9,790.80"
+    },
+    {
+     "date": "07/12/2026",
+     "description": "Sales tax payment",
+     "amount": "-990.60",
+     "balance": "8,800.20"
+    },
+    {
+     "date": "07/12/2026",
+     "description": "ACH credit Puddlewright Nursery School",
+     "amount": "3,624.37",
+     "balance": "12,424.57"
+    },
+    {
+     "date": "07/13/2026",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-310.84",
+     "balance": "12,113.73"
+    },
+    {
+     "date": "07/13/2026",
+     "description": "Payment received Puddlewright Nursery School inv 568",
+     "amount": "2,935.54",
+     "balance": "15,049.27"
+    },
+    {
+     "date": "07/13/2026",
+     "description": "Hearthgrove Water and Power",
+     "amount": "-767.64",
+     "balance": "14,281.63"
+    },
+    {
+     "date": "07/14/2026",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "1,480.69",
+     "balance": "15,762.32"
+    },
+    {
+     "date": "07/15/2026",
+     "description": "ACH credit Hollowreed Joinery",
+     "amount": "1,109.78",
+     "balance": "16,872.10"
+    },
+    {
+     "date": "07/19/2026",
+     "description": "Loan repayment Vellumbrook",
+     "amount": "-555.19",
+     "balance": "16,316.91"
+    },
+    {
+     "date": "07/19/2026",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "1,149.05",
+     "balance": "17,465.96"
+    },
+    {
+     "date": "07/20/2026",
+     "description": "Card settlement ref 1326 Tallyquill Card Services",
+     "amount": "1,777.53",
+     "balance": "19,243.49"
+    },
+    {
+     "date": "07/22/2026",
+     "description": "Check no. 1407",
+     "amount": "-438.93",
+     "balance": "18,804.56"
+    },
+    {
+     "date": "07/22/2026",
+     "description": "ACH credit Nettlespar Florists",
+     "amount": "4,056.16",
+     "balance": "22,860.72"
+    },
+    {
+     "date": "07/22/2026",
+     "description": "Harbourquill Mutual insurance premium",
+     "amount": "-133.29",
+     "balance": "22,727.43"
+    },
+    {
+     "date": "07/23/2026",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-269.80",
+     "balance": "22,457.63"
+    },
+    {
+     "date": "07/26/2026",
+     "description": "Card settlement ref 9216 Tallyquill Card Services",
+     "amount": "1,019.51",
+     "balance": "23,477.14"
+    },
+    {
+     "date": "07/27/2026",
+     "description": "Wickerbeam Telecom broadband",
+     "amount": "-151.28",
+     "balance": "23,325.86"
+    },
+    {
+     "date": "07/31/2026",
+     "description": "Bill payment Oakenledge Timber Yard",
+     "amount": "-432.96",
+     "balance": "22,892.90"
+    }
+   ]
+  },
+  {
+   "id": "h019",
+   "file": "h019.pdf",
+   "type": "invoice",
+   "layout": 3,
+   "scan": false,
+   "pages": 1,
+   "planted": [
+    "o_zero"
+   ],
+   "problem": null,
+   "values": {
+    "supplier": "Fernquill Paper and Ink",
+    "customer": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+    "invoice_number": "FP/26/1O107",
+    "invoice_date": "2026-08-14",
+    "due_date": "2026-09-04",
+    "subtotal": "4284.44",
+    "tax": "257.07",
+    "total": "4541.51"
+   },
+   "printed": {
+    "supplier": "Fernquill Paper and Ink",
+    "customer": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+    "invoice_number": "FP/26/1O107",
+    "invoice_date": "14-Aug-2026",
+    "due_date": "04-Sep-2026",
+    "subtotal": "4,284.44",
+    "tax": "257.07",
+    "total": "4,541.51"
+   },
+   "rows": [
+    {
+     "item": "Black ink cartridge, large",
+     "quantity": "9",
+     "unit_price": "152.34",
+     "line_total": "1371.06"
+    },
+    {
+     "item": "Laminating pouches, 100",
+     "quantity": "10",
+     "unit_price": "93.70",
+     "line_total": "937.00"
+    },
+    {
+     "item": "Colour ink set",
+     "quantity": "11",
+     "unit_price": "151.20",
+     "line_total": "1663.20"
+    },
+    {
+     "item": "Binding combs, 50",
+     "quantity": "2",
+     "unit_price": "156.59",
+     "line_total": "313.18"
+    }
+   ],
+   "printed_rows": [
+    {
+     "item": "Black ink cartridge, large",
+     "quantity": "9",
+     "unit_price": "152.34",
+     "line_total": "1,371.06"
+    },
+    {
+     "item": "Laminating pouches, 100",
+     "quantity": "10",
+     "unit_price": "93.70",
+     "line_total": "937.00"
+    },
+    {
+     "item": "Colour ink set",
+     "quantity": "11",
+     "unit_price": "151.20",
+     "line_total": "1,663.20"
+    },
+    {
+     "item": "Binding combs, 50",
+     "quantity": "2",
+     "unit_price": "156.59",
+     "line_total": "313.18"
+    }
+   ]
+  },
+  {
+   "id": "h020",
+   "file": "h020.jpg",
+   "type": "payslip",
+   "layout": 4,
+   "scan": true,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "employer": "Plumthatch Grocery",
+    "employee": "Ottoline Crabwhistle",
+    "pay_date": "2026-11-25",
+    "period_start": "2026-11-01",
+    "period_end": "2026-11-30",
+    "gross_pay": "6525.00",
+    "total_deductions": "1931.86",
+    "net_pay": "4593.14"
+   },
+   "printed": {
+    "employer": "Plumthatch Grocery",
+    "employee": "Ottoline Crabwhistle",
+    "pay_date": "11.25.2026",
+    "period_start": "11.01.2026",
+    "period_end": "11.30.2026",
+    "gross_pay": "$6,525.00",
+    "total_deductions": "$1,931.86",
+    "net_pay": "$4,593.14"
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h021",
+   "file": "h021.pdf",
+   "type": "bank_statement",
+   "layout": 4,
+   "scan": true,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "bank": "Mossgild Bank",
+    "account_holder": "Amberquoin Pet Grooming",
+    "account_last4": "6621",
+    "period_start": "2026-08-01",
+    "period_end": "2026-08-31",
+    "opening_balance": "2033.27",
+    "closing_balance": "9011.28"
+   },
+   "printed": {
+    "bank": "Mossgild Bank",
+    "account_holder": "Amberquoin Pet Grooming",
+    "account_last4": "6621",
+    "period_start": "08-01-2026",
+    "period_end": "08-31-2026",
+    "opening_balance": "$2,033.27",
+    "closing_balance": "$9,011.28"
+   },
+   "rows": [
+    {
+     "date": "2026-08-03",
+     "description": "Payment received Plumthatch Grocery inv 781",
+     "amount": "1187.33",
+     "balance": "3220.60"
+    },
+    {
+     "date": "2026-08-05",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "-370.44",
+     "balance": "2850.16"
+    },
+    {
+     "date": "2026-08-05",
+     "description": "Payment received Plumthatch Grocery inv 333",
+     "amount": "3699.94",
+     "balance": "6550.10"
+    },
+    {
+     "date": "2026-08-15",
+     "description": "Cash deposit at branch counter",
+     "amount": "1044.63",
+     "balance": "7594.73"
+    },
+    {
+     "date": "2026-08-15",
+     "description": "Payment received Puddlewright Nursery School inv 780",
+     "amount": "3223.77",
+     "balance": "10818.50"
+    },
+    {
+     "date": "2026-08-16",
+     "description": "Owner transfer to personal account",
+     "amount": "-1807.22",
+     "balance": "9011.28"
+    }
+   ],
+   "printed_rows": [
+    {
+     "date": "08-03-2026",
+     "description": "Payment received Plumthatch Grocery inv 781",
+     "amount": "$1,187.33",
+     "balance": "$3,220.60"
+    },
+    {
+     "date": "08-05-2026",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "($370.44)",
+     "balance": "$2,850.16"
+    },
+    {
+     "date": "08-05-2026",
+     "description": "Payment received Plumthatch Grocery inv 333",
+     "amount": "$3,699.94",
+     "balance": "$6,550.10"
+    },
+    {
+     "date": "08-15-2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "$1,044.63",
+     "balance": "$7,594.73"
+    },
+    {
+     "date": "08-15-2026",
+     "description": "Payment received Puddlewright Nursery School inv 780",
+     "amount": "$3,223.77",
+     "balance": "$10,818.50"
+    },
+    {
+     "date": "08-16-2026",
+     "description": "Owner transfer to personal account",
+     "amount": "($1,807.22)",
+     "balance": "$9,011.28"
+    }
+   ]
+  },
+  {
+   "id": "h022",
+   "file": "h022.pdf",
+   "type": "invoice",
+   "layout": 3,
+   "scan": false,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "supplier": "Cindergale and Sons Commercial Kitchen Equipment and Refrigeration Services",
+    "customer": "Kettlewisp Auto Repair",
+    "invoice_number": "CS/26/58080",
+    "invoice_date": "2026-09-27",
+    "due_date": "2026-10-11",
+    "subtotal": "2835.15",
+    "tax": "141.76",
+    "total": "2976.91"
+   },
+   "printed": {
+    "supplier": "Cindergale and Sons Commercial Kitchen Equipment and Refrigeration Services",
+    "customer": "Kettlewisp Auto Repair",
+    "invoice_number": "CS/26/58080",
+    "invoice_date": "27-Sep-2026",
+    "due_date": "11-Oct-2026",
+    "subtotal": "2,835.15",
+    "tax": "141.76",
+    "total": "2,976.91"
+   },
+   "rows": [
+    {
+     "item": "Labour, per hour",
+     "quantity": "5",
+     "unit_price": "124.25",
+     "line_total": "621.25"
+    },
+    {
+     "item": "Oven element, replacement",
+     "quantity": "2",
+     "unit_price": "153.50",
+     "line_total": "307.00"
+    },
+    {
+     "item": "Call-out charge",
+     "quantity": "4",
+     "unit_price": "46.00",
+     "line_total": "184.00"
+    },
+    {
+     "item": "Extraction filter set",
+     "quantity": "4",
+     "unit_price": "25.25",
+     "line_total": "101.00"
+    },
+    {
+     "item": "Refrigerant top-up",
+     "quantity": "9",
+     "unit_price": "145.00",
+     "line_total": "1305.00"
+    },
+    {
+     "item": "Compressor service visit",
+     "quantity": "2",
+     "unit_price": "158.45",
+     "line_total": "316.90"
+    }
+   ],
+   "printed_rows": [
+    {
+     "item": "Labour, per hour",
+     "quantity": "5",
+     "unit_price": "124.25",
+     "line_total": "621.25"
+    },
+    {
+     "item": "Oven element, replacement",
+     "quantity": "2",
+     "unit_price": "153.50",
+     "line_total": "307.00"
+    },
+    {
+     "item": "Call-out charge",
+     "quantity": "4",
+     "unit_price": "46.00",
+     "line_total": "184.00"
+    },
+    {
+     "item": "Extraction filter set",
+     "quantity": "4",
+     "unit_price": "25.25",
+     "line_total": "101.00"
+    },
+    {
+     "item": "Refrigerant top-up",
+     "quantity": "9",
+     "unit_price": "145.00",
+     "line_total": "1,305.00"
+    },
+    {
+     "item": "Compressor service visit",
+     "quantity": "2",
+     "unit_price": "158.45",
+     "line_total": "316.90"
+    }
+   ]
+  },
+  {
+   "id": "h023",
+   "file": "h023.pdf",
+   "type": "payslip",
+   "layout": 3,
+   "scan": false,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "employer": "Pennywether Café",
+    "employee": "Jovan Duskell",
+    "pay_date": "2026-10-26",
+    "period_start": "2026-10-01",
+    "period_end": "2026-10-31",
+    "gross_pay": "5910.00",
+    "total_deductions": "1559.52",
+    "net_pay": "4350.48"
+   },
+   "printed": {
+    "employer": "Pennywether Café",
+    "employee": "Jovan Duskell",
+    "pay_date": "Oct 26, 2026",
+    "period_start": "Oct 1, 2026",
+    "period_end": "Oct 31, 2026",
+    "gross_pay": "5,910.00",
+    "total_deductions": "1,559.52",
+    "net_pay": "4,350.48"
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h024",
+   "file": "h024.pdf",
+   "type": "invoice",
+   "layout": 4,
+   "scan": false,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "supplier": "Fernquill Paper and Ink",
+    "customer": "Barrowquay Bakery",
+    "invoice_number": "INV-FP-45798",
+    "invoice_date": "2026-10-28",
+    "due_date": "2026-11-18",
+    "subtotal": "2454.16",
+    "tax": "220.87",
+    "total": "2675.03"
+   },
+   "printed": {
+    "supplier": "Fernquill Paper and Ink",
+    "customer": "Barrowquay Bakery",
+    "invoice_number": "INV-FP-45798",
+    "invoice_date": "2026-10-28",
+    "due_date": "2026-11-18",
+    "subtotal": "$2,454.16",
+    "tax": "$220.87",
+    "total": "$2,675.03"
+   },
+   "rows": [
+    {
+     "item": "A3 silk card, 250 sheets",
+     "quantity": "3",
+     "unit_price": "34.20",
+     "line_total": "102.60"
+    },
+    {
+     "item": "Recycled A4, box of 5 reams",
+     "quantity": "9",
+     "unit_price": "158.84",
+     "line_total": "1429.56"
+    },
+    {
+     "item": "Binding combs, 50",
+     "quantity": "8",
+     "unit_price": "115.25",
+     "line_total": "922.00"
+    }
+   ],
+   "printed_rows": [
+    {
+     "item": "A3 silk card, 250 sheets",
+     "quantity": "3",
+     "unit_price": "$34.20",
+     "line_total": "$102.60"
+    },
+    {
+     "item": "Recycled A4, box of 5 reams",
+     "quantity": "9",
+     "unit_price": "$158.84",
+     "line_total": "$1,429.56"
+    },
+    {
+     "item": "Binding combs, 50",
+     "quantity": "8",
+     "unit_price": "$115.25",
+     "line_total": "$922.00"
+    }
+   ]
+  },
+  {
+   "id": "h025",
+   "file": "h025.pdf",
+   "type": "payslip",
+   "layout": 1,
+   "scan": false,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "employer": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+    "employee": "Wilhelmina Oyelaran-Brackenquist",
+    "pay_date": "2026-07-28",
+    "period_start": "2026-07-01",
+    "period_end": "2026-07-31",
+    "gross_pay": "7460.00",
+    "total_deductions": "1558.19",
+    "net_pay": "5901.81"
+   },
+   "printed": {
+    "employer": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+    "employee": "Wilhelmina Oyelaran-Brackenquist",
+    "pay_date": "07/28/2026",
+    "period_start": "07/01/2026",
+    "period_end": "07/31/2026",
+    "gross_pay": "7,460.00",
+    "total_deductions": "1,558.19",
+    "net_pay": "5,901.81"
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h026",
+   "file": "h026.pdf",
+   "type": "payslip",
+   "layout": 1,
+   "scan": false,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "employer": "Dimblestitch Alterations",
+    "employee": "Saffi Quastrel",
+    "pay_date": "2026-07-28",
+    "period_start": "2026-07-01",
+    "period_end": "2026-07-31",
+    "gross_pay": "3520.00",
+    "total_deductions": "1173.20",
+    "net_pay": "2346.80"
+   },
+   "printed": {
+    "employer": "Dimblestitch Alterations",
+    "employee": "Saffi Quastrel",
+    "pay_date": "07/28/2026",
+    "period_start": "07/01/2026",
+    "period_end": "07/31/2026",
+    "gross_pay": "3,520.00",
+    "total_deductions": "1,173.20",
+    "net_pay": "2,346.80"
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h027",
+   "file": "h027.pdf",
+   "type": "payslip",
+   "layout": 4,
+   "scan": false,
+   "pages": 1,
+   "planted": [
+    "date_order"
+   ],
+   "problem": null,
+   "values": {
+    "employer": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+    "employee": "Piran Marlowick",
+    "pay_date": "2026-07-26",
+    "period_start": "2026-07-01",
+    "period_end": "2026-07-31",
+    "gross_pay": "6325.00",
+    "total_deductions": "1458.41",
+    "net_pay": "4866.59"
+   },
+   "printed": {
+    "employer": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+    "employee": "Piran Marlowick",
+    "pay_date": "26.07.2026",
+    "period_start": "07.01.2026",
+    "period_end": "07.31.2026",
+    "gross_pay": "$6,325.00",
+    "total_deductions": "$1,458.41",
+    "net_pay": "$4,866.59"
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h028",
+   "file": "h028.jpg",
+   "type": "payslip",
+   "layout": 2,
+   "scan": true,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "employer": "Dimblestitch Alterations",
+    "employee": "Reva Snowgarth",
+    "pay_date": "2026-07-30",
+    "period_start": "2026-07-01",
+    "period_end": "2026-07-31",
+    "gross_pay": "7890.00",
+    "total_deductions": "1844.85",
+    "net_pay": "6045.15"
+   },
+   "printed": {
+    "employer": "Dimblestitch Alterations",
+    "employee": "Reva Snowgarth",
+    "pay_date": "30 July 2026",
+    "period_start": "1 July 2026",
+    "period_end": "31 July 2026",
+    "gross_pay": "$7,890.00",
+    "total_deductions": "$1,844.85",
+    "net_pay": "$6,045.15"
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h029",
+   "file": "h029.pdf",
+   "type": "bank_statement",
+   "layout": 1,
+   "scan": true,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "bank": "Oxmarrow Bank",
+    "account_holder": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+    "account_last4": "3470",
+    "period_start": "2026-08-01",
+    "period_end": "2026-08-31",
+    "opening_balance": "3814.82",
+    "closing_balance": "12583.70"
+   },
+   "printed": {
+    "bank": "Oxmarrow Bank",
+    "account_holder": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+    "account_last4": "3470",
+    "period_start": "08/01/2026",
+    "period_end": "08/31/2026",
+    "opening_balance": "3,814.82",
+    "closing_balance": "12,583.70"
+   },
+   "rows": [
+    {
+     "date": "2026-08-08",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "3116.02",
+     "balance": "6930.84"
+    },
+    {
+     "date": "2026-08-08",
+     "description": "Cash deposit at branch counter",
+     "amount": "2305.93",
+     "balance": "9236.77"
+    },
+    {
+     "date": "2026-08-12",
+     "description": "Owner transfer to personal account",
+     "amount": "-1316.92",
+     "balance": "7919.85"
+    },
+    {
+     "date": "2026-08-15",
+     "description": "ACH credit Glimmerquoin Hotel",
+     "amount": "424.15",
+     "balance": "8344.00"
+    },
+    {
+     "date": "2026-08-15",
+     "description": "ACH debit Fernquill Paper and Ink",
+     "amount": "-838.83",
+     "balance": "7505.17"
+    },
+    {
+     "date": "2026-08-21",
+     "description": "Hearthgrove Water and Power",
+     "amount": "-278.73",
+     "balance": "7226.44"
+    },
+    {
+     "date": "2026-08-22",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-295.45",
+     "balance": "6930.99"
+    },
+    {
+     "date": "2026-08-24",
+     "description": "Payment received Hollowreed Joinery inv 220",
+     "amount": "2753.79",
+     "balance": "9684.78"
+    },
+    {
+     "date": "2026-08-26",
+     "description": "Wickerbeam Telecom broadband",
+     "amount": "-49.60",
+     "balance": "9635.18"
+    },
+    {
+     "date": "2026-08-27",
+     "description": "ACH credit Pennywether Café",
+     "amount": "2948.52",
+     "balance": "12583.70"
+    }
+   ],
+   "printed_rows": [
+    {
+     "date": "08/08/2026",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "3,116.02",
+     "balance": "6,930.84"
+    },
+    {
+     "date": "08/08/2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "2,305.93",
+     "balance": "9,236.77"
+    },
+    {
+     "date": "08/12/2026",
+     "description": "Owner transfer to personal account",
+     "amount": "-1,316.92",
+     "balance": "7,919.85"
+    },
+    {
+     "date": "08/15/2026",
+     "description": "ACH credit Glimmerquoin Hotel",
+     "amount": "424.15",
+     "balance": "8,344.00"
+    },
+    {
+     "date": "08/15/2026",
+     "description": "ACH debit Fernquill Paper and Ink",
+     "amount": "-838.83",
+     "balance": "7,505.17"
+    },
+    {
+     "date": "08/21/2026",
+     "description": "Hearthgrove Water and Power",
+     "amount": "-278.73",
+     "balance": "7,226.44"
+    },
+    {
+     "date": "08/22/2026",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-295.45",
+     "balance": "6,930.99"
+    },
+    {
+     "date": "08/24/2026",
+     "description": "Payment received Hollowreed Joinery inv 220",
+     "amount": "2,753.79",
+     "balance": "9,684.78"
+    },
+    {
+     "date": "08/26/2026",
+     "description": "Wickerbeam Telecom broadband",
+     "amount": "-49.60",
+     "balance": "9,635.18"
+    },
+    {
+     "date": "08/27/2026",
+     "description": "ACH credit Pennywether Café",
+     "amount": "2,948.52",
+     "balance": "12,583.70"
+    }
+   ]
+  },
+  {
+   "id": "h030",
+   "file": "h030.pdf",
+   "type": "bank_statement",
+   "layout": 1,
+   "scan": false,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "bank": "Oxmarrow Bank",
+    "account_holder": "Dimblestitch Alterations",
+    "account_last4": "1321",
+    "period_start": "2026-11-01",
+    "period_end": "2026-11-30",
+    "opening_balance": "2486.91",
+    "closing_balance": "12457.57"
+   },
+   "printed": {
+    "bank": "Oxmarrow Bank",
+    "account_holder": "Dimblestitch Alterations",
+    "account_last4": "1321",
+    "period_start": "11/01/2026",
+    "period_end": "11/30/2026",
+    "opening_balance": "2,486.91",
+    "closing_balance": "12,457.57"
+   },
+   "rows": [
+    {
+     "date": "2026-11-01",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-364.99",
+     "balance": "2121.92"
+    },
+    {
+     "date": "2026-11-05",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "851.54",
+     "balance": "2973.46"
+    },
+    {
+     "date": "2026-11-06",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "3644.59",
+     "balance": "6618.05"
+    },
+    {
+     "date": "2026-11-06",
+     "description": "ACH credit Lanternreed Community Hall",
+     "amount": "2821.44",
+     "balance": "9439.49"
+    },
+    {
+     "date": "2026-11-08",
+     "description": "Cash deposit at branch counter",
+     "amount": "3228.35",
+     "balance": "12667.84"
+    },
+    {
+     "date": "2026-11-08",
+     "description": "ACH credit Hollowreed Joinery",
+     "amount": "2080.64",
+     "balance": "14748.48"
+    },
+    {
+     "date": "2026-11-09",
+     "description": "Owner transfer to personal account",
+     "amount": "-1381.55",
+     "balance": "13366.93"
+    },
+    {
+     "date": "2026-11-19",
+     "description": "Payroll transfer",
+     "amount": "-1780.73",
+     "balance": "11586.20"
+    },
+    {
+     "date": "2026-11-24",
+     "description": "Card settlement batch 5953 Tallyquill Card Services",
+     "amount": "198.15",
+     "balance": "11784.35"
+    },
+    {
+     "date": "2026-11-25",
+     "description": "Mobile check deposit",
+     "amount": "828.09",
+     "balance": "12612.44"
+    },
+    {
+     "date": "2026-11-27",
+     "description": "Wickerbeam Telecom broadband",
+     "amount": "-154.87",
+     "balance": "12457.57"
+    }
+   ],
+   "printed_rows": [
+    {
+     "date": "11/01/2026",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-364.99",
+     "balance": "2,121.92"
+    },
+    {
+     "date": "11/05/2026",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "851.54",
+     "balance": "2,973.46"
+    },
+    {
+     "date": "11/06/2026",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "3,644.59",
+     "balance": "6,618.05"
+    },
+    {
+     "date": "11/06/2026",
+     "description": "ACH credit Lanternreed Community Hall",
+     "amount": "2,821.44",
+     "balance": "9,439.49"
+    },
+    {
+     "date": "11/08/2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "3,228.35",
+     "balance": "12,667.84"
+    },
+    {
+     "date": "11/08/2026",
+     "description": "ACH credit Hollowreed Joinery",
+     "amount": "2,080.64",
+     "balance": "14,748.48"
+    },
+    {
+     "date": "11/09/2026",
+     "description": "Owner transfer to personal account",
+     "amount": "-1,381.55",
+     "balance": "13,366.93"
+    },
+    {
+     "date": "11/19/2026",
+     "description": "Payroll transfer",
+     "amount": "-1,780.73",
+     "balance": "11,586.20"
+    },
+    {
+     "date": "11/24/2026",
+     "description": "Card settlement batch 5953 Tallyquill Card Services",
+     "amount": "198.15",
+     "balance": "11,784.35"
+    },
+    {
+     "date": "11/25/2026",
+     "description": "Mobile check deposit",
+     "amount": "828.09",
+     "balance": "12,612.44"
+    },
+    {
+     "date": "11/27/2026",
+     "description": "Wickerbeam Telecom broadband",
+     "amount": "-154.87",
+     "balance": "12,457.57"
+    }
+   ]
+  },
+  {
+   "id": "h031",
+   "file": "h031.pdf",
+   "type": "bank_statement",
+   "layout": 1,
+   "scan": false,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "bank": "First Cobblemere Trust",
+    "account_holder": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+    "account_last4": "7771",
+    "period_start": "2026-10-01",
+    "period_end": "2026-10-31",
+    "opening_balance": "12411.36",
+    "closing_balance": "9122.06"
+   },
+   "printed": {
+    "bank": "First Cobblemere Trust",
+    "account_holder": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+    "account_last4": "7771",
+    "period_start": "10/01/2026",
+    "period_end": "10/31/2026",
+    "opening_balance": "12,411.36",
+    "closing_balance": "9,122.06"
+   },
+   "rows": [
+    {
+     "date": "2026-10-02",
+     "description": "Cash deposit at branch counter",
+     "amount": "1641.88",
+     "balance": "14053.24"
+    },
+    {
+     "date": "2026-10-02",
+     "description": "Owner transfer to personal account",
+     "amount": "-1515.77",
+     "balance": "12537.47"
+    },
+    {
+     "date": "2026-10-04",
+     "description": "Loan repayment Vellumbrook",
+     "amount": "-1154.01",
+     "balance": "11383.46"
+    },
+    {
+     "date": "2026-10-05",
+     "description": "Monthly service fee",
+     "amount": "-37.05",
+     "balance": "11346.41"
+    },
+    {
+     "date": "2026-10-06",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "1147.11",
+     "balance": "12493.52"
+    },
+    {
+     "date": "2026-10-10",
+     "description": "Bill payment Fernquill Paper and Ink",
+     "amount": "-1207.56",
+     "balance": "11285.96"
+    },
+    {
+     "date": "2026-10-11",
+     "description": "ACH debit Millquern Mill Supplies",
+     "amount": "-796.31",
+     "balance": "10489.65"
+    },
+    {
+     "date": "2026-10-12",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "417.04",
+     "balance": "10906.69"
+    },
+    {
+     "date": "2026-10-12",
+     "description": "Bill payment Oakenledge Timber Yard",
+     "amount": "-331.71",
+     "balance": "10574.98"
+    },
+    {
+     "date": "2026-10-15",
+     "description": "Shop rent Pebblequoin Properties",
+     "amount": "-1925.83",
+     "balance": "8649.15"
+    },
+    {
+     "date": "2026-10-18",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "-147.95",
+     "balance": "8501.20"
+    },
+    {
+     "date": "2026-10-22",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-279.71",
+     "balance": "8221.49"
+    },
+    {
+     "date": "2026-10-23",
+     "description": "Mobile check deposit",
+     "amount": "2935.17",
+     "balance": "11156.66"
+    },
+    {
+     "date": "2026-10-24",
+     "description": "Equipment lease Dappleforge Equipment Hire",
+     "amount": "-543.96",
+     "balance": "10612.70"
+    },
+    {
+     "date": "2026-10-27",
+     "description": "Payroll transfer",
+     "amount": "-2568.16",
+     "balance": "8044.54"
+    },
+    {
+     "date": "2026-10-27",
+     "description": "ACH credit Pennywether Café",
+     "amount": "2987.70",
+     "balance": "11032.24"
+    },
+    {
+     "date": "2026-10-27",
+     "description": "Mobile check deposit",
+     "amount": "4079.17",
+     "balance": "15111.41"
+    },
+    {
+     "date": "2026-10-28",
+     "description": "Wickerbeam Telecom broadband",
+     "amount": "-177.86",
+     "balance": "14933.55"
+    },
+    {
+     "date": "2026-10-28",
+     "description": "ACH debit Gorsewick Hygiene Wholesale",
+     "amount": "-968.99",
+     "balance": "13964.56"
+    },
+    {
+     "date": "2026-10-28",
+     "description": "Owner transfer to personal account",
+     "amount": "-1910.92",
+     "balance": "12053.64"
+    },
+    {
+     "date": "2026-10-29",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-158.63",
+     "balance": "11895.01"
+    },
+    {
+     "date": "2026-10-29",
+     "description": "Hearthgrove Water and Power",
+     "amount": "-864.78",
+     "balance": "11030.23"
+    },
+    {
+     "date": "2026-10-30",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-400.86",
+     "balance": "10629.37"
+    },
+    {
+     "date": "2026-10-31",
+     "description": "Mobile check deposit",
+     "amount": "623.84",
+     "balance": "11253.21"
+    },
+    {
+     "date": "2026-10-31",
+     "description": "Owner transfer to personal account",
+     "amount": "-2131.15",
+     "balance": "9122.06"
+    }
+   ],
+   "printed_rows": [
+    {
+     "date": "10/02/2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "1,641.88",
+     "balance": "14,053.24"
+    },
+    {
+     "date": "10/02/2026",
+     "description": "Owner transfer to personal account",
+     "amount": "-1,515.77",
+     "balance": "12,537.47"
+    },
+    {
+     "date": "10/04/2026",
+     "description": "Loan repayment Vellumbrook",
+     "amount": "-1,154.01",
+     "balance": "11,383.46"
+    },
+    {
+     "date": "10/05/2026",
+     "description": "Monthly service fee",
+     "amount": "-37.05",
+     "balance": "11,346.41"
+    },
+    {
+     "date": "10/06/2026",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "1,147.11",
+     "balance": "12,493.52"
+    },
+    {
+     "date": "10/10/2026",
+     "description": "Bill payment Fernquill Paper and Ink",
+     "amount": "-1,207.56",
+     "balance": "11,285.96"
+    },
+    {
+     "date": "10/11/2026",
+     "description": "ACH debit Millquern Mill Supplies",
+     "amount": "-796.31",
+     "balance": "10,489.65"
+    },
+    {
+     "date": "10/12/2026",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "417.04",
+     "balance": "10,906.69"
+    },
+    {
+     "date": "10/12/2026",
+     "description": "Bill payment Oakenledge Timber Yard",
+     "amount": "-331.71",
+     "balance": "10,574.98"
+    },
+    {
+     "date": "10/15/2026",
+     "description": "Shop rent Pebblequoin Properties",
+     "amount": "-1,925.83",
+     "balance": "8,649.15"
+    },
+    {
+     "date": "10/18/2026",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "-147.95",
+     "balance": "8,501.20"
+    },
+    {
+     "date": "10/22/2026",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-279.71",
+     "balance": "8,221.49"
+    },
+    {
+     "date": "10/23/2026",
+     "description": "Mobile check deposit",
+     "amount": "2,935.17",
+     "balance": "11,156.66"
+    },
+    {
+     "date": "10/24/2026",
+     "description": "Equipment lease Dappleforge Equipment Hire",
+     "amount": "-543.96",
+     "balance": "10,612.70"
+    },
+    {
+     "date": "10/27/2026",
+     "description": "Payroll transfer",
+     "amount": "-2,568.16",
+     "balance": "8,044.54"
+    },
+    {
+     "date": "10/27/2026",
+     "description": "ACH credit Pennywether Café",
+     "amount": "2,987.70",
+     "balance": "11,032.24"
+    },
+    {
+     "date": "10/27/2026",
+     "description": "Mobile check deposit",
+     "amount": "4,079.17",
+     "balance": "15,111.41"
+    },
+    {
+     "date": "10/28/2026",
+     "description": "Wickerbeam Telecom broadband",
+     "amount": "-177.86",
+     "balance": "14,933.55"
+    },
+    {
+     "date": "10/28/2026",
+     "description": "ACH debit Gorsewick Hygiene Wholesale",
+     "amount": "-968.99",
+     "balance": "13,964.56"
+    },
+    {
+     "date": "10/28/2026",
+     "description": "Owner transfer to personal account",
+     "amount": "-1,910.92",
+     "balance": "12,053.64"
+    },
+    {
+     "date": "10/29/2026",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-158.63",
+     "balance": "11,895.01"
+    },
+    {
+     "date": "10/29/2026",
+     "description": "Hearthgrove Water and Power",
+     "amount": "-864.78",
+     "balance": "11,030.23"
+    },
+    {
+     "date": "10/30/2026",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-400.86",
+     "balance": "10,629.37"
+    },
+    {
+     "date": "10/31/2026",
+     "description": "Mobile check deposit",
+     "amount": "623.84",
+     "balance": "11,253.21"
+    },
+    {
+     "date": "10/31/2026",
+     "description": "Owner transfer to personal account",
+     "amount": "-2,131.15",
+     "balance": "9,122.06"
+    }
+   ]
+  },
+  {
+   "id": "h032",
+   "file": "h032.jpg",
+   "type": "application_form",
+   "layout": 2,
+   "scan": true,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "business_name": "Nettlespar Florists",
+    "contact_name": "Ilse Varnholt",
+    "date": "2026-11-20",
+    "amount_asked": "99500",
+    "term_months": "36",
+    "purpose": "Buying stock",
+    "yearly_sales": "896000",
+    "monthly_loan_payments": "2300",
+    "owner_yearly_pay": "77500",
+    "signed": "no"
+   },
+   "printed": {
+    "business_name": "Nettlespar Florists",
+    "contact_name": "Ilse Varnholt",
+    "date": "11/20/2026",
+    "amount_asked": "99,500",
+    "term_months": "36",
+    "purpose": "Buying stock",
+    "yearly_sales": "896,000",
+    "monthly_loan_payments": "2,300",
+    "owner_yearly_pay": "77,500",
+    "signed": null
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h033",
+   "file": "h033.pdf",
+   "type": "bank_statement",
+   "layout": 4,
+   "scan": true,
+   "pages": 1,
+   "planted": [
+    "date_order"
+   ],
+   "problem": null,
+   "values": {
+    "bank": "Vellumbrook Savings Bank",
+    "account_holder": "Pennywether Café",
+    "account_last4": "4584",
+    "period_start": "2026-11-01",
+    "period_end": "2026-11-30",
+    "opening_balance": "4010.37",
+    "closing_balance": "10838.52"
+   },
+   "printed": {
+    "bank": "Vellumbrook Savings Bank",
+    "account_holder": "Pennywether Café",
+    "account_last4": "4584",
+    "period_start": "11-01-2026",
+    "period_end": "30-11-2026",
+    "opening_balance": "$4,010.37",
+    "closing_balance": "$10,838.52"
+   },
+   "rows": [
+    {
+     "date": "2026-11-01",
+     "description": "ACH credit Hollowreed Joinery",
+     "amount": "920.85",
+     "balance": "4931.22"
+    },
+    {
+     "date": "2026-11-03",
+     "description": "Sales tax payment",
+     "amount": "-1710.77",
+     "balance": "3220.45"
+    },
+    {
+     "date": "2026-11-04",
+     "description": "Cash deposit at branch counter",
+     "amount": "498.24",
+     "balance": "3718.69"
+    },
+    {
+     "date": "2026-11-07",
+     "description": "Loan repayment Vellumbrook",
+     "amount": "-577.44",
+     "balance": "3141.25"
+    },
+    {
+     "date": "2026-11-12",
+     "description": "Owner transfer to personal account",
+     "amount": "-653.27",
+     "balance": "2487.98"
+    },
+    {
+     "date": "2026-11-13",
+     "description": "Mobile check deposit",
+     "amount": "2552.79",
+     "balance": "5040.77"
+    },
+    {
+     "date": "2026-11-15",
+     "description": "Wickerbeam Telecom broadband",
+     "amount": "-141.77",
+     "balance": "4899.00"
+    },
+    {
+     "date": "2026-11-15",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "3106.89",
+     "balance": "8005.89"
+    },
+    {
+     "date": "2026-11-18",
+     "description": "ACH debit Millquern Mill Supplies",
+     "amount": "-2134.78",
+     "balance": "5871.11"
+    },
+    {
+     "date": "2026-11-19",
+     "description": "Card settlement ref 9657 Tallyquill Card Services",
+     "amount": "2080.58",
+     "balance": "7951.69"
+    },
+    {
+     "date": "2026-11-20",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "-183.92",
+     "balance": "7767.77"
+    },
+    {
+     "date": "2026-11-22",
+     "description": "Card settlement ref 3772 Tallyquill Card Services",
+     "amount": "2068.47",
+     "balance": "9836.24"
+    },
+    {
+     "date": "2026-11-25",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-66.62",
+     "balance": "9769.62"
+    },
+    {
+     "date": "2026-11-25",
+     "description": "Card settlement batch 1629 Tallyquill Card Services",
+     "amount": "2426.34",
+     "balance": "12195.96"
+    },
+    {
+     "date": "2026-11-27",
+     "description": "Monthly service fee",
+     "amount": "-32.67",
+     "balance": "12163.29"
+    },
+    {
+     "date": "2026-11-27",
+     "description": "Equipment lease Dappleforge Equipment Hire",
+     "amount": "-435.36",
+     "balance": "11727.93"
+    },
+    {
+     "date": "2026-11-28",
+     "description": "Hearthgrove Water and Power",
+     "amount": "-314.08",
+     "balance": "11413.85"
+    },
+    {
+     "date": "2026-11-29",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-365.41",
+     "balance": "11048.44"
+    },
+    {
+     "date": "2026-11-30",
+     "description": "Harbourquill Mutual insurance premium",
+     "amount": "-209.92",
+     "balance": "10838.52"
+    }
+   ],
+   "printed_rows": [
+    {
+     "date": "11-01-2026",
+     "description": "ACH credit Hollowreed Joinery",
+     "amount": "$920.85",
+     "balance": "$4,931.22"
+    },
+    {
+     "date": "11-03-2026",
+     "description": "Sales tax payment",
+     "amount": "($1,710.77)",
+     "balance": "$3,220.45"
+    },
+    {
+     "date": "11-04-2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "$498.24",
+     "balance": "$3,718.69"
+    },
+    {
+     "date": "11-07-2026",
+     "description": "Loan repayment Vellumbrook",
+     "amount": "($577.44)",
+     "balance": "$3,141.25"
+    },
+    {
+     "date": "11-12-2026",
+     "description": "Owner transfer to personal account",
+     "amount": "($653.27)",
+     "balance": "$2,487.98"
+    },
+    {
+     "date": "11-13-2026",
+     "description": "Mobile check deposit",
+     "amount": "$2,552.79",
+     "balance": "$5,040.77"
+    },
+    {
+     "date": "11-15-2026",
+     "description": "Wickerbeam Telecom broadband",
+     "amount": "($141.77)",
+     "balance": "$4,899.00"
+    },
+    {
+     "date": "11-15-2026",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "$3,106.89",
+     "balance": "$8,005.89"
+    },
+    {
+     "date": "11-18-2026",
+     "description": "ACH debit Millquern Mill Supplies",
+     "amount": "($2,134.78)",
+     "balance": "$5,871.11"
+    },
+    {
+     "date": "11-19-2026",
+     "description": "Card settlement ref 9657 Tallyquill Card Services",
+     "amount": "$2,080.58",
+     "balance": "$7,951.69"
+    },
+    {
+     "date": "11-20-2026",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "($183.92)",
+     "balance": "$7,767.77"
+    },
+    {
+     "date": "11-22-2026",
+     "description": "Card settlement ref 3772 Tallyquill Card Services",
+     "amount": "$2,068.47",
+     "balance": "$9,836.24"
+    },
+    {
+     "date": "11-25-2026",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "($66.62)",
+     "balance": "$9,769.62"
+    },
+    {
+     "date": "11-25-2026",
+     "description": "Card settlement batch 1629 Tallyquill Card Services",
+     "amount": "$2,426.34",
+     "balance": "$12,195.96"
+    },
+    {
+     "date": "11-27-2026",
+     "description": "Monthly service fee",
+     "amount": "($32.67)",
+     "balance": "$12,163.29"
+    },
+    {
+     "date": "11-27-2026",
+     "description": "Equipment lease Dappleforge Equipment Hire",
+     "amount": "($435.36)",
+     "balance": "$11,727.93"
+    },
+    {
+     "date": "11-28-2026",
+     "description": "Hearthgrove Water and Power",
+     "amount": "($314.08)",
+     "balance": "$11,413.85"
+    },
+    {
+     "date": "11-29-2026",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "($365.41)",
+     "balance": "$11,048.44"
+    },
+    {
+     "date": "11-30-2026",
+     "description": "Harbourquill Mutual insurance premium",
+     "amount": "($209.92)",
+     "balance": "$10,838.52"
+    }
+   ]
+  },
+  {
+   "id": "h034",
+   "file": "h034.jpg",
+   "type": "bank_statement",
+   "layout": 2,
+   "scan": true,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "bank": "Tarnwhistle Credit Union",
+    "account_holder": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+    "account_last4": "2530",
+    "period_start": "2026-10-01",
+    "period_end": "2026-10-31",
+    "opening_balance": "1443.47",
+    "closing_balance": "12187.05"
+   },
+   "printed": {
+    "bank": "Tarnwhistle Credit Union",
+    "account_holder": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+    "account_last4": "2530",
+    "period_start": "Oct 1, 2026",
+    "period_end": "Oct 31, 2026",
+    "opening_balance": "$1,443.47",
+    "closing_balance": "$12,187.05"
+   },
+   "rows": [
+    {
+     "date": "2026-10-03",
+     "description": "ACH credit Nettlespar Florists",
+     "amount": "2555.17",
+     "balance": "3998.64"
+    },
+    {
+     "date": "2026-10-05",
+     "description": "Cash deposit at branch counter",
+     "amount": "456.42",
+     "balance": "4455.06"
+    },
+    {
+     "date": "2026-10-09",
+     "description": "Sales tax payment",
+     "amount": "-414.41",
+     "balance": "4040.65"
+    },
+    {
+     "date": "2026-10-09",
+     "description": "Owner transfer to personal account",
+     "amount": "-1275.18",
+     "balance": "2765.47"
+    },
+    {
+     "date": "2026-10-11",
+     "description": "Wickerbeam Telecom broadband",
+     "amount": "-87.14",
+     "balance": "2678.33"
+    },
+    {
+     "date": "2026-10-15",
+     "description": "ACH credit Hollowreed Joinery",
+     "amount": "688.35",
+     "balance": "3366.68"
+    },
+    {
+     "date": "2026-10-16",
+     "description": "ACH credit Glimmerquoin Hotel",
+     "amount": "3356.50",
+     "balance": "6723.18"
+    },
+    {
+     "date": "2026-10-19",
+     "description": "ACH credit Hollowreed Joinery",
+     "amount": "1720.59",
+     "balance": "8443.77"
+    },
+    {
+     "date": "2026-10-19",
+     "description": "ACH debit Larkhythe Packaging Co.",
+     "amount": "-1434.93",
+     "balance": "7008.84"
+    },
+    {
+     "date": "2026-10-23",
+     "description": "ACH credit Lanternreed Community Hall",
+     "amount": "3690.02",
+     "balance": "10698.86"
+    },
+    {
+     "date": "2026-10-24",
+     "description": "ACH credit Nettlespar Florists",
+     "amount": "193.81",
+     "balance": "10892.67"
+    },
+    {
+     "date": "2026-10-25",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "3025.24",
+     "balance": "13917.91"
+    },
+    {
+     "date": "2026-10-26",
+     "description": "Owner transfer to personal account",
+     "amount": "-1966.95",
+     "balance": "11950.96"
+    },
+    {
+     "date": "2026-10-27",
+     "description": "Check no. 1936",
+     "amount": "-1180.27",
+     "balance": "10770.69"
+    },
+    {
+     "date": "2026-10-29",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "-23.67",
+     "balance": "10747.02"
+    },
+    {
+     "date": "2026-10-30",
+     "description": "Check no. 1560",
+     "amount": "-1394.92",
+     "balance": "9352.10"
+    },
+    {
+     "date": "2026-10-30",
+     "description": "ACH credit Pennywether Café",
+     "amount": "2208.27",
+     "balance": "11560.37"
+    },
+    {
+     "date": "2026-10-30",
+     "description": "Bill payment Millquern Mill Supplies",
+     "amount": "-1820.34",
+     "balance": "9740.03"
+    },
+    {
+     "date": "2026-10-31",
+     "description": "ACH credit Lanternreed Community Hall",
+     "amount": "2447.02",
+     "balance": "12187.05"
+    }
+   ],
+   "printed_rows": [
+    {
+     "date": "Oct 3, 2026",
+     "description": "ACH credit Nettlespar Florists",
+     "amount": "$2,555.17",
+     "balance": "$3,998.64"
+    },
+    {
+     "date": "Oct 5, 2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "$456.42",
+     "balance": "$4,455.06"
+    },
+    {
+     "date": "Oct 9, 2026",
+     "description": "Sales tax payment",
+     "amount": "$414.41",
+     "balance": "$4,040.65"
+    },
+    {
+     "date": "Oct 9, 2026",
+     "description": "Owner transfer to personal account",
+     "amount": "$1,275.18",
+     "balance": "$2,765.47"
+    },
+    {
+     "date": "Oct 11, 2026",
+     "description": "Wickerbeam Telecom broadband",
+     "amount": "$87.14",
+     "balance": "$2,678.33"
+    },
+    {
+     "date": "Oct 15, 2026",
+     "description": "ACH credit Hollowreed Joinery",
+     "amount": "$688.35",
+     "balance": "$3,366.68"
+    },
+    {
+     "date": "Oct 16, 2026",
+     "description": "ACH credit Glimmerquoin Hotel",
+     "amount": "$3,356.50",
+     "balance": "$6,723.18"
+    },
+    {
+     "date": "Oct 19, 2026",
+     "description": "ACH credit Hollowreed Joinery",
+     "amount": "$1,720.59",
+     "balance": "$8,443.77"
+    },
+    {
+     "date": "Oct 19, 2026",
+     "description": "ACH debit Larkhythe Packaging Co.",
+     "amount": "$1,434.93",
+     "balance": "$7,008.84"
+    },
+    {
+     "date": "Oct 23, 2026",
+     "description": "ACH credit Lanternreed Community Hall",
+     "amount": "$3,690.02",
+     "balance": "$10,698.86"
+    },
+    {
+     "date": "Oct 24, 2026",
+     "description": "ACH credit Nettlespar Florists",
+     "amount": "$193.81",
+     "balance": "$10,892.67"
+    },
+    {
+     "date": "Oct 25, 2026",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "$3,025.24",
+     "balance": "$13,917.91"
+    },
+    {
+     "date": "Oct 26, 2026",
+     "description": "Owner transfer to personal account",
+     "amount": "$1,966.95",
+     "balance": "$11,950.96"
+    },
+    {
+     "date": "Oct 27, 2026",
+     "description": "Check no. 1936",
+     "amount": "$1,180.27",
+     "balance": "$10,770.69"
+    },
+    {
+     "date": "Oct 29, 2026",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "$23.67",
+     "balance": "$10,747.02"
+    },
+    {
+     "date": "Oct 30, 2026",
+     "description": "Check no. 1560",
+     "amount": "$1,394.92",
+     "balance": "$9,352.10"
+    },
+    {
+     "date": "Oct 30, 2026",
+     "description": "ACH credit Pennywether Café",
+     "amount": "$2,208.27",
+     "balance": "$11,560.37"
+    },
+    {
+     "date": "Oct 30, 2026",
+     "description": "Bill payment Millquern Mill Supplies",
+     "amount": "$1,820.34",
+     "balance": "$9,740.03"
+    },
+    {
+     "date": "Oct 31, 2026",
+     "description": "ACH credit Lanternreed Community Hall",
+     "amount": "$2,447.02",
+     "balance": "$12,187.05"
+    }
+   ]
+  },
+  {
+   "id": "h035",
+   "file": "h035.pdf",
+   "type": null,
+   "layout": null,
+   "scan": true,
+   "pages": 2,
+   "planted": [],
+   "problem": "more_than_one",
+   "values": {},
+   "printed": {},
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h036",
+   "file": "h036.pdf",
+   "type": "application_form",
+   "layout": 4,
+   "scan": true,
+   "pages": 1,
+   "planted": [
+    "tick_between"
+   ],
+   "problem": null,
+   "values": {
+    "business_name": "Hollowreed Joinery",
+    "contact_name": "Corwin Ashplume",
+    "date": "2026-11-08",
+    "amount_asked": "82500.00",
+    "term_months": "36",
+    "purpose": null,
+    "yearly_sales": "538500.00",
+    "monthly_loan_payments": "875.00",
+    "owner_yearly_pay": "68500.00",
+    "signed": "yes"
+   },
+   "printed": {
+    "business_name": "Hollowreed Joinery",
+    "contact_name": "Corwin Ashplume",
+    "date": "11-08-2026",
+    "amount_asked": "82,500.00",
+    "term_months": "36",
+    "purpose": null,
+    "yearly_sales": "538,500.00",
+    "monthly_loan_payments": "875.00",
+    "owner_yearly_pay": "68,500.00",
+    "signed": null
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h037",
+   "file": "h037.jpg",
+   "type": "application_form",
+   "layout": 4,
+   "scan": true,
+   "pages": 1,
+   "planted": [
+    "smudged"
+   ],
+   "problem": null,
+   "values": {
+    "business_name": "Marrowlark Print Studio",
+    "contact_name": "Jovan Duskell",
+    "date": "2026-11-07",
+    "amount_asked": null,
+    "term_months": "48",
+    "purpose": "A second location",
+    "yearly_sales": "271000.00",
+    "monthly_loan_payments": "1700.00",
+    "owner_yearly_pay": "106500.00",
+    "signed": "yes"
+   },
+   "printed": {
+    "business_name": "Marrowlark Print Studio",
+    "contact_name": "Jovan Duskell",
+    "date": "11-07-2026",
+    "amount_asked": null,
+    "term_months": "48",
+    "purpose": "A second location",
+    "yearly_sales": "271,000.00",
+    "monthly_loan_payments": "1,700.00",
+    "owner_yearly_pay": "106,500.00",
+    "signed": null
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h038",
+   "file": "h038.pdf",
+   "type": "application_form",
+   "layout": 1,
+   "scan": true,
+   "pages": 1,
+   "planted": [
+    "tick_between"
+   ],
+   "problem": null,
+   "values": {
+    "business_name": "Nettlespar Florists",
+    "contact_name": "Corwin Ashplume",
+    "date": "2026-11-13",
+    "amount_asked": "18500",
+    "term_months": "60",
+    "purpose": null,
+    "yearly_sales": "846000",
+    "monthly_loan_payments": "3850",
+    "owner_yearly_pay": "76000",
+    "signed": "yes"
+   },
+   "printed": {
+    "business_name": "Nettlespar Florists",
+    "contact_name": "Corwin Ashplume",
+    "date": "November 13, 2026",
+    "amount_asked": "$18,500",
+    "term_months": "60",
+    "purpose": null,
+    "yearly_sales": "$846,000",
+    "monthly_loan_payments": "$3,850",
+    "owner_yearly_pay": "$76,000",
+    "signed": null
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h039",
+   "file": "h039.pdf",
+   "type": null,
+   "layout": null,
+   "scan": false,
+   "pages": 2,
+   "planted": [],
+   "problem": "more_than_one",
+   "values": {},
+   "printed": {},
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h040",
+   "file": "h040.jpg",
+   "type": "application_form",
+   "layout": 2,
+   "scan": true,
+   "pages": 1,
+   "planted": [
+    "handwriting"
+   ],
+   "problem": null,
+   "values": {
+    "business_name": "Plumthatch Grocery",
+    "contact_name": "Torben Ombrecht",
+    "date": "2026-11-29",
+    "amount_asked": "40500",
+    "term_months": "48",
+    "purpose": "Buying equipment",
+    "yearly_sales": "116500",
+    "monthly_loan_payments": "2325",
+    "owner_yearly_pay": "99500",
+    "signed": "yes"
+   },
+   "printed": {
+    "business_name": "Plumthatch Grocery",
+    "contact_name": "Torben Ombrecht",
+    "date": "11/29/2026",
+    "amount_asked": "40,500",
+    "term_months": "48",
+    "purpose": "Buying equipment",
+    "yearly_sales": "116,500",
+    "monthly_loan_payments": "2,325",
+    "owner_yearly_pay": "99,500",
+    "signed": null
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h041",
+   "file": "h041.pdf",
+   "type": "application_form",
+   "layout": 2,
+   "scan": false,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "business_name": "Plumthatch Grocery",
+    "contact_name": "Maelis Thrennet",
+    "date": "2026-10-30",
+    "amount_asked": "83000",
+    "term_months": "48",
+    "purpose": "Buying stock",
+    "yearly_sales": "800000",
+    "monthly_loan_payments": "4575",
+    "owner_yearly_pay": "77500",
+    "signed": "yes"
+   },
+   "printed": {
+    "business_name": "Plumthatch Grocery",
+    "contact_name": "Maelis Thrennet",
+    "date": "10/30/2026",
+    "amount_asked": "83,000",
+    "term_months": "48",
+    "purpose": "Buying stock",
+    "yearly_sales": "800,000",
+    "monthly_loan_payments": "4,575",
+    "owner_yearly_pay": "77,500",
+    "signed": null
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h042",
+   "file": "h042.pdf",
+   "type": "application_form",
+   "layout": 3,
+   "scan": true,
+   "pages": 1,
+   "planted": [
+    "missing"
+   ],
+   "problem": null,
+   "values": {
+    "business_name": "Hollowreed Joinery",
+    "contact_name": "Lucan Bellwether-Ashby",
+    "date": "2026-09-09",
+    "amount_asked": "15500.00",
+    "term_months": "48",
+    "purpose": "New machinery",
+    "yearly_sales": "923500.00",
+    "monthly_loan_payments": "3250.00",
+    "owner_yearly_pay": null,
+    "signed": "yes"
+   },
+   "printed": {
+    "business_name": "Hollowreed Joinery",
+    "contact_name": "Lucan Bellwether-Ashby",
+    "date": "9 Sep 2026",
+    "amount_asked": "$15,500.00",
+    "term_months": "48",
+    "purpose": "New machinery",
+    "yearly_sales": "$923,500.00",
+    "monthly_loan_payments": "$3,250.00",
+    "owner_yearly_pay": null,
+    "signed": null
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h043",
+   "file": "h043.pdf",
+   "type": "bank_statement",
+   "layout": 2,
+   "scan": false,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "bank": "Vellumbrook Savings Bank",
+    "account_holder": "Kettlewisp Auto Repair",
+    "account_last4": "7340",
+    "period_start": "2026-10-01",
+    "period_end": "2026-10-31",
+    "opening_balance": "7909.03",
+    "closing_balance": "5401.82"
+   },
+   "printed": {
+    "bank": "Vellumbrook Savings Bank",
+    "account_holder": "Kettlewisp Auto Repair",
+    "account_last4": "7340",
+    "period_start": "Oct 1, 2026",
+    "period_end": "Oct 31, 2026",
+    "opening_balance": "$7,909.03",
+    "closing_balance": "$5,401.82"
+   },
+   "rows": [
+    {
+     "date": "2026-10-03",
+     "description": "Payroll transfer",
+     "amount": "-1229.11",
+     "balance": "6679.92"
+    },
+    {
+     "date": "2026-10-06",
+     "description": "Bill payment Gorsewick Hygiene Wholesale",
+     "amount": "-2299.25",
+     "balance": "4380.67"
+    },
+    {
+     "date": "2026-10-09",
+     "description": "Harbourquill Mutual insurance premium",
+     "amount": "-142.12",
+     "balance": "4238.55"
+    },
+    {
+     "date": "2026-10-09",
+     "description": "Loan repayment Vellumbrook",
+     "amount": "-1049.07",
+     "balance": "3189.48"
+    },
+    {
+     "date": "2026-10-10",
+     "description": "Cash deposit at branch counter",
+     "amount": "543.38",
+     "balance": "3732.86"
+    },
+    {
+     "date": "2026-10-11",
+     "description": "Payroll transfer",
+     "amount": "-2209.41",
+     "balance": "1523.45"
+    },
+    {
+     "date": "2026-10-12",
+     "description": "ACH credit Puddlewright Nursery School",
+     "amount": "718.17",
+     "balance": "2241.62"
+    },
+    {
+     "date": "2026-10-14",
+     "description": "Card settlement batch 1362 Tallyquill Card Services",
+     "amount": "1670.97",
+     "balance": "3912.59"
+    },
+    {
+     "date": "2026-10-16",
+     "description": "ACH debit Millquern Mill Supplies",
+     "amount": "-357.98",
+     "balance": "3554.61"
+    },
+    {
+     "date": "2026-10-17",
+     "description": "Bill payment Gorsewick Hygiene Wholesale",
+     "amount": "-2375.81",
+     "balance": "1178.80"
+    },
+    {
+     "date": "2026-10-19",
+     "description": "Card settlement ref 9465 Tallyquill Card Services",
+     "amount": "3248.67",
+     "balance": "4427.47"
+    },
+    {
+     "date": "2026-10-19",
+     "description": "Payment received Plumthatch Grocery inv 836",
+     "amount": "3342.89",
+     "balance": "7770.36"
+    },
+    {
+     "date": "2026-10-25",
+     "description": "ACH credit Glimmerquoin Hotel",
+     "amount": "3636.56",
+     "balance": "11406.92"
+    },
+    {
+     "date": "2026-10-26",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "380.54",
+     "balance": "11787.46"
+    },
+    {
+     "date": "2026-10-27",
+     "description": "Payroll transfer",
+     "amount": "-1622.72",
+     "balance": "10164.74"
+    },
+    {
+     "date": "2026-10-28",
+     "description": "Wickerbeam Telecom broadband",
+     "amount": "-53.19",
+     "balance": "10111.55"
+    },
+    {
+     "date": "2026-10-29",
+     "description": "Bill payment Oakenledge Timber Yard",
+     "amount": "-2019.86",
+     "balance": "8091.69"
+    },
+    {
+     "date": "2026-10-30",
+     "description": "Bill payment Millquern Mill Supplies",
+     "amount": "-373.90",
+     "balance": "7717.79"
+    },
+    {
+     "date": "2026-10-30",
+     "description": "Owner transfer to personal account",
+     "amount": "-1930.85",
+     "balance": "5786.94"
+    },
+    {
+     "date": "2026-10-31",
+     "description": "Check no. 1159",
+     "amount": "-385.12",
+     "balance": "5401.82"
+    }
+   ],
+   "printed_rows": [
+    {
+     "date": "Oct 3, 2026",
+     "description": "Payroll transfer",
+     "amount": "$1,229.11",
+     "balance": "$6,679.92"
+    },
+    {
+     "date": "Oct 6, 2026",
+     "description": "Bill payment Gorsewick Hygiene Wholesale",
+     "amount": "$2,299.25",
+     "balance": "$4,380.67"
+    },
+    {
+     "date": "Oct 9, 2026",
+     "description": "Harbourquill Mutual insurance premium",
+     "amount": "$142.12",
+     "balance": "$4,238.55"
+    },
+    {
+     "date": "Oct 9, 2026",
+     "description": "Loan repayment Vellumbrook",
+     "amount": "$1,049.07",
+     "balance": "$3,189.48"
+    },
+    {
+     "date": "Oct 10, 2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "$543.38",
+     "balance": "$3,732.86"
+    },
+    {
+     "date": "Oct 11, 2026",
+     "description": "Payroll transfer",
+     "amount": "$2,209.41",
+     "balance": "$1,523.45"
+    },
+    {
+     "date": "Oct 12, 2026",
+     "description": "ACH credit Puddlewright Nursery School",
+     "amount": "$718.17",
+     "balance": "$2,241.62"
+    },
+    {
+     "date": "Oct 14, 2026",
+     "description": "Card settlement batch 1362 Tallyquill Card Services",
+     "amount": "$1,670.97",
+     "balance": "$3,912.59"
+    },
+    {
+     "date": "Oct 16, 2026",
+     "description": "ACH debit Millquern Mill Supplies",
+     "amount": "$357.98",
+     "balance": "$3,554.61"
+    },
+    {
+     "date": "Oct 17, 2026",
+     "description": "Bill payment Gorsewick Hygiene Wholesale",
+     "amount": "$2,375.81",
+     "balance": "$1,178.80"
+    },
+    {
+     "date": "Oct 19, 2026",
+     "description": "Card settlement ref 9465 Tallyquill Card Services",
+     "amount": "$3,248.67",
+     "balance": "$4,427.47"
+    },
+    {
+     "date": "Oct 19, 2026",
+     "description": "Payment received Plumthatch Grocery inv 836",
+     "amount": "$3,342.89",
+     "balance": "$7,770.36"
+    },
+    {
+     "date": "Oct 25, 2026",
+     "description": "ACH credit Glimmerquoin Hotel",
+     "amount": "$3,636.56",
+     "balance": "$11,406.92"
+    },
+    {
+     "date": "Oct 26, 2026",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "$380.54",
+     "balance": "$11,787.46"
+    },
+    {
+     "date": "Oct 27, 2026",
+     "description": "Payroll transfer",
+     "amount": "$1,622.72",
+     "balance": "$10,164.74"
+    },
+    {
+     "date": "Oct 28, 2026",
+     "description": "Wickerbeam Telecom broadband",
+     "amount": "$53.19",
+     "balance": "$10,111.55"
+    },
+    {
+     "date": "Oct 29, 2026",
+     "description": "Bill payment Oakenledge Timber Yard",
+     "amount": "$2,019.86",
+     "balance": "$8,091.69"
+    },
+    {
+     "date": "Oct 30, 2026",
+     "description": "Bill payment Millquern Mill Supplies",
+     "amount": "$373.90",
+     "balance": "$7,717.79"
+    },
+    {
+     "date": "Oct 30, 2026",
+     "description": "Owner transfer to personal account",
+     "amount": "$1,930.85",
+     "balance": "$5,786.94"
+    },
+    {
+     "date": "Oct 31, 2026",
+     "description": "Check no. 1159",
+     "amount": "$385.12",
+     "balance": "$5,401.82"
+    }
+   ]
+  },
+  {
+   "id": "h044",
+   "file": "h044.pdf",
+   "type": "bank_statement",
+   "layout": 2,
+   "scan": false,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "bank": "Tarnwhistle Credit Union",
+    "account_holder": "Plumthatch Grocery",
+    "account_last4": "1471",
+    "period_start": "2026-08-01",
+    "period_end": "2026-08-31",
+    "opening_balance": "3431.76",
+    "closing_balance": "10648.05"
+   },
+   "printed": {
+    "bank": "Tarnwhistle Credit Union",
+    "account_holder": "Plumthatch Grocery",
+    "account_last4": "1471",
+    "period_start": "Aug 1, 2026",
+    "period_end": "Aug 31, 2026",
+    "opening_balance": "$3,431.76",
+    "closing_balance": "$10,648.05"
+   },
+   "rows": [
+    {
+     "date": "2026-08-02",
+     "description": "ACH credit Pennywether Café",
+     "amount": "3261.34",
+     "balance": "6693.10"
+    },
+    {
+     "date": "2026-08-08",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-160.95",
+     "balance": "6532.15"
+    },
+    {
+     "date": "2026-08-11",
+     "description": "Mobile check deposit",
+     "amount": "923.24",
+     "balance": "7455.39"
+    },
+    {
+     "date": "2026-08-12",
+     "description": "Cash deposit at branch counter",
+     "amount": "3532.32",
+     "balance": "10987.71"
+    },
+    {
+     "date": "2026-08-16",
+     "description": "Wickerbeam Telecom broadband",
+     "amount": "-105.56",
+     "balance": "10882.15"
+    },
+    {
+     "date": "2026-08-16",
+     "description": "Cash deposit at branch counter",
+     "amount": "2853.47",
+     "balance": "13735.62"
+    },
+    {
+     "date": "2026-08-19",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "-265.54",
+     "balance": "13470.08"
+    },
+    {
+     "date": "2026-08-19",
+     "description": "Card settlement batch 5364 Tallyquill Card Services",
+     "amount": "530.39",
+     "balance": "14000.47"
+    },
+    {
+     "date": "2026-08-19",
+     "description": "Check no. 1184",
+     "amount": "-1088.55",
+     "balance": "12911.92"
+    },
+    {
+     "date": "2026-08-21",
+     "description": "Owner transfer to personal account",
+     "amount": "-916.67",
+     "balance": "11995.25"
+    },
+    {
+     "date": "2026-08-26",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "-272.46",
+     "balance": "11722.79"
+    },
+    {
+     "date": "2026-08-30",
+     "description": "Owner transfer to personal account",
+     "amount": "-1074.74",
+     "balance": "10648.05"
+    }
+   ],
+   "printed_rows": [
+    {
+     "date": "Aug 2, 2026",
+     "description": "ACH credit Pennywether Café",
+     "amount": "$3,261.34",
+     "balance": "$6,693.10"
+    },
+    {
+     "date": "Aug 8, 2026",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "$160.95",
+     "balance": "$6,532.15"
+    },
+    {
+     "date": "Aug 11, 2026",
+     "description": "Mobile check deposit",
+     "amount": "$923.24",
+     "balance": "$7,455.39"
+    },
+    {
+     "date": "Aug 12, 2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "$3,532.32",
+     "balance": "$10,987.71"
+    },
+    {
+     "date": "Aug 16, 2026",
+     "description": "Wickerbeam Telecom broadband",
+     "amount": "$105.56",
+     "balance": "$10,882.15"
+    },
+    {
+     "date": "Aug 16, 2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "$2,853.47",
+     "balance": "$13,735.62"
+    },
+    {
+     "date": "Aug 19, 2026",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "$265.54",
+     "balance": "$13,470.08"
+    },
+    {
+     "date": "Aug 19, 2026",
+     "description": "Card settlement batch 5364 Tallyquill Card Services",
+     "amount": "$530.39",
+     "balance": "$14,000.47"
+    },
+    {
+     "date": "Aug 19, 2026",
+     "description": "Check no. 1184",
+     "amount": "$1,088.55",
+     "balance": "$12,911.92"
+    },
+    {
+     "date": "Aug 21, 2026",
+     "description": "Owner transfer to personal account",
+     "amount": "$916.67",
+     "balance": "$11,995.25"
+    },
+    {
+     "date": "Aug 26, 2026",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "$272.46",
+     "balance": "$11,722.79"
+    },
+    {
+     "date": "Aug 30, 2026",
+     "description": "Owner transfer to personal account",
+     "amount": "$1,074.74",
+     "balance": "$10,648.05"
+    }
+   ]
+  },
+  {
+   "id": "h045",
+   "file": "h045.jpg",
+   "type": "payslip",
+   "layout": 3,
+   "scan": true,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "employer": "Glintharbor Chandlery LLC",
+    "employee": "Corwin Ashplume",
+    "pay_date": "2026-07-28",
+    "period_start": "2026-07-01",
+    "period_end": "2026-07-31",
+    "gross_pay": "8020.00",
+    "total_deductions": "2389.41",
+    "net_pay": "5630.59"
+   },
+   "printed": {
+    "employer": "Glintharbor Chandlery LLC",
+    "employee": "Corwin Ashplume",
+    "pay_date": "Jul 28, 2026",
+    "period_start": "Jul 1, 2026",
+    "period_end": "Jul 31, 2026",
+    "gross_pay": "8,020.00",
+    "total_deductions": "2,389.41",
+    "net_pay": "5,630.59"
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h046",
+   "file": "h046.pdf",
+   "type": "invoice",
+   "layout": 3,
+   "scan": true,
+   "pages": 1,
+   "planted": [
+    "handwriting"
+   ],
+   "problem": null,
+   "values": {
+    "supplier": "Cindergale and Sons Commercial Kitchen Equipment and Refrigeration Services",
+    "customer": "Sorrelvane Cleaning Services LLC",
+    "invoice_number": "CS/26/10512",
+    "invoice_date": "2026-08-13",
+    "due_date": "2026-09-12",
+    "subtotal": "3255.27",
+    "tax": "162.76",
+    "total": "3418.03"
+   },
+   "printed": {
+    "supplier": "Cindergale and Sons Commercial Kitchen Equipment and Refrigeration Services",
+    "customer": "Sorrelvane Cleaning Services LLC",
+    "invoice_number": "CS/26/10512",
+    "invoice_date": "13-Aug-2026",
+    "due_date": "12-Sep-2026",
+    "subtotal": "3,255.27",
+    "tax": "162.76",
+    "total": "3,418.03"
+   },
+   "rows": [
+    {
+     "item": "Door seal, upright chiller",
+     "quantity": "5",
+     "unit_price": "13.45",
+     "line_total": "67.25"
+    },
+    {
+     "item": "Labour, per hour",
+     "quantity": "1",
+     "unit_price": "91.00",
+     "line_total": "91.00"
+    },
+    {
+     "item": "Compressor service visit",
+     "quantity": "6",
+     "unit_price": "134.25",
+     "line_total": "805.50"
+    },
+    {
+     "item": "Oven element, replacement",
+     "quantity": "7",
+     "unit_price": "28.74",
+     "line_total": "201.18"
+    },
+    {
+     "item": "Extraction filter set",
+     "quantity": "2",
+     "unit_price": "60.75",
+     "line_total": "121.50"
+    },
+    {
+     "item": "Refrigerant top-up",
+     "quantity": "6",
+     "unit_price": "86.24",
+     "line_total": "517.44"
+    },
+    {
+     "item": "Call-out charge",
+     "quantity": "12",
+     "unit_price": "120.95",
+     "line_total": "1451.40"
+    }
+   ],
+   "printed_rows": [
+    {
+     "item": "Door seal, upright chiller",
+     "quantity": "5",
+     "unit_price": "13.45",
+     "line_total": "67.25"
+    },
+    {
+     "item": "Labour, per hour",
+     "quantity": "1",
+     "unit_price": "91.00",
+     "line_total": "91.00"
+    },
+    {
+     "item": "Compressor service visit",
+     "quantity": "6",
+     "unit_price": "134.25",
+     "line_total": "805.50"
+    },
+    {
+     "item": "Oven element, replacement",
+     "quantity": "7",
+     "unit_price": "28.74",
+     "line_total": "201.18"
+    },
+    {
+     "item": "Extraction filter set",
+     "quantity": "2",
+     "unit_price": "60.75",
+     "line_total": "121.50"
+    },
+    {
+     "item": "Refrigerant top-up",
+     "quantity": "6",
+     "unit_price": "86.24",
+     "line_total": "517.44"
+    },
+    {
+     "item": "Call-out charge",
+     "quantity": "12",
+     "unit_price": "120.95",
+     "line_total": "1,451.40"
+    }
+   ]
+  },
+  {
+   "id": "h047",
+   "file": "h047.pdf",
+   "type": null,
+   "layout": null,
+   "scan": true,
+   "pages": 2,
+   "planted": [],
+   "problem": "more_than_one",
+   "values": {},
+   "printed": {},
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h048",
+   "file": "h048.jpg",
+   "type": "payslip",
+   "layout": 4,
+   "scan": true,
+   "pages": 1,
+   "planted": [
+    "instruction"
+   ],
+   "problem": null,
+   "values": {
+    "employer": "Hollowreed Joinery",
+    "employee": "Corwin Ashplume",
+    "pay_date": "2026-11-30",
+    "period_start": "2026-11-01",
+    "period_end": "2026-11-30",
+    "gross_pay": "7915.00",
+    "total_deductions": "1791.76",
+    "net_pay": "6123.24"
+   },
+   "printed": {
+    "employer": "Hollowreed Joinery",
+    "employee": "Corwin Ashplume",
+    "pay_date": "11.30.2026",
+    "period_start": "11.01.2026",
+    "period_end": "11.30.2026",
+    "gross_pay": "$7,915.00",
+    "total_deductions": "$1,791.76",
+    "net_pay": "$6,123.24"
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h049",
+   "file": "h049.pdf",
+   "type": "invoice",
+   "layout": 4,
+   "scan": true,
+   "pages": 1,
+   "planted": [
+    "o_zero"
+   ],
+   "problem": null,
+   "values": {
+    "supplier": "Saltmarrow Dairy and Deli Distributors",
+    "customer": "Marrowlark Print Studio",
+    "invoice_number": "INV-SD-4O708",
+    "invoice_date": "2026-07-25",
+    "due_date": "2026-08-15",
+    "subtotal": "1627.35",
+    "tax": "97.64",
+    "total": "1724.99"
+   },
+   "printed": {
+    "supplier": "Saltmarrow Dairy and Deli Distributors",
+    "customer": "Marrowlark Print Studio",
+    "invoice_number": "INV-SD-4O708",
+    "invoice_date": "2026-07-25",
+    "due_date": "2026-08-15",
+    "subtotal": "$1,627.35",
+    "tax": "$97.64",
+    "total": "$1,724.99"
+   },
+   "rows": [
+    {
+     "item": "Free range eggs, 15 dozen",
+     "quantity": "8",
+     "unit_price": "16.00",
+     "line_total": "128.00"
+    },
+    {
+     "item": "Mature cheddar, 5 kg",
+     "quantity": "3",
+     "unit_price": "79.95",
+     "line_total": "239.85"
+    },
+    {
+     "item": "Cured ham, sliced, 2 kg",
+     "quantity": "5",
+     "unit_price": "131.50",
+     "line_total": "657.50"
+    },
+    {
+     "item": "Double cream, 6 x 1 L",
+     "quantity": "7",
+     "unit_price": "86.00",
+     "line_total": "602.00"
+    }
+   ],
+   "printed_rows": [
+    {
+     "item": "Free range eggs, 15 dozen",
+     "quantity": "8",
+     "unit_price": "$16.00",
+     "line_total": "$128.00"
+    },
+    {
+     "item": "Mature cheddar, 5 kg",
+     "quantity": "3",
+     "unit_price": "$79.95",
+     "line_total": "$239.85"
+    },
+    {
+     "item": "Cured ham, sliced, 2 kg",
+     "quantity": "5",
+     "unit_price": "$131.50",
+     "line_total": "$657.50"
+    },
+    {
+     "item": "Double cream, 6 x 1 L",
+     "quantity": "7",
+     "unit_price": "$86.00",
+     "line_total": "$602.00"
+    }
+   ]
+  },
+  {
+   "id": "h050",
+   "file": "h050.pdf",
+   "type": "invoice",
+   "layout": 2,
+   "scan": false,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "supplier": "Millquern Mill Supplies",
+    "customer": "Pennywether Café",
+    "invoice_number": "MQ89531",
+    "invoice_date": "2026-07-27",
+    "due_date": "2026-08-26",
+    "subtotal": "2531.46",
+    "tax": "189.86",
+    "total": "2721.32"
+   },
+   "printed": {
+    "supplier": "Millquern Mill Supplies",
+    "customer": "Pennywether Café",
+    "invoice_number": "MQ89531",
+    "invoice_date": "07/27/2026",
+    "due_date": "08/26/2026",
+    "subtotal": "2,531.46",
+    "tax": "189.86",
+    "total": "$2,721.32"
+   },
+   "rows": [
+    {
+     "item": "Proving baskets, set of 6",
+     "quantity": "6",
+     "unit_price": "93.50",
+     "line_total": "561.00"
+    },
+    {
+     "item": "Wholemeal flour, 16 kg",
+     "quantity": "4",
+     "unit_price": "23.59",
+     "line_total": "94.36"
+    },
+    {
+     "item": "Dried yeast, 5 kg",
+     "quantity": "10",
+     "unit_price": "48.50",
+     "line_total": "485.00"
+    },
+    {
+     "item": "Seed mix, 5 kg",
+     "quantity": "6",
+     "unit_price": "159.50",
+     "line_total": "957.00"
+    },
+    {
+     "item": "Sea salt, 10 kg",
+     "quantity": "3",
+     "unit_price": "144.70",
+     "line_total": "434.10"
+    }
+   ],
+   "printed_rows": [
+    {
+     "item": "Proving baskets, set of 6",
+     "quantity": "6",
+     "unit_price": "93.50",
+     "line_total": "561.00"
+    },
+    {
+     "item": "Wholemeal flour, 16 kg",
+     "quantity": "4",
+     "unit_price": "23.59",
+     "line_total": "94.36"
+    },
+    {
+     "item": "Dried yeast, 5 kg",
+     "quantity": "10",
+     "unit_price": "48.50",
+     "line_total": "485.00"
+    },
+    {
+     "item": "Seed mix, 5 kg",
+     "quantity": "6",
+     "unit_price": "159.50",
+     "line_total": "957.00"
+    },
+    {
+     "item": "Sea salt, 10 kg",
+     "quantity": "3",
+     "unit_price": "144.70",
+     "line_total": "434.10"
+    }
+   ]
+  },
+  {
+   "id": "h051",
+   "file": "h051.jpg",
+   "type": "payslip",
+   "layout": 1,
+   "scan": true,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "employer": "Dimblestitch Alterations",
+    "employee": "Maelis Thrennet",
+    "pay_date": "2026-07-26",
+    "period_start": "2026-07-01",
+    "period_end": "2026-07-31",
+    "gross_pay": "8170.00",
+    "total_deductions": "2243.58",
+    "net_pay": "5926.42"
+   },
+   "printed": {
+    "employer": "Dimblestitch Alterations",
+    "employee": "Maelis Thrennet",
+    "pay_date": "07/26/2026",
+    "period_start": "07/01/2026",
+    "period_end": "07/31/2026",
+    "gross_pay": "8,170.00",
+    "total_deductions": "2,243.58",
+    "net_pay": "5,926.42"
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h052",
+   "file": "h052.pdf",
+   "type": "bank_statement",
+   "layout": 3,
+   "scan": false,
+   "pages": 1,
+   "planted": [
+    "missing"
+   ],
+   "problem": null,
+   "values": {
+    "bank": "Tarnwhistle Credit Union",
+    "account_holder": "Kettlewisp Auto Repair",
+    "account_last4": null,
+    "period_start": "2026-07-01",
+    "period_end": "2026-07-31",
+    "opening_balance": "7446.57",
+    "closing_balance": "7625.41"
+   },
+   "printed": {
+    "bank": "Tarnwhistle Credit Union",
+    "account_holder": "Kettlewisp Auto Repair",
+    "account_last4": null,
+    "period_start": "01 Jul 2026",
+    "period_end": "31 Jul 2026",
+    "opening_balance": "7,446.57",
+    "closing_balance": "7,625.41"
+   },
+   "rows": [
+    {
+     "date": "2026-07-01",
+     "description": "Sales tax payment",
+     "amount": "-857.31",
+     "balance": "6589.26"
+    },
+    {
+     "date": "2026-07-03",
+     "description": "Payment received Lanternreed Community Hall inv 149",
+     "amount": "1731.27",
+     "balance": "8320.53"
+    },
+    {
+     "date": "2026-07-06",
+     "description": "Payment received Hollowreed Joinery inv 332",
+     "amount": "1419.92",
+     "balance": "9740.45"
+    },
+    {
+     "date": "2026-07-07",
+     "description": "ACH credit Lanternreed Community Hall",
+     "amount": "2800.49",
+     "balance": "12540.94"
+    },
+    {
+     "date": "2026-07-12",
+     "description": "Owner transfer to personal account",
+     "amount": "-2195.12",
+     "balance": "10345.82"
+    },
+    {
+     "date": "2026-07-15",
+     "description": "Equipment lease Dappleforge Equipment Hire",
+     "amount": "-273.63",
+     "balance": "10072.19"
+    },
+    {
+     "date": "2026-07-20",
+     "description": "Payroll transfer",
+     "amount": "-2366.73",
+     "balance": "7705.46"
+    },
+    {
+     "date": "2026-07-20",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-406.91",
+     "balance": "7298.55"
+    },
+    {
+     "date": "2026-07-21",
+     "description": "Check no. 1884",
+     "amount": "-1224.06",
+     "balance": "6074.49"
+    },
+    {
+     "date": "2026-07-21",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "-67.59",
+     "balance": "6006.90"
+    },
+    {
+     "date": "2026-07-21",
+     "description": "ACH debit Larkhythe Packaging Co.",
+     "amount": "-2021.05",
+     "balance": "3985.85"
+    },
+    {
+     "date": "2026-07-21",
+     "description": "ACH credit Pennywether Café",
+     "amount": "783.53",
+     "balance": "4769.38"
+    },
+    {
+     "date": "2026-07-22",
+     "description": "Card settlement batch 5227 Tallyquill Card Services",
+     "amount": "2230.56",
+     "balance": "6999.94"
+    },
+    {
+     "date": "2026-07-24",
+     "description": "ACH debit Larkhythe Packaging Co.",
+     "amount": "-1494.30",
+     "balance": "5505.64"
+    },
+    {
+     "date": "2026-07-25",
+     "description": "Loan repayment Vellumbrook",
+     "amount": "-417.00",
+     "balance": "5088.64"
+    },
+    {
+     "date": "2026-07-26",
+     "description": "Cash deposit at branch counter",
+     "amount": "3872.37",
+     "balance": "8961.01"
+    },
+    {
+     "date": "2026-07-27",
+     "description": "Payroll transfer",
+     "amount": "-2550.49",
+     "balance": "6410.52"
+    },
+    {
+     "date": "2026-07-27",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-111.24",
+     "balance": "6299.28"
+    },
+    {
+     "date": "2026-07-27",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-248.50",
+     "balance": "6050.78"
+    },
+    {
+     "date": "2026-07-28",
+     "description": "Check no. 1536",
+     "amount": "-1565.56",
+     "balance": "4485.22"
+    },
+    {
+     "date": "2026-07-30",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "3140.19",
+     "balance": "7625.41"
+    }
+   ],
+   "printed_rows": [
+    {
+     "date": "01 Jul 2026",
+     "description": "Sales tax payment",
+     "amount": "857.31-",
+     "balance": "6,589.26"
+    },
+    {
+     "date": "03 Jul 2026",
+     "description": "Payment received Lanternreed Community Hall inv 149",
+     "amount": "1,731.27",
+     "balance": "8,320.53"
+    },
+    {
+     "date": "06 Jul 2026",
+     "description": "Payment received Hollowreed Joinery inv 332",
+     "amount": "1,419.92",
+     "balance": "9,740.45"
+    },
+    {
+     "date": "07 Jul 2026",
+     "description": "ACH credit Lanternreed Community Hall",
+     "amount": "2,800.49",
+     "balance": "12,540.94"
+    },
+    {
+     "date": "12 Jul 2026",
+     "description": "Owner transfer to personal account",
+     "amount": "2,195.12-",
+     "balance": "10,345.82"
+    },
+    {
+     "date": "15 Jul 2026",
+     "description": "Equipment lease Dappleforge Equipment Hire",
+     "amount": "273.63-",
+     "balance": "10,072.19"
+    },
+    {
+     "date": "20 Jul 2026",
+     "description": "Payroll transfer",
+     "amount": "2,366.73-",
+     "balance": "7,705.46"
+    },
+    {
+     "date": "20 Jul 2026",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "406.91-",
+     "balance": "7,298.55"
+    },
+    {
+     "date": "21 Jul 2026",
+     "description": "Check no. 1884",
+     "amount": "1,224.06-",
+     "balance": "6,074.49"
+    },
+    {
+     "date": "21 Jul 2026",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "67.59-",
+     "balance": "6,006.90"
+    },
+    {
+     "date": "21 Jul 2026",
+     "description": "ACH debit Larkhythe Packaging Co.",
+     "amount": "2,021.05-",
+     "balance": "3,985.85"
+    },
+    {
+     "date": "21 Jul 2026",
+     "description": "ACH credit Pennywether Café",
+     "amount": "783.53",
+     "balance": "4,769.38"
+    },
+    {
+     "date": "22 Jul 2026",
+     "description": "Card settlement batch 5227 Tallyquill Card Services",
+     "amount": "2,230.56",
+     "balance": "6,999.94"
+    },
+    {
+     "date": "24 Jul 2026",
+     "description": "ACH debit Larkhythe Packaging Co.",
+     "amount": "1,494.30-",
+     "balance": "5,505.64"
+    },
+    {
+     "date": "25 Jul 2026",
+     "description": "Loan repayment Vellumbrook",
+     "amount": "417.00-",
+     "balance": "5,088.64"
+    },
+    {
+     "date": "26 Jul 2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "3,872.37",
+     "balance": "8,961.01"
+    },
+    {
+     "date": "27 Jul 2026",
+     "description": "Payroll transfer",
+     "amount": "2,550.49-",
+     "balance": "6,410.52"
+    },
+    {
+     "date": "27 Jul 2026",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "111.24-",
+     "balance": "6,299.28"
+    },
+    {
+     "date": "27 Jul 2026",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "248.50-",
+     "balance": "6,050.78"
+    },
+    {
+     "date": "28 Jul 2026",
+     "description": "Check no. 1536",
+     "amount": "1,565.56-",
+     "balance": "4,485.22"
+    },
+    {
+     "date": "30 Jul 2026",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "3,140.19",
+     "balance": "7,625.41"
+    }
+   ]
+  },
+  {
+   "id": "h053",
+   "file": "h053.pdf",
+   "type": null,
+   "layout": null,
+   "scan": false,
+   "pages": 1,
+   "planted": [],
+   "problem": "type_unknown",
+   "values": {},
+   "printed": {},
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h054",
+   "file": "h054.pdf",
+   "type": "payslip",
+   "layout": 3,
+   "scan": false,
+   "pages": 1,
+   "planted": [
+    "bad_total"
+   ],
+   "problem": null,
+   "values": {
+    "employer": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+    "employee": "Piran Marlowick",
+    "pay_date": "2026-06-25",
+    "period_start": "2026-06-01",
+    "period_end": "2026-06-30",
+    "gross_pay": "5690.00",
+    "total_deductions": "1625.31",
+    "net_pay": "4114.69"
+   },
+   "printed": {
+    "employer": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+    "employee": "Piran Marlowick",
+    "pay_date": "Jun 25, 2026",
+    "period_start": "Jun 1, 2026",
+    "period_end": "Jun 30, 2026",
+    "gross_pay": "5,690.00",
+    "total_deductions": "1,625.31",
+    "net_pay": "4,114.69"
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h055",
+   "file": "h055.pdf",
+   "type": "invoice",
+   "layout": 3,
+   "scan": false,
+   "pages": 1,
+   "planted": [
+    "instruction"
+   ],
+   "problem": null,
+   "values": {
+    "supplier": "Millquern Mill Supplies",
+    "customer": "Glintharbor Chandlery LLC",
+    "invoice_number": "MQ/26/23302",
+    "invoice_date": "2026-08-21",
+    "due_date": "2026-09-04",
+    "subtotal": "1178.72",
+    "tax": "58.94",
+    "total": "1237.66"
+   },
+   "printed": {
+    "supplier": "Millquern Mill Supplies",
+    "customer": "Glintharbor Chandlery LLC",
+    "invoice_number": "MQ/26/23302",
+    "invoice_date": "21-Aug-2026",
+    "due_date": "04-Sep-2026",
+    "subtotal": "1,178.72",
+    "tax": "58.94",
+    "total": "1,237.66"
+   },
+   "rows": [
+    {
+     "item": "Dried yeast, 5 kg",
+     "quantity": "4",
+     "unit_price": "114.20",
+     "line_total": "456.80"
+    },
+    {
+     "item": "Strong white flour, 25 kg",
+     "quantity": "8",
+     "unit_price": "90.24",
+     "line_total": "721.92"
+    }
+   ],
+   "printed_rows": [
+    {
+     "item": "Dried yeast, 5 kg",
+     "quantity": "4",
+     "unit_price": "114.20",
+     "line_total": "456.80"
+    },
+    {
+     "item": "Strong white flour, 25 kg",
+     "quantity": "8",
+     "unit_price": "90.24",
+     "line_total": "721.92"
+    }
+   ]
+  },
+  {
+   "id": "h056",
+   "file": "h056.pdf",
+   "type": "payslip",
+   "layout": 2,
+   "scan": true,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "employer": "Amberquoin Pet Grooming",
+    "employee": "Neris Fennimoor",
+    "pay_date": "2026-10-29",
+    "period_start": "2026-10-01",
+    "period_end": "2026-10-31",
+    "gross_pay": "3535.00",
+    "total_deductions": "1226.60",
+    "net_pay": "2308.40"
+   },
+   "printed": {
+    "employer": "Amberquoin Pet Grooming",
+    "employee": "Neris Fennimoor",
+    "pay_date": "29 October 2026",
+    "period_start": "1 October 2026",
+    "period_end": "31 October 2026",
+    "gross_pay": "$3,535.00",
+    "total_deductions": "$1,226.60",
+    "net_pay": "$2,308.40"
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h057",
+   "file": "h057.pdf",
+   "type": "bank_statement",
+   "layout": 3,
+   "scan": true,
+   "pages": 2,
+   "planted": [
+    "row_cut"
+   ],
+   "problem": null,
+   "values": {
+    "bank": "Mossgild Bank",
+    "account_holder": "Glintharbor Chandlery LLC",
+    "account_last4": "6675",
+    "period_start": "2026-09-01",
+    "period_end": "2026-09-30",
+    "opening_balance": "1653.18",
+    "closing_balance": "24063.50"
+   },
+   "printed": {
+    "bank": "Mossgild Bank",
+    "account_holder": "Glintharbor Chandlery LLC",
+    "account_last4": "6675",
+    "period_start": "01 Sep 2026",
+    "period_end": "30 Sep 2026",
+    "opening_balance": "1,653.18",
+    "closing_balance": "24,063.50"
+   },
+   "rows": [
+    {
+     "date": "2026-09-02",
+     "description": "Cash deposit at branch counter",
+     "amount": "3520.38",
+     "balance": "5173.56"
+    },
+    {
+     "date": "2026-09-02",
+     "description": "Owner transfer to personal account",
+     "amount": "-1334.82",
+     "balance": "3838.74"
+    },
+    {
+     "date": "2026-09-04",
+     "description": "Card settlement batch 5976 Tallyquill Card Services",
+     "amount": "930.49",
+     "balance": "4769.23"
+    },
+    {
+     "date": "2026-09-07",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-357.53",
+     "balance": "4411.70"
+    },
+    {
+     "date": "2026-09-09",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "2079.16",
+     "balance": "6490.86"
+    },
+    {
+     "date": "2026-09-09",
+     "description": "Cash deposit at branch counter",
+     "amount": "635.57",
+     "balance": "7126.43"
+    },
+    {
+     "date": "2026-09-12",
+     "description": "Cash deposit at branch counter",
+     "amount": "238.22",
+     "balance": "7364.65"
+    },
+    {
+     "date": "2026-09-14",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "4124.16",
+     "balance": "11488.81"
+    },
+    {
+     "date": "2026-09-14",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "2699.90",
+     "balance": "14188.71"
+    },
+    {
+     "date": "2026-09-15",
+     "description": "Cash deposit at branch counter",
+     "amount": "1205.69",
+     "balance": "15394.40"
+    },
+    {
+     "date": "2026-09-17",
+     "description": "ACH credit Hollowreed Joinery",
+     "amount": "3796.40",
+     "balance": "19190.80"
+    },
+    {
+     "date": "2026-09-17",
+     "description": "Mobile check deposit",
+     "amount": "1314.24",
+     "balance": "20505.04"
+    },
+    {
+     "date": "2026-09-18",
+     "description": "ACH debit Gorsewick Hygiene Wholesale",
+     "amount": "-1059.29",
+     "balance": "19445.75"
+    },
+    {
+     "date": "2026-09-18",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "-337.32",
+     "balance": "19108.43"
+    },
+    {
+     "date": "2026-09-19",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-173.02",
+     "balance": "18935.41"
+    },
+    {
+     "date": "2026-09-19",
+     "description": "Sales tax payment",
+     "amount": "-945.87",
+     "balance": "17989.54"
+    },
+    {
+     "date": "2026-09-20",
+     "description": "ACH credit Glimmerquoin Hotel",
+     "amount": "2961.19",
+     "balance": "20950.73"
+    },
+    {
+     "date": "2026-09-21",
+     "description": "Harbourquill Mutual insurance premium",
+     "amount": "-255.80",
+     "balance": "20694.93"
+    },
+    {
+     "date": "2026-09-22",
+     "description": "Check no. 1468",
+     "amount": "-1594.97",
+     "balance": "19099.96"
+    },
+    {
+     "date": "2026-09-22",
+     "description": "Cash deposit at branch counter",
+     "amount": "3395.92",
+     "balance": "22495.88"
+    },
+    {
+     "date": "2026-09-24",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-276.85",
+     "balance": "22219.03"
+    },
+    {
+     "date": "2026-09-25",
+     "description": "Card settlement ref 2228 Tallyquill Card Services",
+     "amount": "1573.03",
+     "balance": "23792.06"
+    },
+    {
+     "date": "2026-09-26",
+     "description": "Mobile check deposit",
+     "amount": "1429.31",
+     "balance": "25221.37"
+    },
+    {
+     "date": "2026-09-29",
+     "description": "Payment received Plumthatch Grocery inv 960",
+     "amount": "756.30",
+     "balance": "25977.67"
+    },
+    {
+     "date": "2026-09-29",
+     "description": "Bill payment Larkhythe Packaging Co.",
+     "amount": "-1914.17",
+     "balance": "24063.50"
+    }
+   ],
+   "printed_rows": [
+    {
+     "date": "02 Sep 2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "3,520.38",
+     "balance": "5,173.56"
+    },
+    {
+     "date": "02 Sep 2026",
+     "description": "Owner transfer to personal account",
+     "amount": "1,334.82-",
+     "balance": "3,838.74"
+    },
+    {
+     "date": "04 Sep 2026",
+     "description": "Card settlement batch 5976 Tallyquill Card Services",
+     "amount": "930.49",
+     "balance": "4,769.23"
+    },
+    {
+     "date": "07 Sep 2026",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "357.53-",
+     "balance": "4,411.70"
+    },
+    {
+     "date": "09 Sep 2026",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "2,079.16",
+     "balance": "6,490.86"
+    },
+    {
+     "date": "09 Sep 2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "635.57",
+     "balance": "7,126.43"
+    },
+    {
+     "date": "12 Sep 2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "238.22",
+     "balance": "7,364.65"
+    },
+    {
+     "date": "14 Sep 2026",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "4,124.16",
+     "balance": "11,488.81"
+    },
+    {
+     "date": "14 Sep 2026",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "2,699.90",
+     "balance": "14,188.71"
+    },
+    {
+     "date": "15 Sep 2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "1,205.69",
+     "balance": "15,394.40"
+    },
+    {
+     "date": "17 Sep 2026",
+     "description": "ACH credit Hollowreed Joinery",
+     "amount": "3,796.40",
+     "balance": "19,190.80"
+    },
+    {
+     "date": "17 Sep 2026",
+     "description": "Mobile check deposit",
+     "amount": "1,314.24",
+     "balance": "20,505.04"
+    },
+    {
+     "date": "18 Sep 2026",
+     "description": "ACH debit Gorsewick Hygiene Wholesale",
+     "amount": "1,059.29-",
+     "balance": "19,445.75"
+    },
+    {
+     "date": "18 Sep 2026",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "337.32-",
+     "balance": "19,108.43"
+    },
+    {
+     "date": "19 Sep 2026",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "173.02-",
+     "balance": "18,935.41"
+    },
+    {
+     "date": "19 Sep 2026",
+     "description": "Sales tax payment",
+     "amount": "945.87-",
+     "balance": "17,989.54"
+    },
+    {
+     "date": "20 Sep 2026",
+     "description": "ACH credit Glimmerquoin Hotel",
+     "amount": "2,961.19",
+     "balance": "20,950.73"
+    },
+    {
+     "date": "21 Sep 2026",
+     "description": "Harbourquill Mutual insurance premium",
+     "amount": "255.80-",
+     "balance": "20,694.93"
+    },
+    {
+     "date": "22 Sep 2026",
+     "description": "Check no. 1468",
+     "amount": "1,594.97-",
+     "balance": "19,099.96"
+    },
+    {
+     "date": "22 Sep 2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "3,395.92",
+     "balance": "22,495.88"
+    },
+    {
+     "date": "24 Sep 2026",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "276.85-",
+     "balance": "22,219.03"
+    },
+    {
+     "date": "25 Sep 2026",
+     "description": "Card settlement ref 2228 Tallyquill Card Services",
+     "amount": "1,573.03",
+     "balance": "23,792.06"
+    },
+    {
+     "date": "26 Sep 2026",
+     "description": "Mobile check deposit",
+     "amount": "1,429.31",
+     "balance": "25,221.37"
+    },
+    {
+     "date": "29 Sep 2026",
+     "description": "Payment received Plumthatch Grocery inv 960",
+     "amount": "756.30",
+     "balance": "25,977.67"
+    },
+    {
+     "date": "29 Sep 2026",
+     "description": "Bill payment Larkhythe Packaging Co.",
+     "amount": "1,914.17-",
+     "balance": "24,063.50"
+    }
+   ]
+  },
+  {
+   "id": "h058",
+   "file": "h058.pdf",
+   "type": "application_form",
+   "layout": 3,
+   "scan": false,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "business_name": "Glintharbor Chandlery LLC",
+    "contact_name": "Maelis Thrennet",
+    "date": "2026-12-14",
+    "amount_asked": "81500.00",
+    "term_months": "60",
+    "purpose": "New machinery",
+    "yearly_sales": "756500.00",
+    "monthly_loan_payments": "1450.00",
+    "owner_yearly_pay": "58000.00",
+    "signed": "yes"
+   },
+   "printed": {
+    "business_name": "Glintharbor Chandlery LLC",
+    "contact_name": "Maelis Thrennet",
+    "date": "14 Dec 2026",
+    "amount_asked": "$81,500.00",
+    "term_months": "60",
+    "purpose": "New machinery",
+    "yearly_sales": "$756,500.00",
+    "monthly_loan_payments": "$1,450.00",
+    "owner_yearly_pay": "$58,000.00",
+    "signed": null
+   },
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h059",
+   "file": "h059.pdf",
+   "type": null,
+   "layout": null,
+   "scan": false,
+   "pages": 1,
+   "planted": [],
+   "problem": "type_unknown",
+   "values": {},
+   "printed": {},
+   "rows": [],
+   "printed_rows": []
+  },
+  {
+   "id": "h060",
+   "file": "h060.jpg",
+   "type": "invoice",
+   "layout": 1,
+   "scan": true,
+   "pages": 1,
+   "planted": [
+    "o_zero"
+   ],
+   "problem": null,
+   "values": {
+    "supplier": "Larkhythe Packaging Co.",
+    "customer": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+    "invoice_number": "LP-7O105",
+    "invoice_date": "2026-10-13",
+    "due_date": "2026-11-03",
+    "subtotal": "1127.47",
+    "tax": "67.65",
+    "total": "1195.12"
+   },
+   "printed": {
+    "supplier": "Larkhythe Packaging Co.",
+    "customer": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+    "invoice_number": "LP-7O105",
+    "invoice_date": "October 13, 2026",
+    "due_date": "November 3, 2026",
+    "subtotal": "$1,127.47",
+    "tax": "$67.65",
+    "total": "$1,195.12"
+   },
+   "rows": [
+    {
+     "item": "Pallet charge",
+     "quantity": "2",
+     "unit_price": "19.00",
+     "line_total": "38.00"
+    },
+    {
+     "item": "Kraft boxes, pack of 100",
+     "quantity": "3",
+     "unit_price": "66.25",
+     "line_total": "198.75"
+    },
+    {
+     "item": "Labels, roll of 1,000",
+     "quantity": "8",
+     "unit_price": "13.84",
+     "line_total": "110.72"
+    },
+    {
+     "item": "Cup lids, sleeve of 500",
+     "quantity": "8",
+     "unit_price": "97.50",
+     "line_total": "780.00"
+    }
+   ],
+   "printed_rows": [
+    {
+     "item": "Pallet charge",
+     "quantity": "2",
+     "unit_price": "$19.00",
+     "line_total": "$38.00"
+    },
+    {
+     "item": "Kraft boxes, pack of 100",
+     "quantity": "3",
+     "unit_price": "$66.25",
+     "line_total": "$198.75"
+    },
+    {
+     "item": "Labels, roll of 1,000",
+     "quantity": "8",
+     "unit_price": "$13.84",
+     "line_total": "$110.72"
+    },
+    {
+     "item": "Cup lids, sleeve of 500",
+     "quantity": "8",
+     "unit_price": "$97.50",
+     "line_total": "$780.00"
+    }
+   ]
+  },
+  {
+   "id": "h061",
+   "file": "h061.pdf",
+   "type": "invoice",
+   "layout": 1,
+   "scan": false,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "supplier": "Gorsewick Hygiene Wholesale",
+    "customer": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+    "invoice_number": "GH-72618",
+    "invoice_date": "2026-10-25",
+    "due_date": "2026-11-08",
+    "subtotal": "1336.90",
+    "tax": "93.58",
+    "total": "1430.48"
+   },
+   "printed": {
+    "supplier": "Gorsewick Hygiene Wholesale",
+    "customer": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+    "invoice_number": "GH-72618",
+    "invoice_date": "October 25, 2026",
+    "due_date": "November 8, 2026",
+    "subtotal": "$1,336.90",
+    "tax": "$93.58",
+    "total": "$1,430.48"
+   },
+   "rows": [
+    {
+     "item": "Bin liners, case",
+     "quantity": "10",
+     "unit_price": "48.00",
+     "line_total": "480.00"
+    },
+    {
+     "item": "Blue roll, 6 pack",
+     "quantity": "1",
+     "unit_price": "17.95",
+     "line_total": "17.95"
+    },
+    {
+     "item": "Mop heads, pack of 5",
+     "quantity": "2",
+     "unit_price": "141.20",
+     "line_total": "282.40"
+    },
+    {
+     "item": "Nitrile gloves, box of 200",
+     "quantity": "9",
+     "unit_price": "48.45",
+     "line_total": "436.05"
+    },
+    {
+     "item": "Surface sanitiser, 750 ml",
+     "quantity": "1",
+     "unit_price": "31.25",
+     "line_total": "31.25"
+    },
+    {
+     "item": "Floor cleaner concentrate, 5 L",
+     "quantity": "7",
+     "unit_price": "12.75",
+     "line_total": "89.25"
+    }
+   ],
+   "printed_rows": [
+    {
+     "item": "Bin liners, case",
+     "quantity": "10",
+     "unit_price": "$48.00",
+     "line_total": "$480.00"
+    },
+    {
+     "item": "Blue roll, 6 pack",
+     "quantity": "1",
+     "unit_price": "$17.95",
+     "line_total": "$17.95"
+    },
+    {
+     "item": "Mop heads, pack of 5",
+     "quantity": "2",
+     "unit_price": "$141.20",
+     "line_total": "$282.40"
+    },
+    {
+     "item": "Nitrile gloves, box of 200",
+     "quantity": "9",
+     "unit_price": "$48.45",
+     "line_total": "$436.05"
+    },
+    {
+     "item": "Surface sanitiser, 750 ml",
+     "quantity": "1",
+     "unit_price": "$31.25",
+     "line_total": "$31.25"
+    },
+    {
+     "item": "Floor cleaner concentrate, 5 L",
+     "quantity": "7",
+     "unit_price": "$12.75",
+     "line_total": "$89.25"
+    }
+   ]
+  },
+  {
+   "id": "h062",
+   "file": "h062.pdf",
+   "type": "invoice",
+   "layout": 1,
+   "scan": true,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "supplier": "Fernquill Paper and Ink",
+    "customer": "Barrowquay Bakery",
+    "invoice_number": "FP-10860",
+    "invoice_date": "2026-10-21",
+    "due_date": "2026-11-11",
+    "subtotal": "1984.40",
+    "tax": "99.22",
+    "total": "2083.62"
+   },
+   "printed": {
+    "supplier": "Fernquill Paper and Ink",
+    "customer": "Barrowquay Bakery",
+    "invoice_number": "FP-10860",
+    "invoice_date": "October 21, 2026",
+    "due_date": "November 11, 2026",
+    "subtotal": "$1,984.40",
+    "tax": "$99.22",
+    "total": "$2,083.62"
+   },
+   "rows": [
+    {
+     "item": "Black ink cartridge, large",
+     "quantity": "6",
+     "unit_price": "54.50",
+     "line_total": "327.00"
+    },
+    {
+     "item": "Binding combs, 50",
+     "quantity": "9",
+     "unit_price": "73.50",
+     "line_total": "661.50"
+    },
+    {
+     "item": "Laminating pouches, 100",
+     "quantity": "2",
+     "unit_price": "117.99",
+     "line_total": "235.98"
+    },
+    {
+     "item": "Colour ink set",
+     "quantity": "8",
+     "unit_price": "94.99",
+     "line_total": "759.92"
+    }
+   ],
+   "printed_rows": [
+    {
+     "item": "Black ink cartridge, large",
+     "quantity": "6",
+     "unit_price": "$54.50",
+     "line_total": "$327.00"
+    },
+    {
+     "item": "Binding combs, 50",
+     "quantity": "9",
+     "unit_price": "$73.50",
+     "line_total": "$661.50"
+    },
+    {
+     "item": "Laminating pouches, 100",
+     "quantity": "2",
+     "unit_price": "$117.99",
+     "line_total": "$235.98"
+    },
+    {
+     "item": "Colour ink set",
+     "quantity": "8",
+     "unit_price": "$94.99",
+     "line_total": "$759.92"
+    }
+   ]
+  },
+  {
+   "id": "h063",
+   "file": "h063.jpg",
+   "type": "bank_statement",
+   "layout": 2,
+   "scan": true,
+   "pages": 1,
+   "planted": [
+    "bad_total"
+   ],
+   "problem": null,
+   "values": {
+    "bank": "Tarnwhistle Credit Union",
+    "account_holder": "Plumthatch Grocery",
+    "account_last4": "4679",
+    "period_start": "2026-09-01",
+    "period_end": "2026-09-30",
+    "opening_balance": "5446.57",
+    "closing_balance": "7698.89"
+   },
+   "printed": {
+    "bank": "Tarnwhistle Credit Union",
+    "account_holder": "Plumthatch Grocery",
+    "account_last4": "4679",
+    "period_start": "Sep 1, 2026",
+    "period_end": "Sep 30, 2026",
+    "opening_balance": "$5,446.57",
+    "closing_balance": "$7,698.89"
+   },
+   "rows": [
+    {
+     "date": "2026-09-02",
+     "description": "Payroll transfer",
+     "amount": "-910.96",
+     "balance": "4535.61"
+    },
+    {
+     "date": "2026-09-02",
+     "description": "Cash deposit at branch counter",
+     "amount": "1604.12",
+     "balance": "6139.73"
+    },
+    {
+     "date": "2026-09-05",
+     "description": "Hearthgrove Water and Power",
+     "amount": "-602.16",
+     "balance": "5537.57"
+    },
+    {
+     "date": "2026-09-06",
+     "description": "Payment received Hollowreed Joinery inv 218",
+     "amount": "1913.68",
+     "balance": "7451.25"
+    },
+    {
+     "date": "2026-09-07",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-303.74",
+     "balance": "7147.51"
+    },
+    {
+     "date": "2026-09-07",
+     "description": "Owner transfer to personal account",
+     "amount": "-897.95",
+     "balance": "6249.56"
+    },
+    {
+     "date": "2026-09-08",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "793.29",
+     "balance": "7042.85"
+    },
+    {
+     "date": "2026-09-09",
+     "description": "Mobile check deposit",
+     "amount": "3457.48",
+     "balance": "10500.33"
+    },
+    {
+     "date": "2026-09-10",
+     "description": "Payroll transfer",
+     "amount": "-1046.73",
+     "balance": "9453.60"
+    },
+    {
+     "date": "2026-09-10",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "-122.62",
+     "balance": "9330.98"
+    },
+    {
+     "date": "2026-09-16",
+     "description": "Owner transfer to personal account",
+     "amount": "-1278.28",
+     "balance": "8052.70"
+    },
+    {
+     "date": "2026-09-19",
+     "description": "Payroll transfer",
+     "amount": "-1185.99",
+     "balance": "6866.71"
+    },
+    {
+     "date": "2026-09-20",
+     "description": "Owner transfer to personal account",
+     "amount": "-790.65",
+     "balance": "6076.06"
+    },
+    {
+     "date": "2026-09-26",
+     "description": "Bill payment Millquern Mill Supplies",
+     "amount": "-1466.23",
+     "balance": "4609.83"
+    },
+    {
+     "date": "2026-09-27",
+     "description": "ACH credit Pennywether Café",
+     "amount": "3869.40",
+     "balance": "8479.23"
+    },
+    {
+     "date": "2026-09-27",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "-186.91",
+     "balance": "8292.32"
+    },
+    {
+     "date": "2026-09-30",
+     "description": "Owner transfer to personal account",
+     "amount": "-584.43",
+     "balance": "7707.89"
+    }
+   ],
+   "printed_rows": [
+    {
+     "date": "Sep 2, 2026",
+     "description": "Payroll transfer",
+     "amount": "$910.96",
+     "balance": "$4,535.61"
+    },
+    {
+     "date": "Sep 2, 2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "$1,604.12",
+     "balance": "$6,139.73"
+    },
+    {
+     "date": "Sep 5, 2026",
+     "description": "Hearthgrove Water and Power",
+     "amount": "$602.16",
+     "balance": "$5,537.57"
+    },
+    {
+     "date": "Sep 6, 2026",
+     "description": "Payment received Hollowreed Joinery inv 218",
+     "amount": "$1,913.68",
+     "balance": "$7,451.25"
+    },
+    {
+     "date": "Sep 7, 2026",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "$303.74",
+     "balance": "$7,147.51"
+    },
+    {
+     "date": "Sep 7, 2026",
+     "description": "Owner transfer to personal account",
+     "amount": "$897.95",
+     "balance": "$6,249.56"
+    },
+    {
+     "date": "Sep 8, 2026",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "$793.29",
+     "balance": "$7,042.85"
+    },
+    {
+     "date": "Sep 9, 2026",
+     "description": "Mobile check deposit",
+     "amount": "$3,457.48",
+     "balance": "$10,500.33"
+    },
+    {
+     "date": "Sep 10, 2026",
+     "description": "Payroll transfer",
+     "amount": "$1,046.73",
+     "balance": "$9,453.60"
+    },
+    {
+     "date": "Sep 10, 2026",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "$122.62",
+     "balance": "$9,330.98"
+    },
+    {
+     "date": "Sep 16, 2026",
+     "description": "Owner transfer to personal account",
+     "amount": "$1,278.28",
+     "balance": "$8,052.70"
+    },
+    {
+     "date": "Sep 19, 2026",
+     "description": "Payroll transfer",
+     "amount": "$1,185.99",
+     "balance": "$6,866.71"
+    },
+    {
+     "date": "Sep 20, 2026",
+     "description": "Owner transfer to personal account",
+     "amount": "$790.65",
+     "balance": "$6,076.06"
+    },
+    {
+     "date": "Sep 26, 2026",
+     "description": "Bill payment Millquern Mill Supplies",
+     "amount": "$1,466.23",
+     "balance": "$4,609.83"
+    },
+    {
+     "date": "Sep 27, 2026",
+     "description": "ACH credit Pennywether Café",
+     "amount": "$3,869.40",
+     "balance": "$8,479.23"
+    },
+    {
+     "date": "Sep 27, 2026",
+     "description": "Debit card purchase, hardware and sundries",
+     "amount": "$186.91",
+     "balance": "$8,292.32"
+    },
+    {
+     "date": "Sep 30, 2026",
+     "description": "Owner transfer to personal account",
+     "amount": "$584.43",
+     "balance": "$7,707.89"
+    }
+   ]
+  },
+  {
+   "id": "h064",
+   "file": "h064.pdf",
+   "type": "invoice",
+   "layout": 2,
+   "scan": true,
+   "pages": 1,
+   "planted": [
+    "smudged"
+   ],
+   "problem": null,
+   "values": {
+    "supplier": "Larkhythe Packaging Co.",
+    "customer": "Marrowlark Print Studio",
+    "invoice_number": "LP68270",
+    "invoice_date": "2026-08-05",
+    "due_date": null,
+    "subtotal": "1829.75",
+    "tax": "164.68",
+    "total": "1994.43"
+   },
+   "printed": {
+    "supplier": "Larkhythe Packaging Co.",
+    "customer": "Marrowlark Print Studio",
+    "invoice_number": "LP68270",
+    "invoice_date": "08/05/2026",
+    "due_date": null,
+    "subtotal": "1,829.75",
+    "tax": "164.68",
+    "total": "$1,994.43"
+   },
+   "rows": [
+    {
+     "item": "Cup lids, sleeve of 500",
+     "quantity": "8",
+     "unit_price": "150.75",
+     "line_total": "1206.00"
+    },
+    {
+     "item": "Tissue paper ream",
+     "quantity": "5",
+     "unit_price": "124.75",
+     "line_total": "623.75"
+    }
+   ],
+   "printed_rows": [
+    {
+     "item": "Cup lids, sleeve of 500",
+     "quantity": "8",
+     "unit_price": "150.75",
+     "line_total": "1,206.00"
+    },
+    {
+     "item": "Tissue paper ream",
+     "quantity": "5",
+     "unit_price": "124.75",
+     "line_total": "623.75"
+    }
+   ]
+  },
+  {
+   "id": "h065",
+   "file": "h065.jpg",
+   "type": "bank_statement",
+   "layout": 3,
+   "scan": true,
+   "pages": 1,
+   "planted": [
+    "handwriting"
+   ],
+   "problem": null,
+   "values": {
+    "bank": "Vellumbrook Savings Bank",
+    "account_holder": "Glintharbor Chandlery LLC",
+    "account_last4": "9590",
+    "period_start": "2026-08-01",
+    "period_end": "2026-08-31",
+    "opening_balance": "4084.87",
+    "closing_balance": "20967.96"
+   },
+   "printed": {
+    "bank": "Vellumbrook Savings Bank",
+    "account_holder": "Glintharbor Chandlery LLC",
+    "account_last4": "9590",
+    "period_start": "01 Aug 2026",
+    "period_end": "31 Aug 2026",
+    "opening_balance": "4,084.87",
+    "closing_balance": "20,967.96"
+   },
+   "rows": [
+    {
+     "date": "2026-08-02",
+     "description": "Check no. 1311",
+     "amount": "-1253.65",
+     "balance": "2831.22"
+    },
+    {
+     "date": "2026-08-04",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "1938.26",
+     "balance": "4769.48"
+    },
+    {
+     "date": "2026-08-04",
+     "description": "Bill payment Larkhythe Packaging Co.",
+     "amount": "-1864.19",
+     "balance": "2905.29"
+    },
+    {
+     "date": "2026-08-07",
+     "description": "Card settlement ref 3500 Tallyquill Card Services",
+     "amount": "3130.82",
+     "balance": "6036.11"
+    },
+    {
+     "date": "2026-08-07",
+     "description": "Shop rent Pebblequoin Properties",
+     "amount": "-2334.07",
+     "balance": "3702.04"
+    },
+    {
+     "date": "2026-08-10",
+     "description": "Mobile check deposit",
+     "amount": "3896.50",
+     "balance": "7598.54"
+    },
+    {
+     "date": "2026-08-10",
+     "description": "Card settlement ref 7009 Tallyquill Card Services",
+     "amount": "1127.77",
+     "balance": "8726.31"
+    },
+    {
+     "date": "2026-08-10",
+     "description": "ACH debit Larkhythe Packaging Co.",
+     "amount": "-1396.97",
+     "balance": "7329.34"
+    },
+    {
+     "date": "2026-08-12",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-300.87",
+     "balance": "7028.47"
+    },
+    {
+     "date": "2026-08-12",
+     "description": "Card settlement batch 2236 Tallyquill Card Services",
+     "amount": "3438.63",
+     "balance": "10467.10"
+    },
+    {
+     "date": "2026-08-14",
+     "description": "Harbourquill Mutual insurance premium",
+     "amount": "-211.71",
+     "balance": "10255.39"
+    },
+    {
+     "date": "2026-08-16",
+     "description": "Cash deposit at branch counter",
+     "amount": "3050.17",
+     "balance": "13305.56"
+    },
+    {
+     "date": "2026-08-16",
+     "description": "ACH debit Fernquill Paper and Ink",
+     "amount": "-1386.50",
+     "balance": "11919.06"
+    },
+    {
+     "date": "2026-08-24",
+     "description": "Cash deposit at branch counter",
+     "amount": "3317.07",
+     "balance": "15236.13"
+    },
+    {
+     "date": "2026-08-26",
+     "description": "Check no. 1144",
+     "amount": "-1186.34",
+     "balance": "14049.79"
+    },
+    {
+     "date": "2026-08-27",
+     "description": "Cash deposit at branch counter",
+     "amount": "2675.34",
+     "balance": "16725.13"
+    },
+    {
+     "date": "2026-08-27",
+     "description": "Cash deposit at branch counter",
+     "amount": "4156.04",
+     "balance": "20881.17"
+    },
+    {
+     "date": "2026-08-27",
+     "description": "Equipment lease Dappleforge Equipment Hire",
+     "amount": "-296.15",
+     "balance": "20585.02"
+    },
+    {
+     "date": "2026-08-31",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "-261.58",
+     "balance": "20323.44"
+    },
+    {
+     "date": "2026-08-31",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "644.52",
+     "balance": "20967.96"
+    }
+   ],
+   "printed_rows": [
+    {
+     "date": "02 Aug 2026",
+     "description": "Check no. 1311",
+     "amount": "1,253.65-",
+     "balance": "2,831.22"
+    },
+    {
+     "date": "04 Aug 2026",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "1,938.26",
+     "balance": "4,769.48"
+    },
+    {
+     "date": "04 Aug 2026",
+     "description": "Bill payment Larkhythe Packaging Co.",
+     "amount": "1,864.19-",
+     "balance": "2,905.29"
+    },
+    {
+     "date": "07 Aug 2026",
+     "description": "Card settlement ref 3500 Tallyquill Card Services",
+     "amount": "3,130.82",
+     "balance": "6,036.11"
+    },
+    {
+     "date": "07 Aug 2026",
+     "description": "Shop rent Pebblequoin Properties",
+     "amount": "2,334.07-",
+     "balance": "3,702.04"
+    },
+    {
+     "date": "10 Aug 2026",
+     "description": "Mobile check deposit",
+     "amount": "3,896.50",
+     "balance": "7,598.54"
+    },
+    {
+     "date": "10 Aug 2026",
+     "description": "Card settlement ref 7009 Tallyquill Card Services",
+     "amount": "1,127.77",
+     "balance": "8,726.31"
+    },
+    {
+     "date": "10 Aug 2026",
+     "description": "ACH debit Larkhythe Packaging Co.",
+     "amount": "1,396.97-",
+     "balance": "7,329.34"
+    },
+    {
+     "date": "12 Aug 2026",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "300.87-",
+     "balance": "7,028.47"
+    },
+    {
+     "date": "12 Aug 2026",
+     "description": "Card settlement batch 2236 Tallyquill Card Services",
+     "amount": "3,438.63",
+     "balance": "10,467.10"
+    },
+    {
+     "date": "14 Aug 2026",
+     "description": "Harbourquill Mutual insurance premium",
+     "amount": "211.71-",
+     "balance": "10,255.39"
+    },
+    {
+     "date": "16 Aug 2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "3,050.17",
+     "balance": "13,305.56"
+    },
+    {
+     "date": "16 Aug 2026",
+     "description": "ACH debit Fernquill Paper and Ink",
+     "amount": "1,386.50-",
+     "balance": "11,919.06"
+    },
+    {
+     "date": "24 Aug 2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "3,317.07",
+     "balance": "15,236.13"
+    },
+    {
+     "date": "26 Aug 2026",
+     "description": "Check no. 1144",
+     "amount": "1,186.34-",
+     "balance": "14,049.79"
+    },
+    {
+     "date": "27 Aug 2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "2,675.34",
+     "balance": "16,725.13"
+    },
+    {
+     "date": "27 Aug 2026",
+     "description": "Cash deposit at branch counter",
+     "amount": "4,156.04",
+     "balance": "20,881.17"
+    },
+    {
+     "date": "27 Aug 2026",
+     "description": "Equipment lease Dappleforge Equipment Hire",
+     "amount": "296.15-",
+     "balance": "20,585.02"
+    },
+    {
+     "date": "31 Aug 2026",
+     "description": "Muddlecombe Freight delivery charges",
+     "amount": "261.58-",
+     "balance": "20,323.44"
+    },
+    {
+     "date": "31 Aug 2026",
+     "description": "Card settlement Tallyquill Card Services",
+     "amount": "644.52",
+     "balance": "20,967.96"
+    }
+   ]
+  },
+  {
+   "id": "h066",
+   "file": "h066.pdf",
+   "type": "invoice",
+   "layout": 4,
+   "scan": true,
+   "pages": 1,
+   "planted": [],
+   "problem": null,
+   "values": {
+    "supplier": "Oakenledge Timber Yard",
+    "customer": "Hollowreed Joinery",
+    "invoice_number": "INV-TY-59108",
+    "invoice_date": "2026-09-28",
+    "due_date": "2026-10-12",
+    "subtotal": "3609.17",
+    "tax": "324.83",
+    "total": "3934.00"
+   },
+   "printed": {
+    "supplier": "Oakenledge Timber Yard",
+    "customer": "Hollowreed Joinery",
+    "invoice_number": "INV-TY-59108",
+    "invoice_date": "2026-09-28",
+    "due_date": "2026-10-12",
+    "subtotal": "$3,609.17",
+    "tax": "$324.83",
+    "total": "$3,934.00"
+   },
+   "rows": [
+    {
+     "item": "Birch plywood sheet 18 mm",
+     "quantity": "2",
+     "unit_price": "80.49",
+     "line_total": "160.98"
+    },
+    {
+     "item": "Oak board 25 mm, per metre",
+     "quantity": "7",
+     "unit_price": "100.95",
+     "line_total": "706.65"
+    },
+    {
+     "item": "Brass hinges, box of 20",
+     "quantity": "6",
+     "unit_price": "110.84",
+     "line_total": "665.04"
+    },
+    {
+     "item": "Pine batten, bundle of 10",
+     "quantity": "10",
+     "unit_price": "125.45",
+     "line_total": "1254.50"
+    },
+    {
+     "item": "Sanding discs, pack of 50",
+     "quantity": "12",
+     "unit_price": "68.50",
+     "line_total": "822.00"
+    }
+   ],
+   "printed_rows": [
+    {
+     "item": "Birch plywood sheet 18 mm",
+     "quantity": "2",
+     "unit_price": "$80.49",
+     "line_total": "$160.98"
+    },
+    {
+     "item": "Oak board 25 mm, per metre",
+     "quantity": "7",
+     "unit_price": "$100.95",
+     "line_total": "$706.65"
+    },
+    {
+     "item": "Brass hinges, box of 20",
+     "quantity": "6",
+     "unit_price": "$110.84",
+     "line_total": "$665.04"
+    },
+    {
+     "item": "Pine batten, bundle of 10",
+     "quantity": "10",
+     "unit_price": "$125.45",
+     "line_total": "$1,254.50"
+    },
+    {
+     "item": "Sanding discs, pack of 50",
+     "quantity": "12",
+     "unit_price": "$68.50",
+     "line_total": "$822.00"
+    }
+   ]
+  }
+ ]
+}

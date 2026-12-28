@@ -1,0 +1,314 @@
+{
+ "id": "h007",
+ "run": 2,
+ "read_at": "2026-12-25T16:06:53+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 8.9,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "9bba5f139cb453fefae237d5a90a878858641ff8b32f0e129a5dc2597dd68101"
+ },
+ "found": {
+  "type": "invoice",
+  "problem": null,
+  "first": {
+   "values": {
+    "supplier": {
+     "value": "Saltmarrow Dairy and Deli Distributors",
+     "words": "Saltmarrow Dairy and Deli Distributors",
+     "page": 1
+    },
+    "customer": {
+     "value": "Sorrelvane Cleaning Services LLC",
+     "words": "Sorrelvane Cleaning Services LLC",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "SD82170",
+     "words": "SD82170",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-10-15",
+     "words": "10/15/2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-11-05",
+     "words": "11/05/2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "1871.57",
+     "words": "1,871.57",
+     "page": 1
+    },
+    "tax": {
+     "value": "149.73",
+     "words": "149.73",
+     "page": 1
+    },
+    "total": {
+     "value": "2021.30",
+     "words": "$2,021.30",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Whole milk, 12 x 2 L",
+      "words": "Whole milk, 12 x 2 L",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "71.24",
+      "words": "71.24",
+      "page": 1
+     },
+     "line_total": {
+      "value": "569.92",
+      "words": "569.92",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Double cream, 6 x 1 L",
+      "words": "Double cream, 6 x 1 L",
+      "page": 1
+     },
+     "quantity": {
+      "value": "12",
+      "words": "12",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "92.70",
+      "words": "92.70",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1112.40",
+      "words": "1,112.40",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Mature cheddar, 5 kg",
+      "words": "Mature cheddar, 5 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "4",
+      "words": "4",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "38.70",
+      "words": "38.70",
+      "page": 1
+     },
+     "line_total": {
+      "value": "154.80",
+      "words": "154.80",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Unsalted butter, 10 kg",
+      "words": "Unsalted butter, 10 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "1",
+      "words": "1",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "34.45",
+      "words": "34.45",
+      "page": 1
+     },
+     "line_total": {
+      "value": "34.45",
+      "words": "34.45",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "supplier": {
+     "value": "Saltmarrow Dairy and Deli Distributors",
+     "words": "Saltmarrow Dairy and Deli Distributors",
+     "page": 1
+    },
+    "customer": {
+     "value": "Sorrelvane Cleaning Services LLC",
+     "words": "Sorrelvane Cleaning Services LLC",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "SD82170",
+     "words": "SD82170",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-10-15",
+     "words": "10/15/2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-11-05",
+     "words": "11/05/2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "1871.57",
+     "words": "1,871.57",
+     "page": 1
+    },
+    "tax": {
+     "value": "149.73",
+     "words": "149.73",
+     "page": 1
+    },
+    "total": {
+     "value": "2021.30",
+     "words": "$2,021.30",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Whole milk, 12 x 2 L",
+      "words": "Whole milk, 12 x 2 L",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "71.24",
+      "words": "71.24",
+      "page": 1
+     },
+     "line_total": {
+      "value": "569.92",
+      "words": "569.92",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Double cream, 6 x 1 L",
+      "words": "Double cream, 6 x 1 L",
+      "page": 1
+     },
+     "quantity": {
+      "value": "12",
+      "words": "12",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "92.70",
+      "words": "92.70",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1112.40",
+      "words": "1,112.40",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Mature cheddar, 5 kg",
+      "words": "Mature cheddar, 5 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "4",
+      "words": "4",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "38.70",
+      "words": "38.70",
+      "page": 1
+     },
+     "line_total": {
+      "value": "154.80",
+      "words": "154.80",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Unsalted butter, 10 kg",
+      "words": "Unsalted butter, 10 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "1",
+      "words": "1",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "34.45",
+      "words": "34.45",
+      "page": 1
+     },
+     "line_total": {
+      "value": "34.45",
+      "words": "34.45",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5649,
+     "outputTokens": 880
+    },
+    "error": null,
+    "latencyMs": 6084,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5748,
+     "outputTokens": 2191
+    },
+    "error": null,
+    "latencyMs": 8877,
+    "detail": null
+   }
+  ]
+ }
+}

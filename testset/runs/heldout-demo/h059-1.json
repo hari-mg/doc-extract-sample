@@ -1,0 +1,48 @@
+{
+ "id": "h059",
+ "run": 1,
+ "read_at": "2026-12-28T06:28:53+00:00",
+ "readers": [
+  "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 3.4,
+ "made_with": {
+  "code": "a99d33d3d471434b42518477f1c8c74ed3934da9102b76724a3ae747515e424d",
+  "file": "1ea92f6f39965ccf23133254b19cf44ac2a49013ef2ffdeb93470291d169fdef"
+ },
+ "found": {
+  "type": null,
+  "problem": "type_unknown",
+  "first": null,
+  "second": null,
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "usage": {
+     "inputTokens": 1158,
+     "outputTokens": 26
+    },
+    "error": null,
+    "latencyMs": 1481,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5676,
+     "outputTokens": 410
+    },
+    "error": null,
+    "latencyMs": 3436,
+    "detail": null
+   }
+  ]
+ }
+}

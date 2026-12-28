@@ -1,0 +1,27 @@
+name = "Bank statement"
+
+[values]
+bank = "text"
+account_holder = "text"
+account_last4 = "text"
+period_start = "date"
+period_end = "date"
+opening_balance = "amount"
+closing_balance = "amount"
+
+[rows]
+date = "date"
+description = "text"
+amount = "amount"      # money out is negative
+balance = "amount"
+
+[labels]    # names on screen and in the downloads, where the column's own name does not read well
+account_last4 = "Account ending"
+
+[[sums]]
+running = "balance = previous + amount"
+start = "opening_balance"
+end = "closing_balance"
+
+[hints]     # a few words for the reader about a column
+amount = "money out is negative"

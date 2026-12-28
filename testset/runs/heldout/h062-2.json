@@ -1,0 +1,314 @@
+{
+ "id": "h062",
+ "run": 2,
+ "read_at": "2026-12-25T16:32:54+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 7.6,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "2354971f408f1c1c5f136b166cf84b58540d387c715d08c228f385b7fea6422f"
+ },
+ "found": {
+  "type": "invoice",
+  "problem": null,
+  "first": {
+   "values": {
+    "supplier": {
+     "value": "Fernquill Paper and Ink",
+     "words": "Fernquill Paper and Ink",
+     "page": 1
+    },
+    "customer": {
+     "value": "Barrowquay Bakery",
+     "words": "Barrowquay Bakery",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "FP-10860",
+     "words": "FP-10860",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-10-21",
+     "words": "October 21, 2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-11-11",
+     "words": "November 11, 2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "1984.40",
+     "words": "$1,984.40",
+     "page": 1
+    },
+    "tax": {
+     "value": "99.22",
+     "words": "$99.22",
+     "page": 1
+    },
+    "total": {
+     "value": "2083.62",
+     "words": "$2,083.62",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Black ink cartridge, large",
+      "words": "Black ink cartridge, large",
+      "page": 1
+     },
+     "quantity": {
+      "value": "6",
+      "words": "6",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "54.50",
+      "words": "$54.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "327.00",
+      "words": "$327.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Binding combs, 50",
+      "words": "Binding combs, 50",
+      "page": 1
+     },
+     "quantity": {
+      "value": "9",
+      "words": "9",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "73.50",
+      "words": "$73.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "661.50",
+      "words": "$661.50",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Laminating pouches, 100",
+      "words": "Laminating pouches, 100",
+      "page": 1
+     },
+     "quantity": {
+      "value": "2",
+      "words": "2",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "117.99",
+      "words": "$117.99",
+      "page": 1
+     },
+     "line_total": {
+      "value": "235.98",
+      "words": "$235.98",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Colour ink set",
+      "words": "Colour ink set",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "94.99",
+      "words": "$94.99",
+      "page": 1
+     },
+     "line_total": {
+      "value": "759.92",
+      "words": "$759.92",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "supplier": {
+     "value": "Fernquill Paper and Ink",
+     "words": "Fernquill Paper and Ink",
+     "page": 1
+    },
+    "customer": {
+     "value": "Barrowquay Bakery",
+     "words": "Barrowquay Bakery",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "FP-10860",
+     "words": "FP-10860",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-10-21",
+     "words": "October 21, 2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-11-11",
+     "words": "November 11, 2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "1984.40",
+     "words": "$1,984.40",
+     "page": 1
+    },
+    "tax": {
+     "value": "99.22",
+     "words": "$99.22",
+     "page": 1
+    },
+    "total": {
+     "value": "2083.62",
+     "words": "$2,083.62",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Black ink cartridge, large",
+      "words": "Black ink cartridge, large",
+      "page": 1
+     },
+     "quantity": {
+      "value": "6",
+      "words": "6",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "54.50",
+      "words": "$54.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "327.00",
+      "words": "$327.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Binding combs, 50",
+      "words": "Binding combs, 50",
+      "page": 1
+     },
+     "quantity": {
+      "value": "9",
+      "words": "9",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "73.50",
+      "words": "$73.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "661.50",
+      "words": "$661.50",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Laminating pouches, 100",
+      "words": "Laminating pouches, 100",
+      "page": 1
+     },
+     "quantity": {
+      "value": "2",
+      "words": "2",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "117.99",
+      "words": "$117.99",
+      "page": 1
+     },
+     "line_total": {
+      "value": "235.98",
+      "words": "$235.98",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Colour ink set",
+      "words": "Colour ink set",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "94.99",
+      "words": "$94.99",
+      "page": 1
+     },
+     "line_total": {
+      "value": "759.92",
+      "words": "$759.92",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5578,
+     "outputTokens": 825
+    },
+    "error": null,
+    "latencyMs": 5796,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5676,
+     "outputTokens": 1730
+    },
+    "error": null,
+    "latencyMs": 7546,
+    "detail": null
+   }
+  ]
+ }
+}

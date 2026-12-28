@@ -1,0 +1,156 @@
+{
+ "id": "h013",
+ "run": 1,
+ "read_at": "2026-12-28T06:06:43+00:00",
+ "readers": [
+  "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 9.5,
+ "made_with": {
+  "code": "a99d33d3d471434b42518477f1c8c74ed3934da9102b76724a3ae747515e424d",
+  "file": "27c480dc012672bc6f427482efde66fcacf761d69daa3ebf1cc591d7b299f05b"
+ },
+ "found": {
+  "type": "application_form",
+  "problem": null,
+  "first": {
+   "values": {
+    "business_name": {
+     "value": "Marrowlark Print Studio",
+     "words": "Marrowlark Print Studio",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Anselm Kittredge-Pumphrey",
+     "words": "Anselm Kittredge-Pumphrey",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-11-22",
+     "words": "11-22-2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "43000.0",
+     "words": "43,000.00",
+     "page": 1
+    },
+    "term_months": {
+     "value": "60",
+     "words": "60",
+     "page": 1
+    },
+    "purpose": {
+     "value": "Something on wheels",
+     "words": "Something on wheels",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "641000.0",
+     "words": "641,000.00",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "4075.0",
+     "words": "4,075.00",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "56500.0",
+     "words": "56,500.00",
+     "page": 1
+    },
+    "signed": {
+     "value": "yes",
+     "words": "m~m~m",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "business_name": {
+     "value": "Marrowlark Print Studio",
+     "words": "Marrowlark Print Studio",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Anselm Kittredge-Pumphrey",
+     "words": "Anselm Kittredge-Pumphrey",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-11-22",
+     "words": "11-22-2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "43000.00",
+     "words": "43,000.00",
+     "page": 1
+    },
+    "term_months": {
+     "value": "60",
+     "words": "60",
+     "page": 1
+    },
+    "purpose": {
+     "value": "Something on wheels",
+     "words": "Something on wheels",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "641000.00",
+     "words": "641,000.00",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "4075.00",
+     "words": "4,075.00",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "56500.00",
+     "words": "56,500.00",
+     "page": 1
+    },
+    "signed": {
+     "value": "yes",
+     "words": null,
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "usage": {
+     "inputTokens": 1158,
+     "outputTokens": 373
+    },
+    "error": null,
+    "latencyMs": 9461,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5676,
+     "outputTokens": 1338
+    },
+    "error": null,
+    "latencyMs": 6093,
+    "detail": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "id": "h012",
+ "run": 1,
+ "read_at": "2026-12-28T06:06:34+00:00",
+ "readers": [
+  "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 6.6,
+ "made_with": {
+  "code": "a99d33d3d471434b42518477f1c8c74ed3934da9102b76724a3ae747515e424d",
+  "file": "88850ea8686bf895500784588b0d071cc47be927f431ade50e100eac7e421209"
+ },
+ "found": {
+  "type": "application_form",
+  "problem": null,
+  "first": {
+   "values": {
+    "business_name": {
+     "value": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "words": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Anselm Kittredge-Pumphrey",
+     "words": "Anselm Kittredge-Pumphrey",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-10-22",
+     "words": "10/22/2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "39000.0",
+     "words": "39,000",
+     "page": 1
+    },
+    "term_months": {
+     "value": "18",
+     "words": "18",
+     "page": 1
+    },
+    "purpose": {
+     "value": "Paying off another loan",
+     "words": "Paying off another loan",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "145500.0",
+     "words": "145,500",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "2150.0",
+     "words": "2,150",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "99000.0",
+     "words": "99,000",
+     "page": 1
+    },
+    "signed": {
+     "value": "yes",
+     "words": "m",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "business_name": {
+     "value": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "words": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Anselm Kittredge-Pumphrey",
+     "words": "Anselm Kittredge-Pumphrey",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-10-22",
+     "words": "10/22/2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "39000.00",
+     "words": "39,000",
+     "page": 1
+    },
+    "term_months": {
+     "value": "18",
+     "words": "18",
+     "page": 1
+    },
+    "purpose": {
+     "value": "Paying off another loan",
+     "words": "Paying off another loan",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "145500.00",
+     "words": "145,500",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "2150.00",
+     "words": "2,150",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "99000.00",
+     "words": "99,000",
+     "page": 1
+    },
+    "signed": {
+     "value": "yes",
+     "words": "Signed",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "usage": {
+     "inputTokens": 1159,
+     "outputTokens": 369
+    },
+    "error": null,
+    "latencyMs": 4345,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5675,
+     "outputTokens": 1431
+    },
+    "error": null,
+    "latencyMs": 6550,
+    "detail": null
+   }
+  ]
+ }
+}

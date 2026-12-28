@@ -1,0 +1,270 @@
+{
+ "id": "d020",
+ "run": 3,
+ "read_at": "2026-12-25T15:53:46+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 8.4,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "3e5e824a490ed17f4549a835a7298793368bdb5d7290752a9b516048e09e7f27"
+ },
+ "found": {
+  "type": "invoice",
+  "problem": null,
+  "first": {
+   "values": {
+    "supplier": {
+     "value": "Fernquill Paper and Ink",
+     "words": "Fernquill Paper and Ink",
+     "page": 1
+    },
+    "customer": {
+     "value": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "words": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "FP-95272",
+     "words": "FP-95272",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-10-13",
+     "words": "October 13, 2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-11-03",
+     "words": "November 3, 2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "1739.54",
+     "words": "$1,739.54",
+     "page": 1
+    },
+    "tax": {
+     "value": "130.47",
+     "words": "$130.47",
+     "page": 1
+    },
+    "total": {
+     "value": "1870.01",
+     "words": "$1,870.01",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "A3 silk card, 250 sheets",
+      "words": "A3 silk card, 250 sheets",
+      "page": 1
+     },
+     "quantity": {
+      "value": "4",
+      "words": "4",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "141.95",
+      "words": "$141.95",
+      "page": 1
+     },
+     "line_total": {
+      "value": "567.80",
+      "words": "$567.80",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Black ink cartridge, large",
+      "words": "Black ink cartridge, large",
+      "page": 1
+     },
+     "quantity": {
+      "value": "11",
+      "words": "11",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "57.84",
+      "words": "$57.84",
+      "page": 1
+     },
+     "line_total": {
+      "value": "636.24",
+      "words": "$636.24",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Binding combs, 50",
+      "words": "Binding combs, 50",
+      "page": 1
+     },
+     "quantity": {
+      "value": "7",
+      "words": "7",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "76.50",
+      "words": "$76.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "535.50",
+      "words": "$535.50",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "supplier": {
+     "value": "Fernquill Paper and Ink",
+     "words": "Fernquill Paper and Ink",
+     "page": 1
+    },
+    "customer": {
+     "value": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "words": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "FP-95272",
+     "words": "FP-95272",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-10-13",
+     "words": "October 13, 2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-11-03",
+     "words": "November 3, 2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "1739.54",
+     "words": "$1,739.54",
+     "page": 1
+    },
+    "tax": {
+     "value": "130.47",
+     "words": "$130.47",
+     "page": 1
+    },
+    "total": {
+     "value": "1870.01",
+     "words": "$1,870.01",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "A3 silk card, 250 sheets",
+      "words": "A3 silk card, 250 sheets",
+      "page": 1
+     },
+     "quantity": {
+      "value": "4",
+      "words": "4",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "141.95",
+      "words": "$141.95",
+      "page": 1
+     },
+     "line_total": {
+      "value": "567.80",
+      "words": "$567.80",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Black ink cartridge, large",
+      "words": "Black ink cartridge, large",
+      "page": 1
+     },
+     "quantity": {
+      "value": "11",
+      "words": "11",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "57.84",
+      "words": "$57.84",
+      "page": 1
+     },
+     "line_total": {
+      "value": "636.24",
+      "words": "$636.24",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Binding combs, 50",
+      "words": "Binding combs, 50",
+      "page": 1
+     },
+     "quantity": {
+      "value": "7",
+      "words": "7",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "76.50",
+      "words": "$76.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "535.50",
+      "words": "$535.50",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": true,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5575,
+     "outputTokens": 782
+    },
+    "error": null,
+    "latencyMs": 5688,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5675,
+     "outputTokens": 2076
+    },
+    "error": null,
+    "latencyMs": 8389,
+    "detail": null
+   }
+  ]
+ }
+}

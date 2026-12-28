@@ -1,0 +1,314 @@
+{
+ "id": "h060",
+ "run": 3,
+ "read_at": "2026-12-25T16:32:13+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 7.7,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "571dcbe4dbff6a43789ee5ab4e48ba2adaaaf7ddfbe469ac8f7c68d44714adf7"
+ },
+ "found": {
+  "type": "invoice",
+  "problem": null,
+  "first": {
+   "values": {
+    "supplier": {
+     "value": "Larkhythe Packaging Co.",
+     "words": "Larkhythe Packaging Co.",
+     "page": 1
+    },
+    "customer": {
+     "value": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "words": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "LP-7O105",
+     "words": "LP-7O105",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-10-13",
+     "words": "October 13, 2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-11-03",
+     "words": "November 3, 2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "1127.47",
+     "words": "$1,127.47",
+     "page": 1
+    },
+    "tax": {
+     "value": "67.65",
+     "words": "$67.65",
+     "page": 1
+    },
+    "total": {
+     "value": "1195.12",
+     "words": "$1,195.12",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Pallet charge",
+      "words": "Pallet charge",
+      "page": 1
+     },
+     "quantity": {
+      "value": "2",
+      "words": "2",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "19.00",
+      "words": "$19.00",
+      "page": 1
+     },
+     "line_total": {
+      "value": "38.00",
+      "words": "$38.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Kraft boxes, pack of 100",
+      "words": "Kraft boxes, pack of 100",
+      "page": 1
+     },
+     "quantity": {
+      "value": "3",
+      "words": "3",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "66.25",
+      "words": "$66.25",
+      "page": 1
+     },
+     "line_total": {
+      "value": "198.75",
+      "words": "$198.75",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Labels, roll of 1,000",
+      "words": "Labels, roll of 1,000",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "13.84",
+      "words": "$13.84",
+      "page": 1
+     },
+     "line_total": {
+      "value": "110.72",
+      "words": "$110.72",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Cup lids, sleeve of 500",
+      "words": "Cup lids, sleeve of 500",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "97.50",
+      "words": "$97.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "780.00",
+      "words": "$780.00",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "supplier": {
+     "value": "Larkhythe Packaging Co.",
+     "words": "Larkhythe Packaging Co.",
+     "page": 1
+    },
+    "customer": {
+     "value": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "words": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "LP-7O105",
+     "words": "LP-7O105",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-10-13",
+     "words": "October 13, 2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-11-03",
+     "words": "November 3, 2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "1127.47",
+     "words": "$1,127.47",
+     "page": 1
+    },
+    "tax": {
+     "value": "67.65",
+     "words": "$67.65",
+     "page": 1
+    },
+    "total": {
+     "value": "1195.12",
+     "words": "$1,195.12",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Pallet charge",
+      "words": "Pallet charge",
+      "page": 1
+     },
+     "quantity": {
+      "value": "2",
+      "words": "2",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "19.00",
+      "words": "$19.00",
+      "page": 1
+     },
+     "line_total": {
+      "value": "38.00",
+      "words": "$38.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Kraft boxes, pack of 100",
+      "words": "Kraft boxes, pack of 100",
+      "page": 1
+     },
+     "quantity": {
+      "value": "3",
+      "words": "3",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "66.25",
+      "words": "$66.25",
+      "page": 1
+     },
+     "line_total": {
+      "value": "198.75",
+      "words": "$198.75",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Labels, roll of 1,000",
+      "words": "Labels, roll of 1,000",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "13.84",
+      "words": "$13.84",
+      "page": 1
+     },
+     "line_total": {
+      "value": "110.72",
+      "words": "$110.72",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Cup lids, sleeve of 500",
+      "words": "Cup lids, sleeve of 500",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "97.50",
+      "words": "$97.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "780.00",
+      "words": "$780.00",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 4240,
+     "outputTokens": 1005
+    },
+    "error": null,
+    "latencyMs": 6556,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 4340,
+     "outputTokens": 1953
+    },
+    "error": null,
+    "latencyMs": 7724,
+    "detail": null
+   }
+  ]
+ }
+}

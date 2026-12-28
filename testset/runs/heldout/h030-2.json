@@ -1,0 +1,612 @@
+{
+ "id": "h030",
+ "run": 2,
+ "read_at": "2026-12-25T16:16:50+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 12.3,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "910d36c5626ff4661ec27224c3e8d5c05666b55993df8b70cae66a59a6b8d34d"
+ },
+ "found": {
+  "type": "bank_statement",
+  "problem": null,
+  "first": {
+   "values": {
+    "bank": {
+     "value": "Oxmarrow Bank",
+     "words": "Oxmarrow Bank",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Dimblestitch Alterations",
+     "words": "Dimblestitch Alterations",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "1321",
+     "words": "1321",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-11-01",
+     "words": "11/01/2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-11-30",
+     "words": "11/30/2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "2486.91",
+     "words": "2,486.91",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "12457.57",
+     "words": "12,457.57",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-11-01",
+      "words": "11/01/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-364.99",
+      "words": "-364.99",
+      "page": 1
+     },
+     "balance": {
+      "value": "2121.92",
+      "words": "2,121.92",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-11-05",
+      "words": "11/05/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "851.54",
+      "words": "851.54",
+      "page": 1
+     },
+     "balance": {
+      "value": "2973.46",
+      "words": "2,973.46",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-11-06",
+      "words": "11/06/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "3644.59",
+      "words": "3,644.59",
+      "page": 1
+     },
+     "balance": {
+      "value": "6618.05",
+      "words": "6,618.05",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-11-06",
+      "words": "11/06/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Lanternreed Community Hall",
+      "words": "ACH credit Lanternreed Community Hall",
+      "page": 1
+     },
+     "amount": {
+      "value": "2821.44",
+      "words": "2,821.44",
+      "page": 1
+     },
+     "balance": {
+      "value": "9439.49",
+      "words": "9,439.49",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-11-08",
+      "words": "11/08/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "3228.35",
+      "words": "3,228.35",
+      "page": 1
+     },
+     "balance": {
+      "value": "12667.84",
+      "words": "12,667.84",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-11-08",
+      "words": "11/08/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Hollowreed Joinery",
+      "words": "ACH credit Hollowreed Joinery",
+      "page": 1
+     },
+     "amount": {
+      "value": "2080.64",
+      "words": "2,080.64",
+      "page": 1
+     },
+     "balance": {
+      "value": "14748.48",
+      "words": "14,748.48",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-11-09",
+      "words": "11/09/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1381.55",
+      "words": "-1,381.55",
+      "page": 1
+     },
+     "balance": {
+      "value": "13366.93",
+      "words": "13,366.93",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-11-19",
+      "words": "11/19/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1780.73",
+      "words": "-1,780.73",
+      "page": 1
+     },
+     "balance": {
+      "value": "11586.20",
+      "words": "11,586.20",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-11-24",
+      "words": "11/24/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement batch 5953 Tallyquill Card Services",
+      "words": "Card settlement batch 5953 Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "198.15",
+      "words": "198.15",
+      "page": 1
+     },
+     "balance": {
+      "value": "11784.35",
+      "words": "11,784.35",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-11-25",
+      "words": "11/25/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "828.09",
+      "words": "828.09",
+      "page": 1
+     },
+     "balance": {
+      "value": "12612.44",
+      "words": "12,612.44",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-11-27",
+      "words": "11/27/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Wickerbeam Telecom broadband",
+      "words": "Wickerbeam Telecom broadband",
+      "page": 1
+     },
+     "amount": {
+      "value": "-154.87",
+      "words": "-154.87",
+      "page": 1
+     },
+     "balance": {
+      "value": "12457.57",
+      "words": "12,457.57",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "bank": {
+     "value": "Oxmarrow Bank",
+     "words": "Oxmarrow Bank",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Dimblestitch Alterations",
+     "words": "Dimblestitch Alterations",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "1321",
+     "words": "Account ending 1321",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-11-01",
+     "words": "11/01/2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-11-30",
+     "words": "11/30/2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "2486.91",
+     "words": "2,486.91",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "12457.57",
+     "words": "12,457.57",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-11-01",
+      "words": "11/01/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-364.99",
+      "words": "-364.99",
+      "page": 1
+     },
+     "balance": {
+      "value": "2121.92",
+      "words": "2,121.92",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-11-05",
+      "words": "11/05/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "851.54",
+      "words": "851.54",
+      "page": 1
+     },
+     "balance": {
+      "value": "2973.46",
+      "words": "2,973.46",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-11-06",
+      "words": "11/06/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "3644.59",
+      "words": "3,644.59",
+      "page": 1
+     },
+     "balance": {
+      "value": "6618.05",
+      "words": "6,618.05",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-11-06",
+      "words": "11/06/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Lanternreed Community Hall",
+      "words": "ACH credit Lanternreed Community Hall",
+      "page": 1
+     },
+     "amount": {
+      "value": "2821.44",
+      "words": "2,821.44",
+      "page": 1
+     },
+     "balance": {
+      "value": "9439.49",
+      "words": "9,439.49",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-11-08",
+      "words": "11/08/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "3228.35",
+      "words": "3,228.35",
+      "page": 1
+     },
+     "balance": {
+      "value": "12667.84",
+      "words": "12,667.84",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-11-08",
+      "words": "11/08/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Hollowreed Joinery",
+      "words": "ACH credit Hollowreed Joinery",
+      "page": 1
+     },
+     "amount": {
+      "value": "2080.64",
+      "words": "2,080.64",
+      "page": 1
+     },
+     "balance": {
+      "value": "14748.48",
+      "words": "14,748.48",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-11-09",
+      "words": "11/09/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1381.55",
+      "words": "-1,381.55",
+      "page": 1
+     },
+     "balance": {
+      "value": "13366.93",
+      "words": "13,366.93",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-11-19",
+      "words": "11/19/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1780.73",
+      "words": "-1,780.73",
+      "page": 1
+     },
+     "balance": {
+      "value": "11586.20",
+      "words": "11,586.20",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-11-24",
+      "words": "11/24/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement batch 5953 Tallyquill Card Services",
+      "words": "Card settlement batch 5953 Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "198.15",
+      "words": "198.15",
+      "page": 1
+     },
+     "balance": {
+      "value": "11784.35",
+      "words": "11,784.35",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-11-25",
+      "words": "11/25/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "828.09",
+      "words": "828.09",
+      "page": 1
+     },
+     "balance": {
+      "value": "12612.44",
+      "words": "12,612.44",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-11-27",
+      "words": "11/27/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Wickerbeam Telecom broadband",
+      "words": "Wickerbeam Telecom broadband",
+      "page": 1
+     },
+     "amount": {
+      "value": "-154.87",
+      "words": "-154.87",
+      "page": 1
+     },
+     "balance": {
+      "value": "12457.57",
+      "words": "12,457.57",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5577,
+     "outputTokens": 1888
+    },
+    "error": null,
+    "latencyMs": 10267,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5675,
+     "outputTokens": 3588
+    },
+    "error": null,
+    "latencyMs": 12300,
+    "detail": null
+   }
+  ]
+ }
+}

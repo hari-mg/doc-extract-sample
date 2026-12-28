@@ -1,0 +1,14 @@
+name = "Payslip"
+
+[values]
+employer = "text"
+employee = "text"
+pay_date = "date"
+period_start = "date"
+period_end = "date"
+gross_pay = "amount"
+total_deductions = "amount"
+net_pay = "amount"
+
+[[sums]]
+values = "net_pay = gross_pay - total_deductions"

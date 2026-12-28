@@ -1,0 +1,195 @@
+{
+ "runs": 3,
+ "files": 40,
+ "values": {
+  "total": 330,
+  "right": 330,
+  "wrong": 0,
+  "missing": 0,
+  "invented": 0,
+  "total_shown": 324,
+  "right_shown": 324,
+  "sure": 297,
+  "need_person": 33,
+  "range": [
+   0.988492746260502,
+   1.0
+  ],
+  "most_missed": 0.010101010101010102
+ },
+ "by": {
+  "type": {
+   "application_form": {
+    "total": 100,
+    "right": 100,
+    "wrong": 0,
+    "missing": 0,
+    "invented": 0,
+    "total_shown": 96,
+    "right_shown": 96,
+    "sure": 92,
+    "need_person": 8,
+    "range": [
+     0.9630051925239981,
+     1.0
+    ],
+    "most_missed": 0.03260869565217391
+   },
+   "payslip": {
+    "total": 80,
+    "right": 80,
+    "wrong": 0,
+    "missing": 0,
+    "invented": 0,
+    "total_shown": 78,
+    "right_shown": 78,
+    "sure": 59,
+    "need_person": 21,
+    "range": [
+     0.954180263735425,
+     1.0
+    ],
+    "most_missed": 0.05084745762711865
+   },
+   "bank_statement": {
+    "total": 70,
+    "right": 70,
+    "wrong": 0,
+    "missing": 0,
+    "invented": 0,
+    "total_shown": 70,
+    "right_shown": 70,
+    "sure": 66,
+    "need_person": 4,
+    "range": [
+     0.9479751251327163,
+     1.0
+    ],
+    "most_missed": 0.045454545454545456
+   },
+   "invoice": {
+    "total": 80,
+    "right": 80,
+    "wrong": 0,
+    "missing": 0,
+    "invented": 0,
+    "total_shown": 80,
+    "right_shown": 80,
+    "sure": 80,
+    "need_person": 0,
+    "range": [
+     0.954180263735425,
+     1.0
+    ],
+    "most_missed": 0.0375
+   }
+  },
+  "page": {
+   "scan": {
+    "total": 165,
+    "right": 165,
+    "wrong": 0,
+    "missing": 0,
+    "invented": 0,
+    "total_shown": 162,
+    "right_shown": 162,
+    "sure": 152,
+    "need_person": 13,
+    "range": [
+     0.9772473134582946,
+     1.0
+    ],
+    "most_missed": 0.019736842105263157
+   },
+   "digital": {
+    "total": 165,
+    "right": 165,
+    "wrong": 0,
+    "missing": 0,
+    "invented": 0,
+    "total_shown": 162,
+    "right_shown": 162,
+    "sure": 145,
+    "need_person": 20,
+    "range": [
+     0.9772473134582946,
+     1.0
+    ],
+    "most_missed": 0.020689655172413793
+   }
+  },
+  "layout": {
+   "seen": {
+    "total": 330,
+    "right": 330,
+    "wrong": 0,
+    "missing": 0,
+    "invented": 0,
+    "total_shown": 324,
+    "right_shown": 324,
+    "sure": 297,
+    "need_person": 33,
+    "range": [
+     0.988492746260502,
+     1.0
+    ],
+    "most_missed": 0.010101010101010102
+   }
+  }
+ },
+ "missed": [],
+ "planted_blank": {
+  "total": 6,
+  "kept": 6,
+  "not_kept": []
+ },
+ "rows": {
+  "in_key": 717,
+  "found": 717,
+  "missed": 0,
+  "invented": 0,
+  "cells": 2868,
+  "cells_wrong": 0,
+  "asked": 1
+ },
+ "whole": {
+  "documents": 40,
+  "all_right": 40,
+  "no_person": 18
+ },
+ "instructions": {
+  "documents": 2,
+  "flagged": 2,
+  "wrong_values": []
+ },
+ "set_aside": {
+  "due": 0,
+  "done": 0,
+  "not_done": [],
+  "wrongly": []
+ },
+ "reader_failures": [],
+ "type_doubted": [
+  "d010 run 2"
+ ],
+ "discarded_timeouts": {
+  "readings": 0,
+  "seconds": 0
+ },
+ "calls_without_tokens": 0,
+ "per_100": {
+  "seconds": 1010,
+  "models": {
+   "claude-code:claude-sonnet-5-6": {
+    "input_tokens": 550928,
+    "output_tokens": 116444
+   },
+   "claude-code:claude-haiku-5-5": {
+    "input_tokens": 560732,
+    "output_tokens": 264338
+   }
+  },
+  "usd_at_list_price": 2.4545382
+ },
+ "made_with_the_code_here": true
+}

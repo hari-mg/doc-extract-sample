@@ -1,0 +1,9 @@
+# Nothing is sent to the build unless it is named here: the folder also holds notes that must stay out.
+*
+!requirements.txt
+!doc_extract/**
+!config/**
+!examples/hard.json
+!examples/files/hard/**
+**/__pycache__
+**/.DS_Store

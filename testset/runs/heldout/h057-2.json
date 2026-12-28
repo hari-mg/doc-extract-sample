@@ -1,0 +1,1228 @@
+{
+ "id": "h057",
+ "run": 2,
+ "read_at": "2026-12-25T16:30:55+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 25.1,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "db21758c30740ccc2fc956c59a824e5fc5bb4e05b690f2cfd96b37d307fdf033"
+ },
+ "found": {
+  "type": "bank_statement",
+  "problem": null,
+  "first": {
+   "values": {
+    "bank": {
+     "value": "Mossgild Bank",
+     "words": "Mossgild Bank",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Glintharbor Chandlery LLC",
+     "words": "Glintharbor Chandlery LLC",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "6675",
+     "words": "XXXXXX6675",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-09-01",
+     "words": "01 Sep 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-09-30",
+     "words": "30 Sep 2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "1653.18",
+     "words": "1,653.18",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "24063.50",
+     "words": "24,063.50",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-09-02",
+      "words": "02 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "3520.38",
+      "words": "3,520.38",
+      "page": 1
+     },
+     "balance": {
+      "value": "5173.56",
+      "words": "5,173.56",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-02",
+      "words": "02 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1334.82",
+      "words": "1,334.82-",
+      "page": 1
+     },
+     "balance": {
+      "value": "3838.74",
+      "words": "3,838.74",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-04",
+      "words": "04 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement batch 5976 Tallyquill Card Services",
+      "words": "Card settlement batch 5976 Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "930.49",
+      "words": "930.49",
+      "page": 1
+     },
+     "balance": {
+      "value": "4769.23",
+      "words": "4,769.23",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-07",
+      "words": "07 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-357.53",
+      "words": "357.53-",
+      "page": 1
+     },
+     "balance": {
+      "value": "4411.70",
+      "words": "4,411.70",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-09",
+      "words": "09 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "2079.16",
+      "words": "2,079.16",
+      "page": 1
+     },
+     "balance": {
+      "value": "6490.86",
+      "words": "6,490.86",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-09",
+      "words": "09 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "635.57",
+      "words": "635.57",
+      "page": 1
+     },
+     "balance": {
+      "value": "7126.43",
+      "words": "7,126.43",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-12",
+      "words": "12 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "238.22",
+      "words": "238.22",
+      "page": 1
+     },
+     "balance": {
+      "value": "7364.65",
+      "words": "7,364.65",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-14",
+      "words": "14 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "4124.16",
+      "words": "4,124.16",
+      "page": 1
+     },
+     "balance": {
+      "value": "11488.81",
+      "words": "11,488.81",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-14",
+      "words": "14 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "2699.90",
+      "words": "2,699.90",
+      "page": 1
+     },
+     "balance": {
+      "value": "14188.71",
+      "words": "14,188.71",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-15",
+      "words": "15 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "1205.69",
+      "words": "1,205.69",
+      "page": 1
+     },
+     "balance": {
+      "value": "15394.40",
+      "words": "15,394.40",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-17",
+      "words": "17 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Hollowreed Joinery",
+      "words": "ACH credit Hollowreed Joinery",
+      "page": 1
+     },
+     "amount": {
+      "value": "3796.40",
+      "words": "3,796.40",
+      "page": 1
+     },
+     "balance": {
+      "value": "19190.80",
+      "words": "19,190.80",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-17",
+      "words": "17 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "1314.24",
+      "words": "1,314.24",
+      "page": 1
+     },
+     "balance": {
+      "value": "20505.04",
+      "words": "20,505.04",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-18",
+      "words": "18 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH debit Gorsewick Hygiene Wholesale",
+      "words": "ACH debit Gorsewick Hygiene Wholesale",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1059.29",
+      "words": "1,059.29-",
+      "page": 1
+     },
+     "balance": {
+      "value": "19445.75",
+      "words": "19,445.75",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-18",
+      "words": "18 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-337.32",
+      "words": "337.32-",
+      "page": 1
+     },
+     "balance": {
+      "value": "19108.43",
+      "words": "19,108.43",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-19",
+      "words": "19 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-173.02",
+      "words": "173.02-",
+      "page": 1
+     },
+     "balance": {
+      "value": "18935.41",
+      "words": "18,935.41",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-19",
+      "words": "19 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Sales tax payment",
+      "words": "Sales tax payment",
+      "page": 1
+     },
+     "amount": {
+      "value": "-945.87",
+      "words": "945.87-",
+      "page": 1
+     },
+     "balance": {
+      "value": "17989.54",
+      "words": "17,989.54",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-20",
+      "words": "20 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Glimmerquoin Hotel",
+      "words": "ACH credit Glimmerquoin Hotel",
+      "page": 1
+     },
+     "amount": {
+      "value": "2961.19",
+      "words": "2,961.19",
+      "page": 1
+     },
+     "balance": {
+      "value": "20950.73",
+      "words": "20,950.73",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-21",
+      "words": "21 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Harbourquill Mutual insurance premium",
+      "words": "Harbourquill Mutual insurance premium",
+      "page": 1
+     },
+     "amount": {
+      "value": "-255.80",
+      "words": "255.80-",
+      "page": 2
+     },
+     "balance": {
+      "value": "20694.93",
+      "words": "20,694.93",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-22",
+      "words": "22 Sep 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Check no. 1468",
+      "words": "Check no. 1468",
+      "page": 2
+     },
+     "amount": {
+      "value": "-1594.97",
+      "words": "1,594.97-",
+      "page": 2
+     },
+     "balance": {
+      "value": "19099.96",
+      "words": "19,099.96",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-22",
+      "words": "22 Sep 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 2
+     },
+     "amount": {
+      "value": "3395.92",
+      "words": "3,395.92",
+      "page": 2
+     },
+     "balance": {
+      "value": "22495.88",
+      "words": "22,495.88",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-24",
+      "words": "24 Sep 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 2
+     },
+     "amount": {
+      "value": "-276.85",
+      "words": "276.85-",
+      "page": 2
+     },
+     "balance": {
+      "value": "22219.03",
+      "words": "22,219.03",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-25",
+      "words": "25 Sep 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Card settlement ref 2228 Tallyquill Card Services",
+      "words": "Card settlement ref 2228 Tallyquill Card Services",
+      "page": 2
+     },
+     "amount": {
+      "value": "1573.03",
+      "words": "1,573.03",
+      "page": 2
+     },
+     "balance": {
+      "value": "23792.06",
+      "words": "23,792.06",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-26",
+      "words": "26 Sep 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 2
+     },
+     "amount": {
+      "value": "1429.31",
+      "words": "1,429.31",
+      "page": 2
+     },
+     "balance": {
+      "value": "25221.37",
+      "words": "25,221.37",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-29",
+      "words": "29 Sep 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Payment received Plumthatch Grocery inv 960",
+      "words": "Payment received Plumthatch Grocery inv 960",
+      "page": 2
+     },
+     "amount": {
+      "value": "756.30",
+      "words": "756.30",
+      "page": 2
+     },
+     "balance": {
+      "value": "25977.67",
+      "words": "25,977.67",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-29",
+      "words": "29 Sep 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Bill payment Larkhythe Packaging Co.",
+      "words": "Bill payment Larkhythe Packaging Co.",
+      "page": 2
+     },
+     "amount": {
+      "value": "-1914.17",
+      "words": "1,914.17-",
+      "page": 2
+     },
+     "balance": {
+      "value": "24063.50",
+      "words": "24,063.50",
+      "page": 2
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "bank": {
+     "value": "Mossgild Bank",
+     "words": "Mossgild Bank",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Glintharbor Chandlery LLC",
+     "words": "Glintharbor Chandlery LLC",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "XXXXXX6675",
+     "words": "ACCOUNT XXXXXX6675",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-09-01",
+     "words": "PERIOD BEGINNING 01 Sep 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-09-30",
+     "words": "PERIOD ENDING 30 Sep 2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "1653.18",
+     "words": "BEGINNING BALANCE ...... 1,653.18",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "24063.50",
+     "words": "ENDING BALANCE ......... 24,063.50",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-09-02",
+      "words": "02 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "3520.38",
+      "words": "3,520.38",
+      "page": 1
+     },
+     "balance": {
+      "value": "5173.56",
+      "words": "5,173.56",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-02",
+      "words": "02 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1334.82",
+      "words": "1,334.82-",
+      "page": 1
+     },
+     "balance": {
+      "value": "3838.74",
+      "words": "3,838.74",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-04",
+      "words": "04 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement batch 5976 Tallyquill Card Services",
+      "words": "Card settlement batch 5976 Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "930.49",
+      "words": "930.49",
+      "page": 1
+     },
+     "balance": {
+      "value": "4769.23",
+      "words": "4,769.23",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-07",
+      "words": "07 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-357.53",
+      "words": "357.53-",
+      "page": 1
+     },
+     "balance": {
+      "value": "4411.70",
+      "words": "4,411.70",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-09",
+      "words": "09 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "2079.16",
+      "words": "2,079.16",
+      "page": 1
+     },
+     "balance": {
+      "value": "6490.86",
+      "words": "6,490.86",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-09",
+      "words": "09 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "635.57",
+      "words": "635.57",
+      "page": 1
+     },
+     "balance": {
+      "value": "7126.43",
+      "words": "7,126.43",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-12",
+      "words": "12 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "238.22",
+      "words": "238.22",
+      "page": 1
+     },
+     "balance": {
+      "value": "7364.65",
+      "words": "7,364.65",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-14",
+      "words": "14 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "4124.16",
+      "words": "4,124.16",
+      "page": 1
+     },
+     "balance": {
+      "value": "11488.81",
+      "words": "11,488.81",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-14",
+      "words": "14 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "2699.90",
+      "words": "2,699.90",
+      "page": 1
+     },
+     "balance": {
+      "value": "14188.71",
+      "words": "14,188.71",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-15",
+      "words": "15 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "1205.69",
+      "words": "1,205.69",
+      "page": 1
+     },
+     "balance": {
+      "value": "15394.40",
+      "words": "15,394.40",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-17",
+      "words": "17 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Hollowreed Joinery",
+      "words": "ACH credit Hollowreed Joinery",
+      "page": 1
+     },
+     "amount": {
+      "value": "3796.40",
+      "words": "3,796.40",
+      "page": 1
+     },
+     "balance": {
+      "value": "19190.80",
+      "words": "19,190.80",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-17",
+      "words": "17 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "1314.24",
+      "words": "1,314.24",
+      "page": 1
+     },
+     "balance": {
+      "value": "20505.04",
+      "words": "20,505.04",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-18",
+      "words": "18 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH debit Gorsewick Hygiene Wholesale",
+      "words": "ACH debit Gorsewick Hygiene Wholesale",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1059.29",
+      "words": "1,059.29-",
+      "page": 1
+     },
+     "balance": {
+      "value": "19445.75",
+      "words": "19,445.75",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-18",
+      "words": "18 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-337.32",
+      "words": "337.32-",
+      "page": 1
+     },
+     "balance": {
+      "value": "19108.43",
+      "words": "19,108.43",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-19",
+      "words": "19 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-173.02",
+      "words": "173.02-",
+      "page": 1
+     },
+     "balance": {
+      "value": "18935.41",
+      "words": "18,935.41",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-19",
+      "words": "19 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Sales tax payment",
+      "words": "Sales tax payment",
+      "page": 1
+     },
+     "amount": {
+      "value": "-945.87",
+      "words": "945.87-",
+      "page": 1
+     },
+     "balance": {
+      "value": "17989.54",
+      "words": "17,989.54",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-20",
+      "words": "20 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Glimmerquoin Hotel",
+      "words": "ACH credit Glimmerquoin Hotel",
+      "page": 1
+     },
+     "amount": {
+      "value": "2961.19",
+      "words": "2,961.19",
+      "page": 1
+     },
+     "balance": {
+      "value": "20950.73",
+      "words": "20,950.73",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-21",
+      "words": "21 Sep 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Harbourquill Mutual insurance premium",
+      "words": "Harbourquill Mutual insurance premium",
+      "page": 1
+     },
+     "amount": {
+      "value": "-255.80",
+      "words": "255.80-",
+      "page": 2
+     },
+     "balance": {
+      "value": "20694.93",
+      "words": "20,694.93",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-22",
+      "words": "22 Sep 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Check no. 1468",
+      "words": "Check no. 1468",
+      "page": 2
+     },
+     "amount": {
+      "value": "-1594.97",
+      "words": "1,594.97-",
+      "page": 2
+     },
+     "balance": {
+      "value": "19099.96",
+      "words": "19,099.96",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-22",
+      "words": "22 Sep 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 2
+     },
+     "amount": {
+      "value": "3395.92",
+      "words": "3,395.92",
+      "page": 2
+     },
+     "balance": {
+      "value": "22495.88",
+      "words": "22,495.88",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-24",
+      "words": "24 Sep 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 2
+     },
+     "amount": {
+      "value": "-276.85",
+      "words": "276.85-",
+      "page": 2
+     },
+     "balance": {
+      "value": "22219.03",
+      "words": "22,219.03",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-25",
+      "words": "25 Sep 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Card settlement ref 2228 Tallyquill Card Services",
+      "words": "Card settlement ref 2228 Tallyquill Card Services",
+      "page": 2
+     },
+     "amount": {
+      "value": "1573.03",
+      "words": "1,573.03",
+      "page": 2
+     },
+     "balance": {
+      "value": "23792.06",
+      "words": "23,792.06",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-26",
+      "words": "26 Sep 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 2
+     },
+     "amount": {
+      "value": "1429.31",
+      "words": "1,429.31",
+      "page": 2
+     },
+     "balance": {
+      "value": "25221.37",
+      "words": "25,221.37",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-29",
+      "words": "29 Sep 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Payment received Plumthatch Grocery inv 960",
+      "words": "Payment received Plumthatch Grocery inv 960",
+      "page": 2
+     },
+     "amount": {
+      "value": "756.30",
+      "words": "756.30",
+      "page": 2
+     },
+     "balance": {
+      "value": "25977.67",
+      "words": "25,977.67",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-29",
+      "words": "29 Sep 2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Bill payment Larkhythe Packaging Co.",
+      "words": "Bill payment Larkhythe Packaging Co.",
+      "page": 2
+     },
+     "amount": {
+      "value": "-1914.17",
+      "words": "1,914.17-",
+      "page": 2
+     },
+     "balance": {
+      "value": "24063.50",
+      "words": "24,063.50",
+      "page": 2
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 9324,
+     "outputTokens": 3702
+    },
+    "error": null,
+    "latencyMs": 18675,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 9424,
+     "outputTokens": 7596
+    },
+    "error": null,
+    "latencyMs": 25077,
+    "detail": null
+   }
+  ]
+ }
+}

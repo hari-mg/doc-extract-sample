@@ -1,0 +1,156 @@
+{
+ "id": "h042",
+ "run": 3,
+ "read_at": "2026-12-25T16:23:28+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 6.1,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "a528f0012f29a4fa3436aa56b816fa81df4013490f739e7e68b991a998c74b83"
+ },
+ "found": {
+  "type": "application_form",
+  "problem": null,
+  "first": {
+   "values": {
+    "business_name": {
+     "value": "Hollowreed Joinery",
+     "words": "Hollowreed Joinery",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Lucan Bellwether-Ashby",
+     "words": "Lucan Bellwether-Ashby",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-09-09",
+     "words": "9 Sep 2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "15500.00",
+     "words": "$15,500.00",
+     "page": 1
+    },
+    "term_months": {
+     "value": "48",
+     "words": "48",
+     "page": 1
+    },
+    "purpose": {
+     "value": "New machinery",
+     "words": "New machinery",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "923500.00",
+     "words": "$923,500.00",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "3250.00",
+     "words": "$3,250.00",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": null,
+     "words": null,
+     "page": 1
+    },
+    "signed": {
+     "value": "yes",
+     "words": "Authorised signature",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "business_name": {
+     "value": "Hollowreed Joinery",
+     "words": "Hollowreed Joinery",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Lucan Bellwether-Ashby",
+     "words": "Lucan Bellwether-Ashby",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-09-09",
+     "words": "9 Sep 2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "15500.00",
+     "words": "$15,500.00",
+     "page": 1
+    },
+    "term_months": {
+     "value": "48",
+     "words": "48",
+     "page": 1
+    },
+    "purpose": {
+     "value": "New machinery",
+     "words": "New machinery",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "923500.00",
+     "words": "$923,500.00",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "3250.00",
+     "words": "$3,250.00",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": null,
+     "words": null,
+     "page": 1
+    },
+    "signed": {
+     "value": "yes",
+     "words": "Authorised signature",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5578,
+     "outputTokens": 384
+    },
+    "error": null,
+    "latencyMs": 3806,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5674,
+     "outputTokens": 1173
+    },
+    "error": null,
+    "latencyMs": 6130,
+    "detail": null
+   }
+  ]
+ }
+}

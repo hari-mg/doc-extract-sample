@@ -1,0 +1,86 @@
+[
+ {
+  "id": "bakery",
+  "name": "Barrowquay Bakery",
+  "documents": [
+   {
+    "name": "application-form.pdf",
+    "page": "form",
+    "scan": false
+   },
+   {
+    "name": "statement-october.pdf",
+    "page": "st",
+    "scan": true
+   },
+   {
+    "name": "payslip-october.jpg",
+    "page": "pay",
+    "scan": true
+   },
+   {
+    "name": "invoice-october.pdf",
+    "page": "inv",
+    "scan": true
+   }
+  ]
+ },
+ {
+  "id": "joinery",
+  "name": "Oakenledge Joinery",
+  "documents": [
+   {
+    "name": "application-form.pdf",
+    "page": "oakform",
+    "scan": false
+   },
+   {
+    "name": "statement-october.pdf",
+    "page": "oakst",
+    "scan": true
+   },
+   {
+    "name": "invoice-timber.pdf",
+    "page": "oak",
+    "scan": false
+   },
+   {
+    "name": "invoice-fixings.pdf",
+    "page": "fix",
+    "scan": true
+   },
+   {
+    "name": "scan-0042.jpg",
+    "page": "unk",
+    "scan": true,
+    "asks": "invoice"
+   }
+  ]
+ },
+ {
+  "id": "cycles",
+  "name": "Millquern Cycles",
+  "documents": [
+   {
+    "name": "application-form.pdf",
+    "page": "cycform",
+    "scan": false
+   },
+   {
+    "name": "statement-october.pdf",
+    "page": "cycst",
+    "scan": false
+   },
+   {
+    "name": "payslip-october.pdf",
+    "page": "cycpay",
+    "scan": false
+   },
+   {
+    "name": "invoice-october.pdf",
+    "page": "cycinv",
+    "scan": false
+   }
+  ]
+ }
+]

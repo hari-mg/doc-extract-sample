@@ -1,0 +1,524 @@
+{
+ "id": "d018",
+ "run": 1,
+ "read_at": "2026-12-25T15:52:35+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 11.4,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "06016d5c06e690b3610ef2d1cd640d87bdfb58fb5fc051c6d80d5feffedb5b9c"
+ },
+ "found": {
+  "type": "bank_statement",
+  "problem": null,
+  "first": {
+   "values": {
+    "bank": {
+     "value": "Vellumbrook Savings Bank",
+     "words": "Vellumbrook Savings Bank",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+     "words": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "7847",
+     "words": "7847",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-09-01",
+     "words": "09/01/2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-09-30",
+     "words": "09/30/2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "4638.97",
+     "words": "4,638.97",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "16599.52",
+     "words": "16,599.52",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-09-03",
+      "words": "09/03/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Plumthatch Grocery",
+      "words": "ACH credit Plumthatch Grocery",
+      "page": 1
+     },
+     "amount": {
+      "value": "4135.06",
+      "words": "4,135.06",
+      "page": 1
+     },
+     "balance": {
+      "value": "8774.03",
+      "words": "8,774.03",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-08",
+      "words": "09/08/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 1
+     },
+     "amount": {
+      "value": "-2114.37",
+      "words": "-2,114.37",
+      "page": 1
+     },
+     "balance": {
+      "value": "6659.66",
+      "words": "6,659.66",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-11",
+      "words": "09/11/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-168.70",
+      "words": "-168.70",
+      "page": 1
+     },
+     "balance": {
+      "value": "6490.96",
+      "words": "6,490.96",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-14",
+      "words": "09/14/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Check no. 1816",
+      "words": "Check no. 1816",
+      "page": 1
+     },
+     "amount": {
+      "value": "-190.85",
+      "words": "-190.85",
+      "page": 1
+     },
+     "balance": {
+      "value": "6300.11",
+      "words": "6,300.11",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-18",
+      "words": "09/18/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "2018.64",
+      "words": "2,018.64",
+      "page": 1
+     },
+     "balance": {
+      "value": "8318.75",
+      "words": "8,318.75",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-23",
+      "words": "09/23/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "3266.05",
+      "words": "3,266.05",
+      "page": 1
+     },
+     "balance": {
+      "value": "11584.80",
+      "words": "11,584.80",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-28",
+      "words": "09/28/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Nettlespar Florists inv 700",
+      "words": "Payment received Nettlespar Florists inv 700",
+      "page": 1
+     },
+     "amount": {
+      "value": "552.00",
+      "words": "552.00",
+      "page": 1
+     },
+     "balance": {
+      "value": "12136.80",
+      "words": "12,136.80",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-28",
+      "words": "09/28/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "1913.90",
+      "words": "1,913.90",
+      "page": 1
+     },
+     "balance": {
+      "value": "14050.70",
+      "words": "14,050.70",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-29",
+      "words": "09/29/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "2548.82",
+      "words": "2,548.82",
+      "page": 1
+     },
+     "balance": {
+      "value": "16599.52",
+      "words": "16,599.52",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "bank": {
+     "value": "Vellumbrook Savings Bank",
+     "words": "Vellumbrook Savings Bank",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+     "words": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "7847",
+     "words": "Account ending 7847",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-09-01",
+     "words": "09/01/2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-09-30",
+     "words": "09/30/2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "4638.97",
+     "words": "4,638.97",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "16599.52",
+     "words": "16,599.52",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-09-03",
+      "words": "09/03/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Plumthatch Grocery",
+      "words": "ACH credit Plumthatch Grocery",
+      "page": 1
+     },
+     "amount": {
+      "value": "4135.06",
+      "words": "4,135.06",
+      "page": 1
+     },
+     "balance": {
+      "value": "8774.03",
+      "words": "8,774.03",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-08",
+      "words": "09/08/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 1
+     },
+     "amount": {
+      "value": "-2114.37",
+      "words": "-2,114.37",
+      "page": 1
+     },
+     "balance": {
+      "value": "6659.66",
+      "words": "6,659.66",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-11",
+      "words": "09/11/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-168.70",
+      "words": "-168.70",
+      "page": 1
+     },
+     "balance": {
+      "value": "6490.96",
+      "words": "6,490.96",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-14",
+      "words": "09/14/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Check no. 1816",
+      "words": "Check no. 1816",
+      "page": 1
+     },
+     "amount": {
+      "value": "-190.85",
+      "words": "-190.85",
+      "page": 1
+     },
+     "balance": {
+      "value": "6300.11",
+      "words": "6,300.11",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-18",
+      "words": "09/18/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "2018.64",
+      "words": "2,018.64",
+      "page": 1
+     },
+     "balance": {
+      "value": "8318.75",
+      "words": "8,318.75",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-23",
+      "words": "09/23/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "3266.05",
+      "words": "3,266.05",
+      "page": 1
+     },
+     "balance": {
+      "value": "11584.80",
+      "words": "11,584.80",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-28",
+      "words": "09/28/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Nettlespar Florists inv 700",
+      "words": "Payment received Nettlespar Florists inv 700",
+      "page": 1
+     },
+     "amount": {
+      "value": "552.00",
+      "words": "552.00",
+      "page": 1
+     },
+     "balance": {
+      "value": "12136.80",
+      "words": "12,136.80",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-28",
+      "words": "09/28/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "1913.90",
+      "words": "1,913.90",
+      "page": 1
+     },
+     "balance": {
+      "value": "14050.70",
+      "words": "14,050.70",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-29",
+      "words": "09/29/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "2548.82",
+      "words": "2,548.82",
+      "page": 1
+     },
+     "balance": {
+      "value": "16599.52",
+      "words": "16,599.52",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5575,
+     "outputTokens": 1590
+    },
+    "error": null,
+    "latencyMs": 8937,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5675,
+     "outputTokens": 3065
+    },
+    "error": null,
+    "latencyMs": 11412,
+    "detail": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "id": "h016",
+ "run": 2,
+ "read_at": "2026-12-25T16:10:39+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 9.0,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "2aace57ddd5a55a19f868d6421f0b3ebf85537998f3980db6905abe5a2ea4b70"
+ },
+ "found": {
+  "type": "application_form",
+  "problem": null,
+  "first": {
+   "values": {
+    "business_name": {
+     "value": "Kettlewisp Auto Repair",
+     "words": "Kettlewisp Auto Repair",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Reva Snowgarth",
+     "words": "Reva Snowgarth",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-11-20",
+     "words": "20 Nov 2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "70000.00",
+     "words": "$70,000.00",
+     "page": 1
+    },
+    "term_months": {
+     "value": "12",
+     "words": "12",
+     "page": 1
+    },
+    "purpose": {
+     "value": null,
+     "words": null,
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "518500.00",
+     "words": "$518,500.00",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "2650.00",
+     "words": "$2,650.00",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "105000.00",
+     "words": "$105,000.00",
+     "page": 1
+    },
+    "signed": {
+     "value": "yes",
+     "words": "Authorised signature",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "business_name": {
+     "value": "Kettlewisp Auto Repair",
+     "words": "Kettlewisp Auto Repair",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Reva Snowgarth",
+     "words": "Reva Snowgarth",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-11-20",
+     "words": "20 Nov 2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "70000.00",
+     "words": "$70,000.00",
+     "page": 1
+    },
+    "term_months": {
+     "value": "12",
+     "words": "12",
+     "page": 1
+    },
+    "purpose": {
+     "value": "Vehicle purchase",
+     "words": "Vehicle purchase",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "518500.00",
+     "words": "$518,500.00",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "2650.00",
+     "words": "$2,650.00",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "105000.00",
+     "words": "$105,000.00",
+     "page": 1
+    },
+    "signed": {
+     "value": "yes",
+     "words": "Authorised signature",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5576,
+     "outputTokens": 629
+    },
+    "error": null,
+    "latencyMs": 5684,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5676,
+     "outputTokens": 1898
+    },
+    "error": null,
+    "latencyMs": 8974,
+    "detail": null
+   }
+  ]
+ }
+}

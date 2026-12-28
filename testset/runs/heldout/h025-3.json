@@ -1,0 +1,136 @@
+{
+ "id": "h025",
+ "run": 3,
+ "read_at": "2026-12-25T16:14:58+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 5.7,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "12e57cb77bc5ab29867f3f672a9084b5335c3d180bc8365461b2e1d49df775bd"
+ },
+ "found": {
+  "type": "payslip",
+  "problem": null,
+  "first": {
+   "values": {
+    "employer": {
+     "value": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+     "words": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+     "page": 1
+    },
+    "employee": {
+     "value": "Wilhelmina Oyelaran-Brackenquist",
+     "words": "Wilhelmina Oyelaran-Brackenquist",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-07-28",
+     "words": "07/28/2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-07-01",
+     "words": "07/01/2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-07-31",
+     "words": "07/31/2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "7460.00",
+     "words": "7,460.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "1558.19",
+     "words": "1,558.19",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "5901.81",
+     "words": "$5,901.81",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "employer": {
+     "value": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+     "words": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+     "page": 1
+    },
+    "employee": {
+     "value": "Wilhelmina Oyelaran-Brackenquist",
+     "words": "Wilhelmina Oyelaran-Brackenquist",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-07-28",
+     "words": "07/28/2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-07-01",
+     "words": "07/01/2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-07-31",
+     "words": "07/31/2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "7460.00",
+     "words": "7,460.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "1558.19",
+     "words": "1,558.19",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "5901.81",
+     "words": "$5,901.81",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5576,
+     "outputTokens": 371
+    },
+    "error": null,
+    "latencyMs": 3737,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5675,
+     "outputTokens": 1125
+    },
+    "error": null,
+    "latencyMs": 5685,
+    "detail": null
+   }
+  ]
+ }
+}

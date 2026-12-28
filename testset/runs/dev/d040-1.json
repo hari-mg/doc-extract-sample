@@ -1,0 +1,156 @@
+{
+ "id": "d040",
+ "run": 1,
+ "read_at": "2026-12-25T16:03:19+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 11.3,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "254df7eb5d6b916663d41c8b1f68a5dec7d986f3330283d728a191b4854e44da"
+ },
+ "found": {
+  "type": "application_form",
+  "problem": null,
+  "first": {
+   "values": {
+    "business_name": {
+     "value": "Dimblestitch Alterations",
+     "words": "Dimblestitch Alterations",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Lucan Bellwether-Ashby",
+     "words": "Lucan Bellwether-Ashby",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-11-22",
+     "words": "November 22, 2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "67000",
+     "words": "$67,000",
+     "page": 1
+    },
+    "term_months": {
+     "value": "12",
+     "words": "12",
+     "page": 1
+    },
+    "purpose": {
+     "value": null,
+     "words": null,
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "525500",
+     "words": "$525,500",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "2650",
+     "words": "$2,650",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "113000",
+     "words": "$113,000",
+     "page": 1
+    },
+    "signed": {
+     "value": "yes",
+     "words": "SIGNATURE OF APPLICANT",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "business_name": {
+     "value": "Dimblestitch Alterations",
+     "words": "Dimblestitch Alterations",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Lucan Bellwether-Ashby",
+     "words": "Lucan Bellwether-Ashby",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-11-22",
+     "words": "November 22, 2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "67000.00",
+     "words": "$67,000",
+     "page": 1
+    },
+    "term_months": {
+     "value": "12",
+     "words": "12",
+     "page": 1
+    },
+    "purpose": {
+     "value": null,
+     "words": null,
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "525500.00",
+     "words": "$525,500",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "2650.00",
+     "words": "$2,650",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "113000.00",
+     "words": "$113,000",
+     "page": 1
+    },
+    "signed": {
+     "value": "yes",
+     "words": null,
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 4587,
+     "outputTokens": 545
+    },
+    "error": null,
+    "latencyMs": 4890,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 4687,
+     "outputTokens": 2484
+    },
+    "error": null,
+    "latencyMs": 11313,
+    "detail": null
+   }
+  ]
+ }
+}

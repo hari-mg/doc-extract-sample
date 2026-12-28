@@ -1,0 +1,876 @@
+{
+ "id": "d011",
+ "run": 2,
+ "read_at": "2026-12-25T15:49:29+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 16.4,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "2cc150fd9a568ce5b12aba7d66488e43c906b992564170836be24726793e22a2"
+ },
+ "found": {
+  "type": "bank_statement",
+  "problem": null,
+  "first": {
+   "values": {
+    "bank": {
+     "value": "Mossgild Bank",
+     "words": "Mossgild Bank",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Kettlewisp Auto Repair",
+     "words": "Kettlewisp Auto Repair",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "3759",
+     "words": "3759",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-09-01",
+     "words": "Sep 1, 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-09-30",
+     "words": "Sep 30, 2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "7494.99",
+     "words": "$7,494.99",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "24614.01",
+     "words": "$24,614.01",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-09-01",
+      "words": "Sep 1, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "1244.36",
+      "words": "$1,244.36",
+      "page": 1
+     },
+     "balance": {
+      "value": "8739.35",
+      "words": "$8,739.35",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-04",
+      "words": "Sep 4, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-377.03",
+      "words": "$377.03",
+      "page": 1
+     },
+     "balance": {
+      "value": "8362.32",
+      "words": "$8,362.32",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-07",
+      "words": "Sep 7, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Check no. 1574",
+      "words": "Check no. 1574",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1798.62",
+      "words": "$1,798.62",
+      "page": 1
+     },
+     "balance": {
+      "value": "6563.70",
+      "words": "$6,563.70",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-09",
+      "words": "Sep 9, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "874.98",
+      "words": "$874.98",
+      "page": 1
+     },
+     "balance": {
+      "value": "7438.68",
+      "words": "$7,438.68",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-12",
+      "words": "Sep 12, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Puddlewright Nursery School",
+      "words": "ACH credit Puddlewright Nursery School",
+      "page": 1
+     },
+     "amount": {
+      "value": "1565.53",
+      "words": "$1,565.53",
+      "page": 1
+     },
+     "balance": {
+      "value": "9004.21",
+      "words": "$9,004.21",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-12",
+      "words": "Sep 12, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "3497.00",
+      "words": "$3,497.00",
+      "page": 1
+     },
+     "balance": {
+      "value": "12501.21",
+      "words": "$12,501.21",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-13",
+      "words": "Sep 13, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Harbourquill Mutual insurance premium",
+      "words": "Harbourquill Mutual insurance premium",
+      "page": 1
+     },
+     "amount": {
+      "value": "-297.73",
+      "words": "$297.73",
+      "page": 1
+     },
+     "balance": {
+      "value": "12203.48",
+      "words": "$12,203.48",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-16",
+      "words": "Sep 16, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Lanternreed Community Hall inv 352",
+      "words": "Payment received Lanternreed Community Hall inv 352",
+      "page": 1
+     },
+     "amount": {
+      "value": "1538.09",
+      "words": "$1,538.09",
+      "page": 1
+     },
+     "balance": {
+      "value": "13741.57",
+      "words": "$13,741.57",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-17",
+      "words": "Sep 17, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Puddlewright Nursery School inv 652",
+      "words": "Payment received Puddlewright Nursery School inv 652",
+      "page": 1
+     },
+     "amount": {
+      "value": "2353.69",
+      "words": "$2,353.69",
+      "page": 1
+     },
+     "balance": {
+      "value": "16095.26",
+      "words": "$16,095.26",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-19",
+      "words": "Sep 19, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Sales tax payment",
+      "words": "Sales tax payment",
+      "page": 1
+     },
+     "amount": {
+      "value": "-635.60",
+      "words": "$635.60",
+      "page": 1
+     },
+     "balance": {
+      "value": "15459.66",
+      "words": "$15,459.66",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-19",
+      "words": "Sep 19, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "1189.16",
+      "words": "$1,189.16",
+      "page": 1
+     },
+     "balance": {
+      "value": "16648.82",
+      "words": "$16,648.82",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-20",
+      "words": "Sep 20, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement ref 8833 Tallyquill Card Services",
+      "words": "Card settlement ref 8833 Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "1986.44",
+      "words": "$1,986.44",
+      "page": 1
+     },
+     "balance": {
+      "value": "18635.26",
+      "words": "$18,635.26",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-23",
+      "words": "Sep 23, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Hollowreed Joinery inv 574",
+      "words": "Payment received Hollowreed Joinery inv 574",
+      "page": 1
+     },
+     "amount": {
+      "value": "4051.54",
+      "words": "$4,051.54",
+      "page": 1
+     },
+     "balance": {
+      "value": "22686.80",
+      "words": "$22,686.80",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-26",
+      "words": "Sep 26, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Puddlewright Nursery School inv 924",
+      "words": "Payment received Puddlewright Nursery School inv 924",
+      "page": 1
+     },
+     "amount": {
+      "value": "1514.76",
+      "words": "$1,514.76",
+      "page": 1
+     },
+     "balance": {
+      "value": "24201.56",
+      "words": "$24,201.56",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-26",
+      "words": "Sep 26, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement ref 9514 Tallyquill Card Services",
+      "words": "Card settlement ref 9514 Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "1896.60",
+      "words": "$1,896.60",
+      "page": 1
+     },
+     "balance": {
+      "value": "26098.16",
+      "words": "$26,098.16",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-27",
+      "words": "Sep 27, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1310.40",
+      "words": "$1,310.40",
+      "page": 1
+     },
+     "balance": {
+      "value": "24787.76",
+      "words": "$24,787.76",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-28",
+      "words": "Sep 28, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Hearthgrove Water and Power",
+      "words": "Hearthgrove Water and Power",
+      "page": 1
+     },
+     "amount": {
+      "value": "-173.75",
+      "words": "$173.75",
+      "page": 1
+     },
+     "balance": {
+      "value": "24614.01",
+      "words": "$24,614.01",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "bank": {
+     "value": "Mossgild Bank",
+     "words": "Mossgild Bank",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Kettlewisp Auto Repair",
+     "words": "Kettlewisp Auto Repair",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "3759",
+     "words": "Account number ending 3759",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-09-01",
+     "words": "From Sep 1, 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-09-30",
+     "words": "Through Sep 30, 2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "7494.99",
+     "words": "$7,494.99",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "24614.01",
+     "words": "$24,614.01",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-09-01",
+      "words": "Sep 1, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "1244.36",
+      "words": "$1,244.36",
+      "page": 1
+     },
+     "balance": {
+      "value": "8739.35",
+      "words": "$8,739.35",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-04",
+      "words": "Sep 4, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-377.03",
+      "words": "$377.03",
+      "page": 1
+     },
+     "balance": {
+      "value": "8362.32",
+      "words": "$8,362.32",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-07",
+      "words": "Sep 7, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Check no. 1574",
+      "words": "Check no. 1574",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1798.62",
+      "words": "$1,798.62",
+      "page": 1
+     },
+     "balance": {
+      "value": "6563.70",
+      "words": "$6,563.70",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-09",
+      "words": "Sep 9, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "874.98",
+      "words": "$874.98",
+      "page": 1
+     },
+     "balance": {
+      "value": "7438.68",
+      "words": "$7,438.68",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-12",
+      "words": "Sep 12, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Puddlewright Nursery School",
+      "words": "ACH credit Puddlewright Nursery School",
+      "page": 1
+     },
+     "amount": {
+      "value": "1565.53",
+      "words": "$1,565.53",
+      "page": 1
+     },
+     "balance": {
+      "value": "9004.21",
+      "words": "$9,004.21",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-12",
+      "words": "Sep 12, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "3497.00",
+      "words": "$3,497.00",
+      "page": 1
+     },
+     "balance": {
+      "value": "12501.21",
+      "words": "$12,501.21",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-13",
+      "words": "Sep 13, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Harbourquill Mutual insurance premium",
+      "words": "Harbourquill Mutual insurance premium",
+      "page": 1
+     },
+     "amount": {
+      "value": "-297.73",
+      "words": "$297.73",
+      "page": 1
+     },
+     "balance": {
+      "value": "12203.48",
+      "words": "$12,203.48",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-16",
+      "words": "Sep 16, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Lanternreed Community Hall inv 352",
+      "words": "Payment received Lanternreed Community Hall inv 352",
+      "page": 1
+     },
+     "amount": {
+      "value": "1538.09",
+      "words": "$1,538.09",
+      "page": 1
+     },
+     "balance": {
+      "value": "13741.57",
+      "words": "$13,741.57",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-17",
+      "words": "Sep 17, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Puddlewright Nursery School inv 652",
+      "words": "Payment received Puddlewright Nursery School inv 652",
+      "page": 1
+     },
+     "amount": {
+      "value": "2353.69",
+      "words": "$2,353.69",
+      "page": 1
+     },
+     "balance": {
+      "value": "16095.26",
+      "words": "$16,095.26",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-19",
+      "words": "Sep 19, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Sales tax payment",
+      "words": "Sales tax payment",
+      "page": 1
+     },
+     "amount": {
+      "value": "-635.60",
+      "words": "$635.60",
+      "page": 1
+     },
+     "balance": {
+      "value": "15459.66",
+      "words": "$15,459.66",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-19",
+      "words": "Sep 19, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "1189.16",
+      "words": "$1,189.16",
+      "page": 1
+     },
+     "balance": {
+      "value": "16648.82",
+      "words": "$16,648.82",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-20",
+      "words": "Sep 20, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement ref 8833 Tallyquill Card Services",
+      "words": "Card settlement ref 8833 Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "1986.44",
+      "words": "$1,986.44",
+      "page": 1
+     },
+     "balance": {
+      "value": "18635.26",
+      "words": "$18,635.26",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-23",
+      "words": "Sep 23, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Hollowreed Joinery inv 574",
+      "words": "Payment received Hollowreed Joinery inv 574",
+      "page": 1
+     },
+     "amount": {
+      "value": "4051.54",
+      "words": "$4,051.54",
+      "page": 1
+     },
+     "balance": {
+      "value": "22686.80",
+      "words": "$22,686.80",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-26",
+      "words": "Sep 26, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Puddlewright Nursery School inv 924",
+      "words": "Payment received Puddlewright Nursery School inv 924",
+      "page": 1
+     },
+     "amount": {
+      "value": "1514.76",
+      "words": "$1,514.76",
+      "page": 1
+     },
+     "balance": {
+      "value": "24201.56",
+      "words": "$24,201.56",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-26",
+      "words": "Sep 26, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement ref 9514 Tallyquill Card Services",
+      "words": "Card settlement ref 9514 Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "1896.60",
+      "words": "$1,896.60",
+      "page": 1
+     },
+     "balance": {
+      "value": "26098.16",
+      "words": "$26,098.16",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-27",
+      "words": "Sep 27, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1310.40",
+      "words": "$1,310.40",
+      "page": 1
+     },
+     "balance": {
+      "value": "24787.76",
+      "words": "$24,787.76",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-28",
+      "words": "Sep 28, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Hearthgrove Water and Power",
+      "words": "Hearthgrove Water and Power",
+      "page": 1
+     },
+     "amount": {
+      "value": "-173.75",
+      "words": "$173.75",
+      "page": 1
+     },
+     "balance": {
+      "value": "24614.01",
+      "words": "$24,614.01",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5578,
+     "outputTokens": 2604
+    },
+    "error": null,
+    "latencyMs": 14053,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5676,
+     "outputTokens": 4933
+    },
+    "error": null,
+    "latencyMs": 16400,
+    "detail": null
+   }
+  ]
+ }
+}

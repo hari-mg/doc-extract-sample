@@ -1,0 +1,358 @@
+{
+ "id": "d038",
+ "run": 2,
+ "read_at": "2026-12-25T16:02:32+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 9.2,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "44d7badd4045d5216a96d5ab73acd6d97f314bc22ce55f16f49f3a657ec397bd"
+ },
+ "found": {
+  "type": "invoice",
+  "problem": null,
+  "first": {
+   "values": {
+    "supplier": {
+     "value": "Fernquill Paper and Ink",
+     "words": "Fernquill Paper and Ink",
+     "page": 1
+    },
+    "customer": {
+     "value": "Nettlespar Florists",
+     "words": "Nettlespar Florists",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "FP36956",
+     "words": "FP36956",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-07-17",
+     "words": "07/17/2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-08-07",
+     "words": "08/07/2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "2890.46",
+     "words": "2,890.46",
+     "page": 1
+    },
+    "tax": {
+     "value": "173.43",
+     "words": "173.43",
+     "page": 1
+    },
+    "total": {
+     "value": "3063.89",
+     "words": "$3,063.89",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Binding combs, 50",
+      "words": "Binding combs, 50",
+      "page": 1
+     },
+     "quantity": {
+      "value": "11",
+      "words": "11",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "32.95",
+      "words": "32.95",
+      "page": 1
+     },
+     "line_total": {
+      "value": "362.45",
+      "words": "362.45",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Colour ink set",
+      "words": "Colour ink set",
+      "page": 1
+     },
+     "quantity": {
+      "value": "1",
+      "words": "1",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "103.84",
+      "words": "103.84",
+      "page": 1
+     },
+     "line_total": {
+      "value": "103.84",
+      "words": "103.84",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "A3 silk card, 250 sheets",
+      "words": "A3 silk card, 250 sheets",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "103.09",
+      "words": "103.09",
+      "page": 1
+     },
+     "line_total": {
+      "value": "824.72",
+      "words": "824.72",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Laminating pouches, 100",
+      "words": "Laminating pouches, 100",
+      "page": 1
+     },
+     "quantity": {
+      "value": "5",
+      "words": "5",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "155.49",
+      "words": "155.49",
+      "page": 1
+     },
+     "line_total": {
+      "value": "777.45",
+      "words": "777.45",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Recycled A4, box of 5 reams",
+      "words": "Recycled A4, box of 5 reams",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "102.75",
+      "words": "102.75",
+      "page": 1
+     },
+     "line_total": {
+      "value": "822.00",
+      "words": "822.00",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "supplier": {
+     "value": "Fernquill Paper and Ink",
+     "words": "Fernquill Paper and Ink",
+     "page": 1
+    },
+    "customer": {
+     "value": "Nettlespar Florists",
+     "words": "Nettlespar Florists",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "FP36956",
+     "words": "FP36956",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-07-17",
+     "words": "07/17/2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-08-07",
+     "words": "08/07/2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "2890.46",
+     "words": "2,890.46",
+     "page": 1
+    },
+    "tax": {
+     "value": "173.43",
+     "words": "173.43",
+     "page": 1
+    },
+    "total": {
+     "value": "3063.89",
+     "words": "$3,063.89",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Binding combs, 50",
+      "words": "Binding combs, 50",
+      "page": 1
+     },
+     "quantity": {
+      "value": "11",
+      "words": "11",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "32.95",
+      "words": "32.95",
+      "page": 1
+     },
+     "line_total": {
+      "value": "362.45",
+      "words": "362.45",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Colour ink set",
+      "words": "Colour ink set",
+      "page": 1
+     },
+     "quantity": {
+      "value": "1",
+      "words": "1",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "103.84",
+      "words": "103.84",
+      "page": 1
+     },
+     "line_total": {
+      "value": "103.84",
+      "words": "103.84",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "A3 silk card, 250 sheets",
+      "words": "A3 silk card, 250 sheets",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "103.09",
+      "words": "103.09",
+      "page": 1
+     },
+     "line_total": {
+      "value": "824.72",
+      "words": "824.72",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Laminating pouches, 100",
+      "words": "Laminating pouches, 100",
+      "page": 1
+     },
+     "quantity": {
+      "value": "5",
+      "words": "5",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "155.49",
+      "words": "155.49",
+      "page": 1
+     },
+     "line_total": {
+      "value": "777.45",
+      "words": "777.45",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Recycled A4, box of 5 reams",
+      "words": "Recycled A4, box of 5 reams",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "102.75",
+      "words": "102.75",
+      "page": 1
+     },
+     "line_total": {
+      "value": "822.00",
+      "words": "822.00",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5650,
+     "outputTokens": 950
+    },
+    "error": null,
+    "latencyMs": 5960,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5747,
+     "outputTokens": 2311
+    },
+    "error": null,
+    "latencyMs": 9218,
+    "detail": null
+   }
+  ]
+ }
+}

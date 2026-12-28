@@ -1,0 +1,226 @@
+{
+ "id": "d016",
+ "run": 2,
+ "read_at": "2026-12-25T15:51:30+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 6.7,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "0f99a156c36a3f19599fd6c47566ed40bc332f252cd9e4684edba219d3a5b4f3"
+ },
+ "found": {
+  "type": "invoice",
+  "problem": null,
+  "first": {
+   "values": {
+    "supplier": {
+     "value": "Saltmarrow Dairy and Deli Distributors",
+     "words": "Saltmarrow Dairy and Deli Distributors",
+     "page": 1
+    },
+    "customer": {
+     "value": "Plumthatch Grocery",
+     "words": "Plumthatch Grocery",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "SD-2O403",
+     "words": "SD-2O403",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-08-15",
+     "words": "August 15, 2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-09-14",
+     "words": "September 14, 2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "1740.72",
+     "words": "$1,740.72",
+     "page": 1
+    },
+    "tax": {
+     "value": "121.85",
+     "words": "$121.85",
+     "page": 1
+    },
+    "total": {
+     "value": "1862.57",
+     "words": "$1,862.57",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Double cream, 6 x 1 L",
+      "words": "Double cream, 6 x 1 L",
+      "page": 1
+     },
+     "quantity": {
+      "value": "12",
+      "words": "12",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "114.50",
+      "words": "$114.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1374.00",
+      "words": "$1,374.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Cured ham, sliced, 2 kg",
+      "words": "Cured ham, sliced, 2 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "3",
+      "words": "3",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "122.24",
+      "words": "$122.24",
+      "page": 1
+     },
+     "line_total": {
+      "value": "366.72",
+      "words": "$366.72",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "supplier": {
+     "value": "Saltmarrow Dairy and Deli Distributors",
+     "words": "Saltmarrow Dairy and Deli Distributors",
+     "page": 1
+    },
+    "customer": {
+     "value": "Plumthatch Grocery",
+     "words": "Plumthatch Grocery",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "SD-2O403",
+     "words": "SD-2O403",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-08-15",
+     "words": "August 15, 2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-09-14",
+     "words": "September 14, 2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "1740.72",
+     "words": "$1,740.72",
+     "page": 1
+    },
+    "tax": {
+     "value": "121.85",
+     "words": "$121.85",
+     "page": 1
+    },
+    "total": {
+     "value": "1862.57",
+     "words": "$1,862.57",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Double cream, 6 x 1 L",
+      "words": "Double cream, 6 x 1 L",
+      "page": 1
+     },
+     "quantity": {
+      "value": "12",
+      "words": "12",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "114.50",
+      "words": "$114.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1374.00",
+      "words": "$1,374.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Cured ham, sliced, 2 kg",
+      "words": "Cured ham, sliced, 2 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "3",
+      "words": "3",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "122.24",
+      "words": "$122.24",
+      "page": 1
+     },
+     "line_total": {
+      "value": "366.72",
+      "words": "$366.72",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5578,
+     "outputTokens": 690
+    },
+    "error": null,
+    "latencyMs": 5243,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5674,
+     "outputTokens": 1536
+    },
+    "error": null,
+    "latencyMs": 6669,
+    "detail": null
+   }
+  ]
+ }
+}

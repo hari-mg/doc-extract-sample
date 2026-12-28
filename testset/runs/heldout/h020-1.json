@@ -1,0 +1,136 @@
+{
+ "id": "h020",
+ "run": 1,
+ "read_at": "2026-12-25T16:12:57+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 5.8,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "2ef3c1a89af8cfc5c1d60457d17444eb06c85c2a855f34820ae61e2315c35d27"
+ },
+ "found": {
+  "type": "payslip",
+  "problem": null,
+  "first": {
+   "values": {
+    "employer": {
+     "value": "Plumthatch Grocery",
+     "words": "Plumthatch Grocery",
+     "page": 1
+    },
+    "employee": {
+     "value": "Ottoline Crabwhistle",
+     "words": "Ottoline Crabwhistle",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-11-25",
+     "words": "11.25.2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-11-01",
+     "words": "11.01.2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-11-30",
+     "words": "11.30.2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "6525.00",
+     "words": "$6,525.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "1931.86",
+     "words": "$1,931.86",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "4593.14",
+     "words": "$4,593.14",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "employer": {
+     "value": "Plumthatch Grocery",
+     "words": "Plumthatch Grocery",
+     "page": 1
+    },
+    "employee": {
+     "value": "Ottoline Crabwhistle",
+     "words": "Prepared for Ottoline Crabwhistle",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-11-25",
+     "words": "11.25.2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-11-01",
+     "words": "From 11.01.2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-11-30",
+     "words": "To 11.30.2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "6525.00",
+     "words": "$6,525.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "1931.86",
+     "words": "$1,931.86",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "4593.14",
+     "words": "$4,593.14",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 4589,
+     "outputTokens": 327
+    },
+    "error": null,
+    "latencyMs": 3654,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 4685,
+     "outputTokens": 1179
+    },
+    "error": null,
+    "latencyMs": 5839,
+    "detail": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": "h053",
+ "run": 2,
+ "read_at": "2026-12-25T16:28:57+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 4.7,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "44aeadd0ad753e2c44100b323e9bd5b43ac6d3add27b82045eee0c8fbdefe6b9"
+ },
+ "found": {
+  "type": null,
+  "problem": "type_unknown",
+  "first": null,
+  "second": null,
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5577,
+     "outputTokens": 45
+    },
+    "error": null,
+    "latencyMs": 2234,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5675,
+     "outputTokens": 873
+    },
+    "error": null,
+    "latencyMs": 4733,
+    "detail": null
+   }
+  ]
+ }
+}

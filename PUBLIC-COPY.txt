@@ -1,0 +1,3 @@
+This is the public copy of the sample: the code only, built from a private working repository.
+Left out: the working notes, the specification, research, mock-ups and drafts. A comment that names SPEC points
+to the specification, which is not here. Tests that need a file left out are skipped.

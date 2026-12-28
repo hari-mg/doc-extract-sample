@@ -1,0 +1,136 @@
+{
+ "id": "d024",
+ "run": 1,
+ "read_at": "2026-12-25T15:55:41+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 7.0,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "c7798e36b9d1898ba263fb5c65b0e4301d8bbc1859a54a797c1d5038f9b0458b"
+ },
+ "found": {
+  "type": "payslip",
+  "problem": null,
+  "first": {
+   "values": {
+    "employer": {
+     "value": "Marrowlark Print Studio",
+     "words": "Marrowlark Print Studio",
+     "page": 1
+    },
+    "employee": {
+     "value": "Neris Fennimoor",
+     "words": "Neris Fennimoor",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-11-29",
+     "words": "29 November 2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-11-01",
+     "words": "1 November 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-11-30",
+     "words": "30 November 2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": null,
+     "words": null,
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "1708.61",
+     "words": "$1,708.61",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "4706.39",
+     "words": "$4,706.39",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "employer": {
+     "value": "Marrowlark Print Studio",
+     "words": "Marrowlark Print Studio",
+     "page": 1
+    },
+    "employee": {
+     "value": "Neris Fennimoor",
+     "words": "Neris Fennimoor",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-11-29",
+     "words": "29 November 2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-11-01",
+     "words": "1 November 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-11-30",
+     "words": "30 November 2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": null,
+     "words": null,
+     "page": null
+    },
+    "total_deductions": {
+     "value": "1708.61",
+     "words": "$1,708.61",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "4706.39",
+     "words": "$4,706.39",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 4740,
+     "outputTokens": 333
+    },
+    "error": null,
+    "latencyMs": 3783,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 4839,
+     "outputTokens": 1553
+    },
+    "error": null,
+    "latencyMs": 7006,
+    "detail": null
+   }
+  ]
+ }
+}

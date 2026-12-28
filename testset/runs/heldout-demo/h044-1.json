@@ -1,0 +1,656 @@
+{
+ "id": "h044",
+ "run": 1,
+ "read_at": "2026-12-28T06:20:29+00:00",
+ "readers": [
+  "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 40.4,
+ "made_with": {
+  "code": "a99d33d3d471434b42518477f1c8c74ed3934da9102b76724a3ae747515e424d",
+  "file": "49e61d3e74bb29603f3c07bdc8d3ff28a9b5a65b656ed80981dc1b8c7481cc60"
+ },
+ "found": {
+  "type": "bank_statement",
+  "problem": null,
+  "first": {
+   "values": {
+    "bank": {
+     "value": "Tarnwhistle Credit Union",
+     "words": "Tarnwhistle Credit Union",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Plumthatch Grocery",
+     "words": "Plumthatch Grocery",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "1471",
+     "words": "1471",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-08-01",
+     "words": "Aug 1, 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-08-31",
+     "words": "Aug 31, 2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "3431.76",
+     "words": "$3,431.76",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "10648.05",
+     "words": "$10,648.05",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-08-02",
+      "words": "Aug 2, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Pennywether Café",
+      "words": "ACH credit Pennywether Café",
+      "page": 1
+     },
+     "amount": {
+      "value": "3261.34",
+      "words": "$3,261.34",
+      "page": 1
+     },
+     "balance": {
+      "value": "6693.1",
+      "words": "$6,693.10",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-08",
+      "words": "Aug 8, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-160.95",
+      "words": "$160.95",
+      "page": 1
+     },
+     "balance": {
+      "value": "6532.15",
+      "words": "$6,532.15",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-11",
+      "words": "Aug 11, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "923.24",
+      "words": "$923.24",
+      "page": 1
+     },
+     "balance": {
+      "value": "7455.39",
+      "words": "$7,455.39",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-12",
+      "words": "Aug 12, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "3532.12",
+      "words": "$3,532.12",
+      "page": 1
+     },
+     "balance": {
+      "value": "10987.71",
+      "words": "$10,987.71",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-16",
+      "words": "Aug 16, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Wickerbeam Telecom broadband",
+      "words": "Wickerbeam Telecom broadband",
+      "page": 1
+     },
+     "amount": {
+      "value": "-105.56",
+      "words": "$105.56",
+      "page": 1
+     },
+     "balance": {
+      "value": "10882.15",
+      "words": "$10,882.15",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-16",
+      "words": "Aug 16, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "2853.47",
+      "words": "$2,853.47",
+      "page": 1
+     },
+     "balance": {
+      "value": "13735.62",
+      "words": "$13,735.62",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-19",
+      "words": "Aug 19, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-265.54",
+      "words": "$265.54",
+      "page": 1
+     },
+     "balance": {
+      "value": "13470.08",
+      "words": "$13,470.08",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-19",
+      "words": "Aug 19, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement batch 5364 Tallyquill Card Services",
+      "words": "Card settlement batch 5364 Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "530.39",
+      "words": "$530.39",
+      "page": 1
+     },
+     "balance": {
+      "value": "14000.47",
+      "words": "$14,000.47",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-19",
+      "words": "Aug 19, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Check no. 1184",
+      "words": "Check no. 1184",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1088.55",
+      "words": "$1,088.55",
+      "page": 1
+     },
+     "balance": {
+      "value": "12911.92",
+      "words": "$12,911.92",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-21",
+      "words": "Aug 21, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-916.67",
+      "words": "$916.67",
+      "page": 1
+     },
+     "balance": {
+      "value": "11995.25",
+      "words": "$11,995.25",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-26",
+      "words": "Aug 26, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-272.46",
+      "words": "$272.46",
+      "page": 1
+     },
+     "balance": {
+      "value": "11722.79",
+      "words": "$11,722.79",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-30",
+      "words": "Aug 30, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1074.74",
+      "words": "$1,074.74",
+      "page": 1
+     },
+     "balance": {
+      "value": "10648.05",
+      "words": "$10,648.05",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "bank": {
+     "value": "Tarnwhistle Credit Union",
+     "words": "Tarnwhistle Credit Union",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Plumthatch Grocery",
+     "words": "Plumthatch Grocery",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "1471",
+     "words": "Account number ending 1471",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-08-01",
+     "words": "From Aug 1, 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-08-31",
+     "words": "Through Aug 31, 2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "3431.76",
+     "words": "$3,431.76",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "10648.05",
+     "words": "$10,648.05",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-08-02",
+      "words": "Aug 2, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Pennywether Café",
+      "words": "ACH credit Pennywether Café",
+      "page": 1
+     },
+     "amount": {
+      "value": "3261.34",
+      "words": "$3,261.34",
+      "page": 1
+     },
+     "balance": {
+      "value": "6693.10",
+      "words": "$6,693.10",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-08",
+      "words": "Aug 8, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-160.95",
+      "words": "$160.95",
+      "page": 1
+     },
+     "balance": {
+      "value": "6532.15",
+      "words": "$6,532.15",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-11",
+      "words": "Aug 11, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "923.24",
+      "words": "$923.24",
+      "page": 1
+     },
+     "balance": {
+      "value": "7455.39",
+      "words": "$7,455.39",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-12",
+      "words": "Aug 12, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "3532.32",
+      "words": "$3,532.32",
+      "page": 1
+     },
+     "balance": {
+      "value": "10987.71",
+      "words": "$10,987.71",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-16",
+      "words": "Aug 16, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Wickerbeam Telecom broadband",
+      "words": "Wickerbeam Telecom broadband",
+      "page": 1
+     },
+     "amount": {
+      "value": "-105.56",
+      "words": "$105.56",
+      "page": 1
+     },
+     "balance": {
+      "value": "10882.15",
+      "words": "$10,882.15",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-16",
+      "words": "Aug 16, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "2853.47",
+      "words": "$2,853.47",
+      "page": 1
+     },
+     "balance": {
+      "value": "13735.62",
+      "words": "$13,735.62",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-19",
+      "words": "Aug 19, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-265.54",
+      "words": "$265.54",
+      "page": 1
+     },
+     "balance": {
+      "value": "13470.08",
+      "words": "$13,470.08",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-19",
+      "words": "Aug 19, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement batch 5364 Tallyquill Card Services",
+      "words": "Card settlement batch 5364 Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "530.39",
+      "words": "$530.39",
+      "page": 1
+     },
+     "balance": {
+      "value": "14000.47",
+      "words": "$14,000.47",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-19",
+      "words": "Aug 19, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Check no. 1184",
+      "words": "Check no. 1184",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1088.55",
+      "words": "$1,088.55",
+      "page": 1
+     },
+     "balance": {
+      "value": "12911.92",
+      "words": "$12,911.92",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-21",
+      "words": "Aug 21, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-916.67",
+      "words": "$916.67",
+      "page": 1
+     },
+     "balance": {
+      "value": "11995.25",
+      "words": "$11,995.25",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-26",
+      "words": "Aug 26, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-272.46",
+      "words": "$272.46",
+      "page": 1
+     },
+     "balance": {
+      "value": "11722.79",
+      "words": "$11,722.79",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-30",
+      "words": "Aug 30, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1074.74",
+      "words": "$1,074.74",
+      "page": 1
+     },
+     "balance": {
+      "value": "10648.05",
+      "words": "$10,648.05",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "usage": {
+     "inputTokens": 1158,
+     "outputTokens": 1936
+    },
+    "error": null,
+    "latencyMs": 40393,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5676,
+     "outputTokens": 3702
+    },
+    "error": null,
+    "latencyMs": 12536,
+    "detail": null
+   }
+  ]
+ }
+}

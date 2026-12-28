@@ -1,0 +1,402 @@
+{
+ "id": "d013",
+ "run": 2,
+ "read_at": "2026-12-25T15:50:29+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 8.3,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "f82a2b9a0b9e38afd8a1b7d5f0fbe6fd36b701d050792501fa75ef6b42e6c4c6"
+ },
+ "found": {
+  "type": "invoice",
+  "problem": null,
+  "first": {
+   "values": {
+    "supplier": {
+     "value": "Larkhythe Packaging Co.",
+     "words": "Larkhythe Packaging Co.",
+     "page": 1
+    },
+    "customer": {
+     "value": "Glintharbor Chandlery LLC",
+     "words": "Glintharbor Chandlery LLC",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "LP-88263",
+     "words": "LP-88263",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-10-13",
+     "words": "October 13, 2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-11-12",
+     "words": "November 12, 2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "2462.18",
+     "words": "$2,462.18",
+     "page": 1
+    },
+    "tax": {
+     "value": "196.97",
+     "words": "$196.97",
+     "page": 1
+    },
+    "total": {
+     "value": "2659.15",
+     "words": "$2,659.15",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Printed carrier bags, 250",
+      "words": "Printed carrier bags, 250",
+      "page": 1
+     },
+     "quantity": {
+      "value": "4",
+      "words": "4",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "37.95",
+      "words": "$37.95",
+      "page": 1
+     },
+     "line_total": {
+      "value": "151.80",
+      "words": "$151.80",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Pallet charge",
+      "words": "Pallet charge",
+      "page": 1
+     },
+     "quantity": {
+      "value": "3",
+      "words": "3",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "126.00",
+      "words": "$126.00",
+      "page": 1
+     },
+     "line_total": {
+      "value": "378.00",
+      "words": "$378.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Kraft boxes, pack of 100",
+      "words": "Kraft boxes, pack of 100",
+      "page": 1
+     },
+     "quantity": {
+      "value": "9",
+      "words": "9",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "115.09",
+      "words": "$115.09",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1035.81",
+      "words": "$1,035.81",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Cup lids, sleeve of 500",
+      "words": "Cup lids, sleeve of 500",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "84.25",
+      "words": "$84.25",
+      "page": 1
+     },
+     "line_total": {
+      "value": "674.00",
+      "words": "$674.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Labels, roll of 1,000",
+      "words": "Labels, roll of 1,000",
+      "page": 1
+     },
+     "quantity": {
+      "value": "1",
+      "words": "1",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "147.59",
+      "words": "$147.59",
+      "page": 1
+     },
+     "line_total": {
+      "value": "147.59",
+      "words": "$147.59",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Tissue paper ream",
+      "words": "Tissue paper ream",
+      "page": 1
+     },
+     "quantity": {
+      "value": "2",
+      "words": "2",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "37.49",
+      "words": "$37.49",
+      "page": 1
+     },
+     "line_total": {
+      "value": "74.98",
+      "words": "$74.98",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "supplier": {
+     "value": "Larkhythe Packaging Co.",
+     "words": "Larkhythe Packaging Co.",
+     "page": 1
+    },
+    "customer": {
+     "value": "Glintharbor Chandlery LLC",
+     "words": "Glintharbor Chandlery LLC",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "LP-88263",
+     "words": "LP-88263",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-10-13",
+     "words": "October 13, 2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-11-12",
+     "words": "November 12, 2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "2462.18",
+     "words": "$2,462.18",
+     "page": 1
+    },
+    "tax": {
+     "value": "196.97",
+     "words": "$196.97",
+     "page": 1
+    },
+    "total": {
+     "value": "2659.15",
+     "words": "$2,659.15",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Printed carrier bags, 250",
+      "words": "Printed carrier bags, 250",
+      "page": 1
+     },
+     "quantity": {
+      "value": "4",
+      "words": "4",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "37.95",
+      "words": "$37.95",
+      "page": 1
+     },
+     "line_total": {
+      "value": "151.80",
+      "words": "$151.80",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Pallet charge",
+      "words": "Pallet charge",
+      "page": 1
+     },
+     "quantity": {
+      "value": "3",
+      "words": "3",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "126.00",
+      "words": "$126.00",
+      "page": 1
+     },
+     "line_total": {
+      "value": "378.00",
+      "words": "$378.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Kraft boxes, pack of 100",
+      "words": "Kraft boxes, pack of 100",
+      "page": 1
+     },
+     "quantity": {
+      "value": "9",
+      "words": "9",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "115.09",
+      "words": "$115.09",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1035.81",
+      "words": "$1,035.81",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Cup lids, sleeve of 500",
+      "words": "Cup lids, sleeve of 500",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "84.25",
+      "words": "$84.25",
+      "page": 1
+     },
+     "line_total": {
+      "value": "674.00",
+      "words": "$674.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Labels, roll of 1,000",
+      "words": "Labels, roll of 1,000",
+      "page": 1
+     },
+     "quantity": {
+      "value": "1",
+      "words": "1",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "147.59",
+      "words": "$147.59",
+      "page": 1
+     },
+     "line_total": {
+      "value": "147.59",
+      "words": "$147.59",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Tissue paper ream",
+      "words": "Tissue paper ream",
+      "page": 1
+     },
+     "quantity": {
+      "value": "2",
+      "words": "2",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "37.49",
+      "words": "$37.49",
+      "page": 1
+     },
+     "line_total": {
+      "value": "74.98",
+      "words": "$74.98",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5648,
+     "outputTokens": 984
+    },
+    "error": null,
+    "latencyMs": 6328,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5747,
+     "outputTokens": 2044
+    },
+    "error": null,
+    "latencyMs": 8324,
+    "detail": null
+   }
+  ]
+ }
+}

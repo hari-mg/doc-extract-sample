@@ -1,0 +1,1184 @@
+{
+ "id": "d008",
+ "run": 1,
+ "read_at": "2026-12-25T15:47:38+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 22.6,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "3847f30decc609cc54769130da236d350bedae1a3fe0c358f3909b2424dc0b15"
+ },
+ "found": {
+  "type": "bank_statement",
+  "problem": null,
+  "first": {
+   "values": {
+    "bank": {
+     "value": "First Cobblemere Trust",
+     "words": "First Cobblemere Trust",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Sorrelvane Cleaning Services LLC",
+     "words": "Sorrelvane Cleaning Services LLC",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "4102",
+     "words": "4102",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-06-01",
+     "words": "06/01/2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-06-30",
+     "words": "06/30/2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "11136.50",
+     "words": "11,136.50",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "8767.99",
+     "words": "8,767.99",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-06-01",
+      "words": "06/01/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "2772.93",
+      "words": "2,772.93",
+      "page": 1
+     },
+     "balance": {
+      "value": "13909.43",
+      "words": "13,909.43",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-01",
+      "words": "06/01/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement batch 9139 Tallyquill Card Services",
+      "words": "Card settlement batch 9139 Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "2404.76",
+      "words": "2,404.76",
+      "page": 1
+     },
+     "balance": {
+      "value": "16314.19",
+      "words": "16,314.19",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-02",
+      "words": "06/02/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Loan repayment Vellumbrook",
+      "words": "Loan repayment Vellumbrook",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1240.20",
+      "words": "-1,240.20",
+      "page": 1
+     },
+     "balance": {
+      "value": "15073.99",
+      "words": "15,073.99",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-03",
+      "words": "06/03/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1701.72",
+      "words": "-1,701.72",
+      "page": 1
+     },
+     "balance": {
+      "value": "13372.27",
+      "words": "13,372.27",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-04",
+      "words": "06/04/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "2971.38",
+      "words": "2,971.38",
+      "page": 1
+     },
+     "balance": {
+      "value": "16343.65",
+      "words": "16,343.65",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-05",
+      "words": "06/05/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-613.33",
+      "words": "-613.33",
+      "page": 1
+     },
+     "balance": {
+      "value": "15730.32",
+      "words": "15,730.32",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-06",
+      "words": "06/06/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH debit Larkhythe Packaging Co.",
+      "words": "ACH debit Larkhythe Packaging Co.",
+      "page": 1
+     },
+     "amount": {
+      "value": "-2359.37",
+      "words": "-2,359.37",
+      "page": 1
+     },
+     "balance": {
+      "value": "13370.95",
+      "words": "13,370.95",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-07",
+      "words": "06/07/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Glimmerquoin Hotel inv 436",
+      "words": "Payment received Glimmerquoin Hotel inv 436",
+      "page": 1
+     },
+     "amount": {
+      "value": "376.84",
+      "words": "376.84",
+      "page": 1
+     },
+     "balance": {
+      "value": "13747.79",
+      "words": "13,747.79",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-08",
+      "words": "06/08/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Monthly service fee",
+      "words": "Monthly service fee",
+      "page": 1
+     },
+     "amount": {
+      "value": "-28.22",
+      "words": "-28.22",
+      "page": 1
+     },
+     "balance": {
+      "value": "13719.57",
+      "words": "13,719.57",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-08",
+      "words": "06/08/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Glimmerquoin Hotel inv 522",
+      "words": "Payment received Glimmerquoin Hotel inv 522",
+      "page": 1
+     },
+     "amount": {
+      "value": "2853.14",
+      "words": "2,853.14",
+      "page": 1
+     },
+     "balance": {
+      "value": "16572.71",
+      "words": "16,572.71",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-12",
+      "words": "06/12/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Sales tax payment",
+      "words": "Sales tax payment",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1886.05",
+      "words": "-1,886.05",
+      "page": 1
+     },
+     "balance": {
+      "value": "14686.66",
+      "words": "14,686.66",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-12",
+      "words": "06/12/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH debit Millquern Mill Supplies",
+      "words": "ACH debit Millquern Mill Supplies",
+      "page": 1
+     },
+     "amount": {
+      "value": "-2207.71",
+      "words": "-2,207.71",
+      "page": 1
+     },
+     "balance": {
+      "value": "12478.95",
+      "words": "12,478.95",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-12",
+      "words": "06/12/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1605.80",
+      "words": "-1,605.80",
+      "page": 1
+     },
+     "balance": {
+      "value": "10873.15",
+      "words": "10,873.15",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-13",
+      "words": "06/13/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Shop rent Pebblequoin Properties",
+      "words": "Shop rent Pebblequoin Properties",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1632.92",
+      "words": "-1,632.92",
+      "page": 1
+     },
+     "balance": {
+      "value": "9240.23",
+      "words": "9,240.23",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-18",
+      "words": "06/18/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Wickerbeam Telecom broadband",
+      "words": "Wickerbeam Telecom broadband",
+      "page": 1
+     },
+     "amount": {
+      "value": "-118.63",
+      "words": "-118.63",
+      "page": 1
+     },
+     "balance": {
+      "value": "9121.60",
+      "words": "9,121.60",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-18",
+      "words": "06/18/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH debit Millquern Mill Supplies",
+      "words": "ACH debit Millquern Mill Supplies",
+      "page": 1
+     },
+     "amount": {
+      "value": "-2179.10",
+      "words": "-2,179.10",
+      "page": 1
+     },
+     "balance": {
+      "value": "6942.50",
+      "words": "6,942.50",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-20",
+      "words": "06/20/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-164.57",
+      "words": "-164.57",
+      "page": 1
+     },
+     "balance": {
+      "value": "6777.93",
+      "words": "6,777.93",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-22",
+      "words": "06/22/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "3725.29",
+      "words": "3,725.29",
+      "page": 2
+     },
+     "balance": {
+      "value": "10503.22",
+      "words": "10,503.22",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-24",
+      "words": "06/24/2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 2
+     },
+     "amount": {
+      "value": "-300.19",
+      "words": "-300.19",
+      "page": 2
+     },
+     "balance": {
+      "value": "10203.03",
+      "words": "10,203.03",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-24",
+      "words": "06/24/2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 2
+     },
+     "amount": {
+      "value": "1836.75",
+      "words": "1,836.75",
+      "page": 2
+     },
+     "balance": {
+      "value": "12039.78",
+      "words": "12,039.78",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-27",
+      "words": "06/27/2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 2
+     },
+     "amount": {
+      "value": "-365.20",
+      "words": "-365.20",
+      "page": 2
+     },
+     "balance": {
+      "value": "11674.58",
+      "words": "11,674.58",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-28",
+      "words": "06/28/2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Harbourquill Mutual insurance premium",
+      "words": "Harbourquill Mutual insurance premium",
+      "page": 2
+     },
+     "amount": {
+      "value": "-346.25",
+      "words": "-346.25",
+      "page": 2
+     },
+     "balance": {
+      "value": "11328.33",
+      "words": "11,328.33",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-29",
+      "words": "06/29/2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Bill payment Millquern Mill Supplies",
+      "words": "Bill payment Millquern Mill Supplies",
+      "page": 2
+     },
+     "amount": {
+      "value": "-1677.69",
+      "words": "-1,677.69",
+      "page": 2
+     },
+     "balance": {
+      "value": "9650.64",
+      "words": "9,650.64",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-29",
+      "words": "06/29/2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Hearthgrove Water and Power",
+      "words": "Hearthgrove Water and Power",
+      "page": 2
+     },
+     "amount": {
+      "value": "-882.65",
+      "words": "-882.65",
+      "page": 2
+     },
+     "balance": {
+      "value": "8767.99",
+      "words": "8,767.99",
+      "page": 2
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "bank": {
+     "value": "First Cobblemere Trust",
+     "words": "First Cobblemere Trust",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Sorrelvane Cleaning Services LLC",
+     "words": "Sorrelvane Cleaning Services LLC",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "4102",
+     "words": "Account ending 4102",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-06-01",
+     "words": "06/01/2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-06-30",
+     "words": "06/30/2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "11136.50",
+     "words": "11,136.50",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "8767.99",
+     "words": "8,767.99",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-06-01",
+      "words": "06/01/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "2772.93",
+      "words": "2,772.93",
+      "page": 1
+     },
+     "balance": {
+      "value": "13909.43",
+      "words": "13,909.43",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-01",
+      "words": "06/01/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement batch 9139 Tallyquill Card Services",
+      "words": "Card settlement batch 9139 Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "2404.76",
+      "words": "2,404.76",
+      "page": 1
+     },
+     "balance": {
+      "value": "16314.19",
+      "words": "16,314.19",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-02",
+      "words": "06/02/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Loan repayment Vellumbrook",
+      "words": "Loan repayment Vellumbrook",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1240.20",
+      "words": "-1,240.20",
+      "page": 1
+     },
+     "balance": {
+      "value": "15073.99",
+      "words": "15,073.99",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-03",
+      "words": "06/03/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1701.72",
+      "words": "-1,701.72",
+      "page": 1
+     },
+     "balance": {
+      "value": "13372.27",
+      "words": "13,372.27",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-04",
+      "words": "06/04/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "2971.38",
+      "words": "2,971.38",
+      "page": 1
+     },
+     "balance": {
+      "value": "16343.65",
+      "words": "16,343.65",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-05",
+      "words": "06/05/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-613.33",
+      "words": "-613.33",
+      "page": 1
+     },
+     "balance": {
+      "value": "15730.32",
+      "words": "15,730.32",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-06",
+      "words": "06/06/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH debit Larkhythe Packaging Co.",
+      "words": "ACH debit Larkhythe Packaging Co.",
+      "page": 1
+     },
+     "amount": {
+      "value": "-2359.37",
+      "words": "-2,359.37",
+      "page": 1
+     },
+     "balance": {
+      "value": "13370.95",
+      "words": "13,370.95",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-07",
+      "words": "06/07/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Glimmerquoin Hotel inv 436",
+      "words": "Payment received Glimmerquoin Hotel inv 436",
+      "page": 1
+     },
+     "amount": {
+      "value": "376.84",
+      "words": "376.84",
+      "page": 1
+     },
+     "balance": {
+      "value": "13747.79",
+      "words": "13,747.79",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-08",
+      "words": "06/08/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Monthly service fee",
+      "words": "Monthly service fee",
+      "page": 1
+     },
+     "amount": {
+      "value": "-28.22",
+      "words": "-28.22",
+      "page": 1
+     },
+     "balance": {
+      "value": "13719.57",
+      "words": "13,719.57",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-08",
+      "words": "06/08/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Glimmerquoin Hotel inv 522",
+      "words": "Payment received Glimmerquoin Hotel inv 522",
+      "page": 1
+     },
+     "amount": {
+      "value": "2853.14",
+      "words": "2,853.14",
+      "page": 1
+     },
+     "balance": {
+      "value": "16572.71",
+      "words": "16,572.71",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-12",
+      "words": "06/12/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Sales tax payment",
+      "words": "Sales tax payment",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1886.05",
+      "words": "-1,886.05",
+      "page": 1
+     },
+     "balance": {
+      "value": "14686.66",
+      "words": "14,686.66",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-12",
+      "words": "06/12/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH debit Millquern Mill Supplies",
+      "words": "ACH debit Millquern Mill Supplies",
+      "page": 1
+     },
+     "amount": {
+      "value": "-2207.71",
+      "words": "-2,207.71",
+      "page": 1
+     },
+     "balance": {
+      "value": "12478.95",
+      "words": "12,478.95",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-12",
+      "words": "06/12/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1605.80",
+      "words": "-1,605.80",
+      "page": 1
+     },
+     "balance": {
+      "value": "10873.15",
+      "words": "10,873.15",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-13",
+      "words": "06/13/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Shop rent Pebblequoin Properties",
+      "words": "Shop rent Pebblequoin Properties",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1632.92",
+      "words": "-1,632.92",
+      "page": 1
+     },
+     "balance": {
+      "value": "9240.23",
+      "words": "9,240.23",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-18",
+      "words": "06/18/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Wickerbeam Telecom broadband",
+      "words": "Wickerbeam Telecom broadband",
+      "page": 1
+     },
+     "amount": {
+      "value": "-118.63",
+      "words": "-118.63",
+      "page": 1
+     },
+     "balance": {
+      "value": "9121.60",
+      "words": "9,121.60",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-18",
+      "words": "06/18/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH debit Millquern Mill Supplies",
+      "words": "ACH debit Millquern Mill Supplies",
+      "page": 1
+     },
+     "amount": {
+      "value": "-2179.10",
+      "words": "-2,179.10",
+      "page": 1
+     },
+     "balance": {
+      "value": "6942.50",
+      "words": "6,942.50",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-20",
+      "words": "06/20/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-164.57",
+      "words": "-164.57",
+      "page": 1
+     },
+     "balance": {
+      "value": "6777.93",
+      "words": "6,777.93",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-22",
+      "words": "06/22/2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "3725.29",
+      "words": "3,725.29",
+      "page": 2
+     },
+     "balance": {
+      "value": "10503.22",
+      "words": "10,503.22",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-24",
+      "words": "06/24/2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 2
+     },
+     "amount": {
+      "value": "-300.19",
+      "words": "-300.19",
+      "page": 2
+     },
+     "balance": {
+      "value": "10203.03",
+      "words": "10,203.03",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-24",
+      "words": "06/24/2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 2
+     },
+     "amount": {
+      "value": "1836.75",
+      "words": "1,836.75",
+      "page": 2
+     },
+     "balance": {
+      "value": "12039.78",
+      "words": "12,039.78",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-27",
+      "words": "06/27/2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 2
+     },
+     "amount": {
+      "value": "-365.20",
+      "words": "-365.20",
+      "page": 2
+     },
+     "balance": {
+      "value": "11674.58",
+      "words": "11,674.58",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-28",
+      "words": "06/28/2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Harbourquill Mutual insurance premium",
+      "words": "Harbourquill Mutual insurance premium",
+      "page": 2
+     },
+     "amount": {
+      "value": "-346.25",
+      "words": "-346.25",
+      "page": 2
+     },
+     "balance": {
+      "value": "11328.33",
+      "words": "11,328.33",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-29",
+      "words": "06/29/2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Bill payment Millquern Mill Supplies",
+      "words": "Bill payment Millquern Mill Supplies",
+      "page": 2
+     },
+     "amount": {
+      "value": "-1677.69",
+      "words": "-1,677.69",
+      "page": 2
+     },
+     "balance": {
+      "value": "9650.64",
+      "words": "9,650.64",
+      "page": 2
+     }
+    },
+    {
+     "date": {
+      "value": "2026-06-29",
+      "words": "06/29/2026",
+      "page": 2
+     },
+     "description": {
+      "value": "Hearthgrove Water and Power",
+      "words": "Hearthgrove Water and Power",
+      "page": 2
+     },
+     "amount": {
+      "value": "-882.65",
+      "words": "-882.65",
+      "page": 2
+     },
+     "balance": {
+      "value": "8767.99",
+      "words": "8,767.99",
+      "page": 2
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 9252,
+     "outputTokens": 3594
+    },
+    "error": null,
+    "latencyMs": 18652,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 9351,
+     "outputTokens": 6847
+    },
+    "error": null,
+    "latencyMs": 22641,
+    "detail": null
+   }
+  ]
+ }
+}

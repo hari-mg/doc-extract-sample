@@ -1,0 +1,136 @@
+{
+ "id": "d031",
+ "run": 2,
+ "read_at": "2026-12-25T15:59:51+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 5.9,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "a7ff6f68da79541dfcd51b655f81e9cd31f2983240aeca0bebeed9573cd7a6b5"
+ },
+ "found": {
+  "type": "payslip",
+  "problem": null,
+  "first": {
+   "values": {
+    "employer": {
+     "value": "Kettlewisp Auto Repair",
+     "words": "Kettlewisp Auto Repair",
+     "page": 1
+    },
+    "employee": {
+     "value": "Saffi Quastrel",
+     "words": "Saffi Quastrel",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-08-28",
+     "words": "08/28/2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-08-01",
+     "words": "08/01/2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-08-31",
+     "words": "08/31/2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "4325.00",
+     "words": "4,325.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "1301.13",
+     "words": "1,301.13",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "3023.87",
+     "words": "$3,023.87",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "employer": {
+     "value": "Kettlewisp Auto Repair",
+     "words": "Kettlewisp Auto Repair",
+     "page": 1
+    },
+    "employee": {
+     "value": "Saffi Quastrel",
+     "words": "Saffi Quastrel",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-08-28",
+     "words": "08/28/2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-08-01",
+     "words": "08/01/2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-08-31",
+     "words": "08/31/2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "4325.00",
+     "words": "4,325.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "1301.13",
+     "words": "1,301.13",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "3023.87",
+     "words": "$3,023.87",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5576,
+     "outputTokens": 325
+    },
+    "error": null,
+    "latencyMs": 3446,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5676,
+     "outputTokens": 1247
+    },
+    "error": null,
+    "latencyMs": 5866,
+    "detail": null
+   }
+  ]
+ }
+}

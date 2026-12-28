@@ -1,0 +1,156 @@
+{
+ "id": "d033",
+ "run": 2,
+ "read_at": "2026-12-25T16:00:38+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 5.9,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "06ed861299908014c3fa655d2064b3bebc79b68d8168bb5c4d67f5dcbf7e0c68"
+ },
+ "found": {
+  "type": "application_form",
+  "problem": null,
+  "first": {
+   "values": {
+    "business_name": {
+     "value": "Crumbfennel Tea Rooms Inc.",
+     "words": "Crumbfennel Tea Rooms Inc.",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Torben Ombrecht",
+     "words": "Torben Ombrecht",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-10-02",
+     "words": "October 2, 2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "10000",
+     "words": "$10,000",
+     "page": 1
+    },
+    "term_months": {
+     "value": "36",
+     "words": "36",
+     "page": 1
+    },
+    "purpose": {
+     "value": "Premises",
+     "words": "Premises",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "932000",
+     "words": "$932,000",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "2050",
+     "words": "$2,050",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "90500",
+     "words": "$90,500",
+     "page": 1
+    },
+    "signed": {
+     "value": "yes",
+     "words": "SIGNATURE OF APPLICANT",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "business_name": {
+     "value": "Crumbfennel Tea Rooms Inc.",
+     "words": "Crumbfennel Tea Rooms Inc.",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Torben Ombrecht",
+     "words": "Torben Ombrecht",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-10-02",
+     "words": "October 2, 2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "10000.00",
+     "words": "$10,000",
+     "page": 1
+    },
+    "term_months": {
+     "value": "36",
+     "words": "36",
+     "page": 1
+    },
+    "purpose": {
+     "value": "Premises",
+     "words": "Premises",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "932000.00",
+     "words": "$932,000",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "2050.00",
+     "words": "$2,050",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "90500.00",
+     "words": "$90,500",
+     "page": 1
+    },
+    "signed": {
+     "value": "yes",
+     "words": "SIGNATURE OF APPLICANT",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5577,
+     "outputTokens": 390
+    },
+    "error": null,
+    "latencyMs": 4205,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5674,
+     "outputTokens": 1284
+    },
+    "error": null,
+    "latencyMs": 5914,
+    "detail": null
+   }
+  ]
+ }
+}

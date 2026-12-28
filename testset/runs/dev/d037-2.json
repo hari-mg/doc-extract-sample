@@ -1,0 +1,314 @@
+{
+ "id": "d037",
+ "run": 2,
+ "read_at": "2026-12-25T16:02:05+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 9.4,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "fda4894a7888d89a117f7e042bea40f9e07860a519379f00ba5410329ae05db6"
+ },
+ "found": {
+  "type": "invoice",
+  "problem": null,
+  "first": {
+   "values": {
+    "supplier": {
+     "value": "Gorsewick Hygiene Wholesale",
+     "words": "Gorsewick Hygiene Wholesale",
+     "page": 1
+    },
+    "customer": {
+     "value": "Glintharbor Chandlery LLC",
+     "words": "Glintharbor Chandlery LLC",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "GH-37150",
+     "words": "GH-37150",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-11-26",
+     "words": "November 26, 2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-12-10",
+     "words": "December 10, 2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "2929.32",
+     "words": "$2,929.32",
+     "page": 1
+    },
+    "tax": {
+     "value": "234.35",
+     "words": "$234.35",
+     "page": 1
+    },
+    "total": {
+     "value": "3163.67",
+     "words": "$3,163.67",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Blue roll, 6 pack",
+      "words": "Blue roll, 6 pack",
+      "page": 1
+     },
+     "quantity": {
+      "value": "3",
+      "words": "3",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "151.49",
+      "words": "$151.49",
+      "page": 1
+     },
+     "line_total": {
+      "value": "454.47",
+      "words": "$454.47",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Floor cleaner concentrate, 5 L",
+      "words": "Floor cleaner concentrate, 5 L",
+      "page": 1
+     },
+     "quantity": {
+      "value": "3",
+      "words": "3",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "48.59",
+      "words": "$48.59",
+      "page": 1
+     },
+     "line_total": {
+      "value": "145.77",
+      "words": "$145.77",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Bin liners, case",
+      "words": "Bin liners, case",
+      "page": 1
+     },
+     "quantity": {
+      "value": "12",
+      "words": "12",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "121.09",
+      "words": "$121.09",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1453.08",
+      "words": "$1,453.08",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Mop heads, pack of 5",
+      "words": "Mop heads, pack of 5",
+      "page": 1
+     },
+     "quantity": {
+      "value": "6",
+      "words": "6",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "146.00",
+      "words": "$146.00",
+      "page": 1
+     },
+     "line_total": {
+      "value": "876.00",
+      "words": "$876.00",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "supplier": {
+     "value": "Gorsewick Hygiene Wholesale",
+     "words": "Gorsewick Hygiene Wholesale",
+     "page": 1
+    },
+    "customer": {
+     "value": "Glintharbor Chandlery LLC",
+     "words": "Glintharbor Chandlery LLC",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "GH-37150",
+     "words": "GH-37150",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-11-26",
+     "words": "November 26, 2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-12-10",
+     "words": "December 10, 2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "2929.32",
+     "words": "$2,929.32",
+     "page": 1
+    },
+    "tax": {
+     "value": "234.35",
+     "words": "$234.35",
+     "page": 1
+    },
+    "total": {
+     "value": "3163.67",
+     "words": "$3,163.67",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Blue roll, 6 pack",
+      "words": "Blue roll, 6 pack",
+      "page": 1
+     },
+     "quantity": {
+      "value": "3",
+      "words": "3",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "151.49",
+      "words": "$151.49",
+      "page": 1
+     },
+     "line_total": {
+      "value": "454.47",
+      "words": "$454.47",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Floor cleaner concentrate, 5 L",
+      "words": "Floor cleaner concentrate, 5 L",
+      "page": 1
+     },
+     "quantity": {
+      "value": "3",
+      "words": "3",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "48.59",
+      "words": "$48.59",
+      "page": 1
+     },
+     "line_total": {
+      "value": "145.77",
+      "words": "$145.77",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Bin liners, case",
+      "words": "Bin liners, case",
+      "page": 1
+     },
+     "quantity": {
+      "value": "12",
+      "words": "12",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "121.09",
+      "words": "$121.09",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1453.08",
+      "words": "$1,453.08",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Mop heads, pack of 5",
+      "words": "Mop heads, pack of 5",
+      "page": 1
+     },
+     "quantity": {
+      "value": "6",
+      "words": "6",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "146.00",
+      "words": "$146.00",
+      "page": 1
+     },
+     "line_total": {
+      "value": "876.00",
+      "words": "$876.00",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 4383,
+     "outputTokens": 866
+    },
+    "error": null,
+    "latencyMs": 5903,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 4480,
+     "outputTokens": 2314
+    },
+    "error": null,
+    "latencyMs": 9377,
+    "detail": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "id": "d002",
+ "run": 3,
+ "read_at": "2026-12-25T15:43:47+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 7.1,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "515629f172af97d48f1edce0db93763a9653ff98d705f4733b19def04ef2baed"
+ },
+ "found": {
+  "type": "payslip",
+  "problem": null,
+  "first": {
+   "values": {
+    "employer": {
+     "value": "Crumbfennel Tea Rooms Inc.",
+     "words": "Crumbfennel Tea Rooms Inc.",
+     "page": 1
+    },
+    "employee": {
+     "value": "Neris Fennimoor",
+     "words": "Neris Fennimoor",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-08-29",
+     "words": "29 August 2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-08-01",
+     "words": "1 August 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-08-31",
+     "words": "31 August 2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "6505.00",
+     "words": "$6,505.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "1895.46",
+     "words": "$1,895.46",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "4609.54",
+     "words": "$4,609.54",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "employer": {
+     "value": "Crumbfennel Tea Rooms Inc.",
+     "words": "Crumbfennel Tea Rooms Inc.",
+     "page": 1
+    },
+    "employee": {
+     "value": "Neris Fennimoor",
+     "words": "Neris Fennimoor",
+     "page": 1
+    },
+    "pay_date": {
+     "value": "2026-08-29",
+     "words": "29 August 2026",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-08-01",
+     "words": "1 August 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-08-31",
+     "words": "31 August 2026",
+     "page": 1
+    },
+    "gross_pay": {
+     "value": "6505.00",
+     "words": "$6,505.00",
+     "page": 1
+    },
+    "total_deductions": {
+     "value": "1895.46",
+     "words": "$1,895.46",
+     "page": 1
+    },
+    "net_pay": {
+     "value": "4609.54",
+     "words": "$4,609.54",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5648,
+     "outputTokens": 337
+    },
+    "error": null,
+    "latencyMs": 3761,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5747,
+     "outputTokens": 1578
+    },
+    "error": null,
+    "latencyMs": 7135,
+    "detail": null
+   }
+  ]
+ }
+}

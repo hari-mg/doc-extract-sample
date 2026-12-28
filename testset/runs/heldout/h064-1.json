@@ -1,0 +1,226 @@
+{
+ "id": "h064",
+ "run": 1,
+ "read_at": "2026-12-25T16:34:04+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 6.9,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "54271578cbb99390baf09931180f97b4311a89486e3c7108996bfbb4d158a68e"
+ },
+ "found": {
+  "type": "invoice",
+  "problem": null,
+  "first": {
+   "values": {
+    "supplier": {
+     "value": "Larkhythe Packaging Co.",
+     "words": "Larkhythe Packaging Co.",
+     "page": 1
+    },
+    "customer": {
+     "value": "Marrowlark Print Studio",
+     "words": "Marrowlark Print Studio",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "LP68270",
+     "words": "LP68270",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-08-05",
+     "words": "08/05/2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": null,
+     "words": null,
+     "page": 1
+    },
+    "subtotal": {
+     "value": "1829.75",
+     "words": "1,829.75",
+     "page": 1
+    },
+    "tax": {
+     "value": "164.68",
+     "words": "164.68",
+     "page": 1
+    },
+    "total": {
+     "value": "1994.43",
+     "words": "$1,994.43",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Cup lids, sleeve of 500",
+      "words": "Cup lids, sleeve of 500",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "150.75",
+      "words": "150.75",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1206.00",
+      "words": "1,206.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Tissue paper ream",
+      "words": "Tissue paper ream",
+      "page": 1
+     },
+     "quantity": {
+      "value": "5",
+      "words": "5",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "124.75",
+      "words": "124.75",
+      "page": 1
+     },
+     "line_total": {
+      "value": "623.75",
+      "words": "623.75",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "supplier": {
+     "value": "Larkhythe Packaging Co.",
+     "words": "Larkhythe Packaging Co.",
+     "page": 1
+    },
+    "customer": {
+     "value": "Marrowlark Print Studio",
+     "words": "Marrowlark Print Studio",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "LP68270",
+     "words": "LP68270",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-05-08",
+     "words": "08/05/2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": null,
+     "words": null,
+     "page": null
+    },
+    "subtotal": {
+     "value": "1829.75",
+     "words": "1,829.75",
+     "page": 1
+    },
+    "tax": {
+     "value": "164.68",
+     "words": "164.68",
+     "page": 1
+    },
+    "total": {
+     "value": "1994.43",
+     "words": "$1,994.43",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Cup lids, sleeve of 500",
+      "words": "Cup lids, sleeve of 500",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "150.75",
+      "words": "150.75",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1206.00",
+      "words": "1,206.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Tissue paper ream",
+      "words": "Tissue paper ream",
+      "page": 1
+     },
+     "quantity": {
+      "value": "5",
+      "words": "5",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "124.75",
+      "words": "124.75",
+      "page": 1
+     },
+     "line_total": {
+      "value": "623.75",
+      "words": "623.75",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5578,
+     "outputTokens": 744
+    },
+    "error": null,
+    "latencyMs": 5842,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5675,
+     "outputTokens": 1403
+    },
+    "error": null,
+    "latencyMs": 6888,
+    "detail": null
+   }
+  ]
+ }
+}

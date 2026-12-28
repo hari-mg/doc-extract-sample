@@ -1,0 +1,392 @@
+{
+ "id": "h021",
+ "run": 3,
+ "read_at": "2026-12-25T16:13:36+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 8.5,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "62262dad87e939a18e69faddb965b027c85d43d69e00182b8b882e7bcbb5c104"
+ },
+ "found": {
+  "type": "bank_statement",
+  "problem": null,
+  "first": {
+   "values": {
+    "bank": {
+     "value": "Mossgild Bank",
+     "words": "Mossgild Bank",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Amberquoin Pet Grooming",
+     "words": "Amberquoin Pet Grooming",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "6621",
+     "words": "Account •••• 6621",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-08-01",
+     "words": "08-01-2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-08-31",
+     "words": "08-31-2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "2033.27",
+     "words": "$2,033.27",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "9011.28",
+     "words": "$9,011.28",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-08-03",
+      "words": "08-03-2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Plumthatch Grocery inv 781",
+      "words": "Payment received Plumthatch Grocery inv 781",
+      "page": 1
+     },
+     "amount": {
+      "value": "1187.33",
+      "words": "$1,187.33",
+      "page": 1
+     },
+     "balance": {
+      "value": "3220.60",
+      "words": "$3,220.60",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-05",
+      "words": "08-05-2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-370.44",
+      "words": "($370.44)",
+      "page": 1
+     },
+     "balance": {
+      "value": "2850.16",
+      "words": "$2,850.16",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-05",
+      "words": "08-05-2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Plumthatch Grocery inv 333",
+      "words": "Payment received Plumthatch Grocery inv 333",
+      "page": 1
+     },
+     "amount": {
+      "value": "3699.94",
+      "words": "$3,699.94",
+      "page": 1
+     },
+     "balance": {
+      "value": "6550.10",
+      "words": "$6,550.10",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-15",
+      "words": "08-15-2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "1044.63",
+      "words": "$1,044.63",
+      "page": 1
+     },
+     "balance": {
+      "value": "7594.73",
+      "words": "$7,594.73",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-15",
+      "words": "08-15-2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Puddlewright Nursery School inv 780",
+      "words": "Payment received Puddlewright Nursery School inv 780",
+      "page": 1
+     },
+     "amount": {
+      "value": "3223.77",
+      "words": "$3,223.77",
+      "page": 1
+     },
+     "balance": {
+      "value": "10818.50",
+      "words": "$10,818.50",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-16",
+      "words": "08-16-2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1807.22",
+      "words": "($1,807.22)",
+      "page": 1
+     },
+     "balance": {
+      "value": "9011.28",
+      "words": "$9,011.28",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "bank": {
+     "value": "Mossgild Bank",
+     "words": "Mossgild Bank",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Amberquoin Pet Grooming",
+     "words": "Amberquoin Pet Grooming",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "6621",
+     "words": "Account •••• 6621",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-08-01",
+     "words": "08-01-2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-08-31",
+     "words": "08-31-2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "2033.27",
+     "words": "$2,033.27",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "9011.28",
+     "words": "$9,011.28",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-08-03",
+      "words": "08-03-2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Plumthatch Grocery inv 781",
+      "words": "Payment received Plumthatch Grocery inv 781",
+      "page": 1
+     },
+     "amount": {
+      "value": "1187.33",
+      "words": "$1,187.33",
+      "page": 1
+     },
+     "balance": {
+      "value": "3220.60",
+      "words": "$3,220.60",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-05",
+      "words": "08-05-2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-370.44",
+      "words": "($370.44)",
+      "page": 1
+     },
+     "balance": {
+      "value": "2850.16",
+      "words": "$2,850.16",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-05",
+      "words": "08-05-2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Plumthatch Grocery inv 333",
+      "words": "Payment received Plumthatch Grocery inv 333",
+      "page": 1
+     },
+     "amount": {
+      "value": "3699.94",
+      "words": "$3,699.94",
+      "page": 1
+     },
+     "balance": {
+      "value": "6550.10",
+      "words": "$6,550.10",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-15",
+      "words": "08-15-2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "1044.63",
+      "words": "$1,044.63",
+      "page": 1
+     },
+     "balance": {
+      "value": "7594.73",
+      "words": "$7,594.73",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-15",
+      "words": "08-15-2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Puddlewright Nursery School inv 780",
+      "words": "Payment received Puddlewright Nursery School inv 780",
+      "page": 1
+     },
+     "amount": {
+      "value": "3223.77",
+      "words": "$3,223.77",
+      "page": 1
+     },
+     "balance": {
+      "value": "10818.50",
+      "words": "$10,818.50",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-08-16",
+      "words": "08-16-2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1807.22",
+      "words": "($1,807.22)",
+      "page": 1
+     },
+     "balance": {
+      "value": "9011.28",
+      "words": "$9,011.28",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5649,
+     "outputTokens": 1196
+    },
+    "error": null,
+    "latencyMs": 7087,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5747,
+     "outputTokens": 2181
+    },
+    "error": null,
+    "latencyMs": 8481,
+    "detail": null
+   }
+  ]
+ }
+}

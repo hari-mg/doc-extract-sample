@@ -1,0 +1,27 @@
+# One document type: its columns, their shape and the checks that apply.
+# Shapes: text, amount, number, date.
+name = "Loan application form"
+# Read off the page and not printed on it, so "found on the page" never flags it.
+judged = ["signed"]
+
+[values]
+business_name = "text"
+contact_name = "text"
+date = "date"
+amount_asked = "amount"
+term_months = "number"
+purpose = "text"
+yearly_sales = "amount"
+monthly_loan_payments = "amount"
+owner_yearly_pay = "amount"
+signed = "text"
+
+[labels]    # names on screen and in the downloads, where the column's own name does not read well
+term_months = "Term in months"
+monthly_loan_payments = "Loan payments a month"
+owner_yearly_pay = "Owner's yearly pay"
+
+[hints]     # a few words for the reader about a column
+signed = "yes or no"
+purpose = "the words beside the ticked box"
+term_months = "in months"

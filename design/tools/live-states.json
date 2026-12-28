@@ -1,0 +1,809 @@
+{
+ "saved": {
+  "asked": {
+   "page": "h-inv",
+   "blur": 2,
+   "smudge": "values.total"
+  },
+  "result": {
+   "total": 24,
+   "flagged": [
+    {
+     "key": "values.total",
+     "label": "Total",
+     "kind": "blank",
+     "a": null,
+     "b": null,
+     "why": "Neither reading found a value here.",
+     "box": [
+      0.84796,
+      0.6114,
+      0.91914,
+      0.62392
+     ]
+    }
+   ],
+   "sure": [
+    [
+     "Supplier",
+     "Larkhythe Mill Supplies"
+    ],
+    [
+     "Customer",
+     "Barrowquay Bakery"
+    ],
+    [
+     "Invoice number",
+     "LM-20391"
+    ],
+    [
+     "Invoice date",
+     "14 Sep 2026"
+    ],
+    [
+     "Due date",
+     "14 Oct 2026"
+    ],
+    [
+     "Subtotal",
+     "325.90"
+    ],
+    [
+     "Tax",
+     "32.59"
+    ]
+   ],
+   "rows_sure": 16,
+   "second_failed": false,
+   "instructions": false,
+   "readers": [
+    "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "anthropic:claude-haiku-5-5"
+   ]
+  }
+ },
+ "half": {
+  "asked": {
+   "page": "h-inv",
+   "blur": 2,
+   "smudge": "values.total"
+  },
+  "result": {
+   "total": 24,
+   "flagged": [
+    {
+     "key": "values.supplier",
+     "label": "Supplier",
+     "kind": "one",
+     "a": "Larkhythe Mill Supplies",
+     "b": null,
+     "why": "No second reading, sum or page text confirms it.",
+     "box": null
+    },
+    {
+     "key": "values.customer",
+     "label": "Customer",
+     "kind": "one",
+     "a": "Barrowquay Bakery",
+     "b": null,
+     "why": "No second reading, sum or page text confirms it.",
+     "box": [
+      0.08188,
+      0.22477,
+      0.30254,
+      0.24065
+     ]
+    },
+    {
+     "key": "values.invoice_number",
+     "label": "Invoice number",
+     "kind": "one",
+     "a": "LM-20391",
+     "b": null,
+     "why": "No second reading, sum or page text confirms it.",
+     "box": [
+      0.77831,
+      0.19712,
+      0.91708,
+      0.2108
+     ]
+    },
+    {
+     "key": "values.invoice_date",
+     "label": "Invoice date",
+     "kind": "one",
+     "a": "14 Sep 2026",
+     "b": null,
+     "why": "No second reading, sum or page text confirms it.",
+     "box": [
+      0.78758,
+      0.23244,
+      0.91898,
+      0.24849
+     ]
+    },
+    {
+     "key": "values.due_date",
+     "label": "Due date",
+     "kind": "one",
+     "a": "14 Oct 2026",
+     "b": null,
+     "why": "No second reading, sum or page text confirms it.",
+     "box": [
+      0.79287,
+      0.26428,
+      0.91896,
+      0.27719
+     ]
+    },
+    {
+     "key": "values.tax",
+     "label": "Tax",
+     "kind": "one",
+     "a": "32.59",
+     "b": null,
+     "why": "No second reading, sum or page text confirms it.",
+     "box": [
+      0.86114,
+      0.58066,
+      0.91883,
+      0.59295
+     ]
+    },
+    {
+     "key": "values.total",
+     "label": "Total",
+     "kind": "blank",
+     "a": null,
+     "b": null,
+     "why": "No value was found here.",
+     "box": [
+      0.84796,
+      0.6114,
+      0.91914,
+      0.62392
+     ]
+    },
+    {
+     "key": "rows.0.item",
+     "label": "Item, line 1",
+     "kind": "one",
+     "a": "Strong white flour, 16 kg",
+     "b": null,
+     "why": "No second reading, sum or page text confirms it.",
+     "box": [
+      0.08106,
+      0.36048,
+      0.31981,
+      0.37588
+     ]
+    },
+    {
+     "key": "rows.1.item",
+     "label": "Item, line 2",
+     "kind": "one",
+     "a": "Rye flour, 16 kg",
+     "b": null,
+     "why": "No second reading, sum or page text confirms it.",
+     "box": [
+      0.08198,
+      0.40396,
+      0.23475,
+      0.41923
+     ]
+    },
+    {
+     "key": "rows.2.item",
+     "label": "Item, line 3",
+     "kind": "one",
+     "a": "Sea salt, 10 kg",
+     "b": null,
+     "why": "No second reading, sum or page text confirms it.",
+     "box": [
+      0.08106,
+      0.44627,
+      0.22718,
+      0.46168
+     ]
+    },
+    {
+     "key": "rows.3.item",
+     "label": "Item, line 4",
+     "kind": "one",
+     "a": "Paper sacks, 100",
+     "b": null,
+     "why": "No second reading, sum or page text confirms it.",
+     "box": [
+      0.08191,
+      0.48905,
+      0.2528,
+      0.50393
+     ]
+    }
+   ],
+   "sure": [
+    [
+     "Subtotal",
+     "325.90"
+    ]
+   ],
+   "rows_sure": 12,
+   "second_failed": true,
+   "instructions": false,
+   "readers": [
+    "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "anthropic:claude-haiku-5-5"
+   ]
+  }
+ },
+ "poor": {
+  "asked": {
+   "page": "h-inv",
+   "blur": 3,
+   "smudge": "values.total"
+  },
+  "result": {
+   "total": 24,
+   "flagged": [
+    {
+     "key": "values.supplier",
+     "label": "Supplier",
+     "kind": "one",
+     "a": "Larkhythe Mill Supplies",
+     "b": "Larkhythe Mill Supplies",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": null
+    },
+    {
+     "key": "values.customer",
+     "label": "Customer",
+     "kind": "one",
+     "a": "Barrowquay Bakery",
+     "b": "Barrowquay Bakery",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.08188,
+      0.22477,
+      0.30254,
+      0.24065
+     ]
+    },
+    {
+     "key": "values.invoice_number",
+     "label": "Invoice number",
+     "kind": "one",
+     "a": "LM-20391",
+     "b": "LM-20391",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.77831,
+      0.19712,
+      0.91708,
+      0.2108
+     ]
+    },
+    {
+     "key": "values.invoice_date",
+     "label": "Invoice date",
+     "kind": "one",
+     "a": "14 Sep 2026",
+     "b": "14 Sep 2026",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.78758,
+      0.23244,
+      0.91898,
+      0.24849
+     ]
+    },
+    {
+     "key": "values.due_date",
+     "label": "Due date",
+     "kind": "one",
+     "a": "14 Oct 2026",
+     "b": "14 Oct 2026",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.79287,
+      0.26428,
+      0.91896,
+      0.27719
+     ]
+    },
+    {
+     "key": "values.subtotal",
+     "label": "Subtotal",
+     "kind": "one",
+     "a": "325.90",
+     "b": "325.90",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.84791,
+      0.54882,
+      0.91895,
+      0.5611
+     ]
+    },
+    {
+     "key": "values.tax",
+     "label": "Tax",
+     "kind": "one",
+     "a": "32.59",
+     "b": "32.59",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.86114,
+      0.58066,
+      0.91883,
+      0.59295
+     ]
+    },
+    {
+     "key": "values.total",
+     "label": "Total",
+     "kind": "blank",
+     "a": null,
+     "b": null,
+     "why": "Neither reading found a value here.",
+     "box": [
+      0.84796,
+      0.6114,
+      0.91914,
+      0.62392
+     ]
+    },
+    {
+     "key": "rows.0.item",
+     "label": "Item, line 1",
+     "kind": "one",
+     "a": "Strong white flour, 16 kg",
+     "b": "Strong white flour, 16 kg",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.08106,
+      0.36048,
+      0.31981,
+      0.37588
+     ]
+    },
+    {
+     "key": "rows.0.quantity",
+     "label": "Quantity, line 1",
+     "kind": "one",
+     "a": "10",
+     "b": "10",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.59228,
+      0.36109,
+      0.61419,
+      0.37267
+     ]
+    },
+    {
+     "key": "rows.0.unit_price",
+     "label": "Unit price, line 1",
+     "kind": "one",
+     "a": "14.20",
+     "b": "14.20",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.73073,
+      0.36105,
+      0.7839,
+      0.37267
+     ]
+    },
+    {
+     "key": "rows.0.line_total",
+     "label": "Line total, line 1",
+     "kind": "one",
+     "a": "142.00",
+     "b": "142.00",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.85333,
+      0.36105,
+      0.919,
+      0.37267
+     ]
+    },
+    {
+     "key": "rows.1.item",
+     "label": "Item, line 2",
+     "kind": "one",
+     "a": "Rye flour, 16 kg",
+     "b": "Rye flour, 16 kg",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.08198,
+      0.40396,
+      0.23475,
+      0.41923
+     ]
+    },
+    {
+     "key": "rows.1.quantity",
+     "label": "Quantity, line 2",
+     "kind": "one",
+     "a": "8",
+     "b": "8",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.60336,
+      0.40441,
+      0.61418,
+      0.41602
+     ]
+    },
+    {
+     "key": "rows.1.unit_price",
+     "label": "Unit price, line 2",
+     "kind": "one",
+     "a": "16.75",
+     "b": "16.75",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.73073,
+      0.40439,
+      0.7839,
+      0.41599
+     ]
+    },
+    {
+     "key": "rows.1.line_total",
+     "label": "Line total, line 2",
+     "kind": "one",
+     "a": "134.00",
+     "b": "134.00",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.85333,
+      0.40441,
+      0.919,
+      0.41601
+     ]
+    },
+    {
+     "key": "rows.2.item",
+     "label": "Item, line 3",
+     "kind": "one",
+     "a": "Sea salt, 10 kg",
+     "b": "Sea salt, 10 kg",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.08106,
+      0.44627,
+      0.22718,
+      0.46168
+     ]
+    },
+    {
+     "key": "rows.2.quantity",
+     "label": "Quantity, line 3",
+     "kind": "one",
+     "a": "3",
+     "b": "3",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.60318,
+      0.44688,
+      0.61418,
+      0.45847
+     ]
+    },
+    {
+     "key": "rows.2.unit_price",
+     "label": "Unit price, line 3",
+     "kind": "one",
+     "a": "8.90",
+     "b": "8.90",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.7418,
+      0.44686,
+      0.78389,
+      0.45848
+     ]
+    },
+    {
+     "key": "rows.2.line_total",
+     "label": "Line total, line 3",
+     "kind": "one",
+     "a": "26.70",
+     "b": "26.70",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.86439,
+      0.44684,
+      0.91902,
+      0.45847
+     ]
+    },
+    {
+     "key": "rows.3.item",
+     "label": "Item, line 4",
+     "kind": "one",
+     "a": "Paper sacks, 100",
+     "b": "Paper sacks, 100",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.08191,
+      0.48905,
+      0.2528,
+      0.50393
+     ]
+    },
+    {
+     "key": "rows.3.quantity",
+     "label": "Quantity, line 4",
+     "kind": "one",
+     "a": "2",
+     "b": "2",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.60333,
+      0.4893,
+      0.61422,
+      0.50064
+     ]
+    },
+    {
+     "key": "rows.3.unit_price",
+     "label": "Unit price, line 4",
+     "kind": "one",
+     "a": "11.60",
+     "b": "11.60",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.7324,
+      0.4893,
+      0.78391,
+      0.50092
+     ]
+    },
+    {
+     "key": "rows.3.line_total",
+     "label": "Line total, line 4",
+     "kind": "one",
+     "a": "23.20",
+     "b": "23.20",
+     "why": "The page is too blurred, dark or tilted.",
+     "box": [
+      0.86439,
+      0.4893,
+      0.91902,
+      0.50092
+     ]
+    }
+   ],
+   "sure": [],
+   "rows_sure": 0,
+   "second_failed": false,
+   "instructions": false,
+   "readers": [
+    "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "anthropic:claude-haiku-5-5"
+   ]
+  }
+ },
+ "clean": {
+  "asked": {
+   "page": "h-inv"
+  },
+  "result": {
+   "total": 24,
+   "flagged": [],
+   "sure": [
+    [
+     "Supplier",
+     "Larkhythe Mill Supplies"
+    ],
+    [
+     "Customer",
+     "Barrowquay Bakery"
+    ],
+    [
+     "Invoice number",
+     "LM-20391"
+    ],
+    [
+     "Invoice date",
+     "14 Sep 2026"
+    ],
+    [
+     "Due date",
+     "14 Oct 2026"
+    ],
+    [
+     "Subtotal",
+     "325.90"
+    ],
+    [
+     "Tax",
+     "32.59"
+    ],
+    [
+     "Total",
+     "358.49"
+    ]
+   ],
+   "rows_sure": 16,
+   "second_failed": false,
+   "instructions": false,
+   "readers": [
+    "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "anthropic:claude-haiku-5-5"
+   ]
+  }
+ },
+ "sum": {
+  "asked": {
+   "page": "h-inv"
+  },
+  "result": {
+   "total": 24,
+   "flagged": [
+    {
+     "key": "values.subtotal",
+     "label": "Subtotal",
+     "kind": "one",
+     "a": "325.90",
+     "b": "325.90",
+     "why": "A sum it belongs to does not add up.",
+     "box": [
+      0.84791,
+      0.54882,
+      0.91895,
+      0.5611
+     ]
+    },
+    {
+     "key": "values.tax",
+     "label": "Tax",
+     "kind": "one",
+     "a": "32.59",
+     "b": "32.59",
+     "why": "A sum it belongs to does not add up.",
+     "box": [
+      0.86114,
+      0.58066,
+      0.91883,
+      0.59295
+     ]
+    },
+    {
+     "key": "values.total",
+     "label": "Total",
+     "kind": "one",
+     "a": "359.00",
+     "b": "359.00",
+     "why": "A sum it belongs to does not add up. Subtotal plus tax is 358.49.",
+     "box": [
+      0.84796,
+      0.6114,
+      0.91914,
+      0.62392
+     ]
+    }
+   ],
+   "sure": [
+    [
+     "Supplier",
+     "Larkhythe Mill Supplies"
+    ],
+    [
+     "Customer",
+     "Barrowquay Bakery"
+    ],
+    [
+     "Invoice number",
+     "LM-20391"
+    ],
+    [
+     "Invoice date",
+     "14 Sep 2026"
+    ],
+    [
+     "Due date",
+     "14 Oct 2026"
+    ]
+   ],
+   "rows_sure": 16,
+   "second_failed": false,
+   "instructions": false,
+   "readers": [
+    "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "anthropic:claude-haiku-5-5"
+   ]
+  }
+ },
+ "two": {
+  "asked": {
+   "page": "h-inv",
+   "blur": 2
+  },
+  "result": {
+   "total": 24,
+   "flagged": [
+    {
+     "key": "values.invoice_number",
+     "label": "Invoice number",
+     "kind": "two",
+     "a": "LM-20391",
+     "b": "LM-2O391",
+     "why": "The two readings differ.",
+     "box": [
+      0.77831,
+      0.19712,
+      0.91708,
+      0.2108
+     ]
+    }
+   ],
+   "sure": [
+    [
+     "Supplier",
+     "Larkhythe Mill Supplies"
+    ],
+    [
+     "Customer",
+     "Barrowquay Bakery"
+    ],
+    [
+     "Invoice date",
+     "14 Sep 2026"
+    ],
+    [
+     "Due date",
+     "14 Oct 2026"
+    ],
+    [
+     "Subtotal",
+     "325.90"
+    ],
+    [
+     "Tax",
+     "32.59"
+    ],
+    [
+     "Total",
+     "358.49"
+    ]
+   ],
+   "rows_sure": 16,
+   "second_failed": false,
+   "instructions": false,
+   "readers": [
+    "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "anthropic:claude-haiku-5-5"
+   ]
+  }
+ },
+ "unknown": {
+  "asked": {
+   "page": "h-inv",
+   "blur": 3
+  },
+  "result": {
+   "problem": "type_unknown",
+   "readers": [
+    "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "anthropic:claude-haiku-5-5"
+   ]
+  }
+ },
+ "many": {
+  "asked": {
+   "page": "h-inv",
+   "blur": 3
+  },
+  "result": {
+   "problem": "more_than_one",
+   "readers": [
+    "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "anthropic:claude-haiku-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,1611 @@
+{
+ "read_at": "2026-12-24T15:50:02+00:00",
+ "readers": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5"
+ ],
+ "documents": [
+  {
+   "name": "application-form.pdf",
+   "found": {
+    "type": "application_form",
+    "problem": null,
+    "first": {
+     "values": {
+      "business_name": {
+       "value": "Oakenledge Joinery",
+       "words": "Oakenledge Joinery",
+       "page": 1
+      },
+      "contact_name": {
+       "value": "Bram Sollow",
+       "words": "Bram Sollow",
+       "page": 1
+      },
+      "date": {
+       "value": "2026-11-12",
+       "words": "12 Nov 2026",
+       "page": 1
+      },
+      "amount_asked": {
+       "value": "18000",
+       "words": "18,000",
+       "page": 1
+      },
+      "term_months": {
+       "value": "24",
+       "words": "24",
+       "page": 1
+      },
+      "purpose": {
+       "value": "Stock",
+       "words": "Stock",
+       "page": 1
+      },
+      "yearly_sales": {
+       "value": "142000",
+       "words": "142,000",
+       "page": 1
+      },
+      "monthly_loan_payments": {
+       "value": "320",
+       "words": "320",
+       "page": 1
+      },
+      "owner_yearly_pay": {
+       "value": "31200",
+       "words": "31,200",
+       "page": 1
+      },
+      "signed": {
+       "value": "yes",
+       "words": "B. Sollow",
+       "page": 1
+      }
+     },
+     "rows": []
+    },
+    "second": {
+     "values": {
+      "business_name": {
+       "value": "Oakenledge Joinery",
+       "words": "Oakenledge Joinery",
+       "page": 1
+      },
+      "contact_name": {
+       "value": "Bram Sollow",
+       "words": "Bram Sollow",
+       "page": 1
+      },
+      "date": {
+       "value": "2026-11-12",
+       "words": "12 Nov 2026",
+       "page": 1
+      },
+      "amount_asked": {
+       "value": "18000.00",
+       "words": "18,000",
+       "page": 1
+      },
+      "term_months": {
+       "value": "24",
+       "words": "24",
+       "page": 1
+      },
+      "purpose": {
+       "value": "Stock",
+       "words": "Stock",
+       "page": 1
+      },
+      "yearly_sales": {
+       "value": "142000.00",
+       "words": "142,000",
+       "page": 1
+      },
+      "monthly_loan_payments": {
+       "value": "320.00",
+       "words": "320",
+       "page": 1
+      },
+      "owner_yearly_pay": {
+       "value": "31200.00",
+       "words": "31,200",
+       "page": 1
+      },
+      "signed": {
+       "value": "yes",
+       "words": "B. Sollow",
+       "page": 1
+      }
+     },
+     "rows": []
+    },
+    "second_failed": null,
+    "instructions": false,
+    "hidden_pages": [],
+    "calls": [
+     {
+      "reader": "first",
+      "model": "claude-code:claude-sonnet-5-6",
+      "usage": {
+       "inputTokens": 5575,
+       "outputTokens": 355
+      },
+      "error": null,
+      "latencyMs": 3902,
+      "detail": null
+     },
+     {
+      "reader": "second",
+      "model": "claude-code:claude-haiku-5-5",
+      "usage": {
+       "inputTokens": 5675,
+       "outputTokens": 1098
+      },
+      "error": null,
+      "latencyMs": 5851,
+      "detail": null
+     }
+    ]
+   },
+   "places": {},
+   "words": [
+    null
+   ]
+  },
+  {
+   "name": "statement-october.pdf",
+   "found": {
+    "type": "bank_statement",
+    "problem": null,
+    "first": {
+     "values": {
+      "bank": {
+       "value": "Mossgild Bank",
+       "words": "Mossgild Bank",
+       "page": 1
+      },
+      "account_holder": {
+       "value": "Oakenledge Joinery",
+       "words": "Oakenledge Joinery",
+       "page": 1
+      },
+      "account_last4": {
+       "value": "5182",
+       "words": "5182",
+       "page": 1
+      },
+      "period_start": {
+       "value": "2026-10-01",
+       "words": "1 Oct 2026",
+       "page": 1
+      },
+      "period_end": {
+       "value": "2026-10-31",
+       "words": "31 Oct 2026",
+       "page": 1
+      },
+      "opening_balance": {
+       "value": "4120.00",
+       "words": "4,120.00",
+       "page": 1
+      },
+      "closing_balance": {
+       "value": "6224.05",
+       "words": "6,224.05",
+       "page": 1
+      }
+     },
+     "rows": [
+      {
+       "date": {
+        "value": "2026-10-01",
+        "words": "1 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Kitchen fitting, deposit",
+        "words": "Kitchen fitting, deposit",
+        "page": 1
+       },
+       "amount": {
+        "value": "2400.00",
+        "words": "2,400.00",
+        "page": 1
+       },
+       "balance": {
+        "value": "6520.00",
+        "words": "6,520.00",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-05",
+        "words": "5 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Pennywether Timber",
+        "words": "Pennywether Timber",
+        "page": 1
+       },
+       "amount": {
+        "value": "-1299.10",
+        "words": "-1,299.10",
+        "page": 1
+       },
+       "balance": {
+        "value": "5220.90",
+        "words": "5,220.90",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-09",
+        "words": "9 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Shelving order",
+        "words": "Shelving order",
+        "page": 1
+       },
+       "amount": {
+        "value": "865.50",
+        "words": "865.50",
+        "page": 1
+       },
+       "balance": {
+        "value": "6086.40",
+        "words": "6,086.40",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-14",
+        "words": "14 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Loan payment",
+        "words": "Loan payment",
+        "page": 1
+       },
+       "amount": {
+        "value": "-320.00",
+        "words": "-320.00",
+        "page": 1
+       },
+       "balance": {
+        "value": "5766.40",
+        "words": "5,766.40",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-20",
+        "words": "20 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Workshop rent",
+        "words": "Workshop rent",
+        "page": 1
+       },
+       "amount": {
+        "value": "-900.00",
+        "words": "-900.00",
+        "page": 1
+       },
+       "balance": {
+        "value": "4866.40",
+        "words": "4,866.40",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-23",
+        "words": "23 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Kitchen fitting, balance",
+        "words": "Kitchen fitting, balance",
+        "page": 1
+       },
+       "amount": {
+        "value": "3650.00",
+        "words": "3,650.00",
+        "page": 1
+       },
+       "balance": {
+        "value": "8516.40",
+        "words": "8,516.40",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-28",
+        "words": "28 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Electricity",
+        "words": "Electricity",
+        "page": 1
+       },
+       "amount": {
+        "value": "-184.35",
+        "words": "-184.35",
+        "page": 1
+       },
+       "balance": {
+        "value": "8332.05",
+        "words": "8,332.05",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-30",
+        "words": "30 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Wages",
+        "words": "Wages",
+        "page": 1
+       },
+       "amount": {
+        "value": "-2108.00",
+        "words": "-2,108.00",
+        "page": 1
+       },
+       "balance": {
+        "value": "6224.05",
+        "words": "6,224.05",
+        "page": 1
+       }
+      }
+     ]
+    },
+    "second": {
+     "values": {
+      "bank": {
+       "value": "Mossgild Bank",
+       "words": "Mossgild Bank",
+       "page": 1
+      },
+      "account_holder": {
+       "value": "Oakenledge Joinery",
+       "words": "Oakenledge Joinery",
+       "page": 1
+      },
+      "account_last4": {
+       "value": "5182",
+       "words": "5182",
+       "page": 1
+      },
+      "period_start": {
+       "value": "2026-10-01",
+       "words": "1 Oct 2026",
+       "page": 1
+      },
+      "period_end": {
+       "value": "2026-10-31",
+       "words": "31 Oct 2026",
+       "page": 1
+      },
+      "opening_balance": {
+       "value": "4120.00",
+       "words": "4,120.00",
+       "page": 1
+      },
+      "closing_balance": {
+       "value": "6224.05",
+       "words": "6,224.05",
+       "page": 1
+      }
+     },
+     "rows": [
+      {
+       "date": {
+        "value": "2026-10-01",
+        "words": "1 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Kitchen fitting, deposit",
+        "words": "Kitchen fitting, deposit",
+        "page": 1
+       },
+       "amount": {
+        "value": "2400.00",
+        "words": "2,400.00",
+        "page": 1
+       },
+       "balance": {
+        "value": "6520.00",
+        "words": "6,520.00",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-05",
+        "words": "5 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Pennywether Timber",
+        "words": "Pennywether Timber",
+        "page": 1
+       },
+       "amount": {
+        "value": "-1299.10",
+        "words": "-1,299.10",
+        "page": 1
+       },
+       "balance": {
+        "value": "5220.90",
+        "words": "5,220.90",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-09",
+        "words": "9 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Shelving order",
+        "words": "Shelving order",
+        "page": 1
+       },
+       "amount": {
+        "value": "865.50",
+        "words": "865.50",
+        "page": 1
+       },
+       "balance": {
+        "value": "6086.40",
+        "words": "6,086.40",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-14",
+        "words": "14 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Loan payment",
+        "words": "Loan payment",
+        "page": 1
+       },
+       "amount": {
+        "value": "-320.00",
+        "words": "-320.00",
+        "page": 1
+       },
+       "balance": {
+        "value": "5766.40",
+        "words": "5,766.40",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-20",
+        "words": "20 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Workshop rent",
+        "words": "Workshop rent",
+        "page": 1
+       },
+       "amount": {
+        "value": "-900.00",
+        "words": "-900.00",
+        "page": 1
+       },
+       "balance": {
+        "value": "4866.40",
+        "words": "4,866.40",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-23",
+        "words": "23 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Kitchen fitting, balance",
+        "words": "Kitchen fitting, balance",
+        "page": 1
+       },
+       "amount": {
+        "value": "3650.00",
+        "words": "3,650.00",
+        "page": 1
+       },
+       "balance": {
+        "value": "8516.40",
+        "words": "8,516.40",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-28",
+        "words": "28 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Electricity",
+        "words": "Electricity",
+        "page": 1
+       },
+       "amount": {
+        "value": "-184.35",
+        "words": "-184.35",
+        "page": 1
+       },
+       "balance": {
+        "value": "8332.05",
+        "words": "8,332.05",
+        "page": 1
+       }
+      },
+      {
+       "date": {
+        "value": "2026-10-30",
+        "words": "30 Oct 2026",
+        "page": 1
+       },
+       "description": {
+        "value": "Wages",
+        "words": "Wages",
+        "page": 1
+       },
+       "amount": {
+        "value": "-2108.00",
+        "words": "-2,108.00",
+        "page": 1
+       },
+       "balance": {
+        "value": "6224.05",
+        "words": "6,224.05",
+        "page": 1
+       }
+      }
+     ]
+    },
+    "second_failed": null,
+    "instructions": false,
+    "hidden_pages": [],
+    "calls": [
+     {
+      "reader": "first",
+      "model": "claude-code:claude-sonnet-5-6",
+      "usage": {
+       "inputTokens": 5577,
+       "outputTokens": 1361
+      },
+      "error": null,
+      "latencyMs": 8898,
+      "detail": null
+     },
+     {
+      "reader": "second",
+      "model": "claude-code:claude-haiku-5-5",
+      "usage": {
+       "inputTokens": 5674,
+       "outputTokens": 2720
+      },
+      "error": null,
+      "latencyMs": 10565,
+      "detail": null
+     }
+    ]
+   },
+   "places": {
+    "rows.0.date": {
+     "page": 1,
+     "box": [
+      0.079,
+      0.318,
+      0.185,
+      0.333
+     ],
+     "by": "model"
+    },
+    "rows.6.balance": {
+     "page": 1,
+     "box": [
+      0.833,
+      0.569,
+      0.921,
+      0.585
+     ],
+     "by": "model"
+    },
+    "rows.7.amount": {
+     "page": 1,
+     "box": [
+      0.683,
+      0.612,
+      0.78,
+      0.628
+     ],
+     "by": "model"
+    }
+   },
+   "words": [
+    "Mossgild Bank   Business account statement\nAccount holder   Period\nOakenledge Joinery   1 Oct 2026 to 31 Oct 2026\nAccount ending   Opening balance\n5182   4,120.00\nDate   Description   Amount   Balance\n1 Oct 2026   Kitchen fitting, deposit   2,400.00   6,520.00\n5 Oct 2026   Pennywether Timber   -1,299.10   5,220.90\n9 Oct 2026   Shelving order   865.50   6,086.40\n14 Oct 2026   Loan payment   -320.00   5,766.40\n20 Oct 2026   Workshop rent   -900.00   4,866.40\n23 Oct 2026   Kitchen fitting, balance   3,650.00   8,516.40\n28 Oct 2026   Electricity   -184.35   8,332.05\n30 Oct 2026   Wages   -2,108.00   6,224.05\nClosing balance   6,224.05\nSample project, made-up data"
+   ]
+  },
+  {
+   "name": "invoice-timber.pdf",
+   "found": {
+    "type": "invoice",
+    "problem": null,
+    "first": {
+     "values": {
+      "supplier": {
+       "value": "Pennywether Timber",
+       "words": "Pennywether Timber",
+       "page": 1
+      },
+      "customer": {
+       "value": "Oakenledge Joinery",
+       "words": "Oakenledge Joinery",
+       "page": 1
+      },
+      "invoice_number": {
+       "value": "PT-3381",
+       "words": "PT-3381",
+       "page": 1
+      },
+      "invoice_date": {
+       "value": "2026-10-07",
+       "words": "7 Oct 2026",
+       "page": 1
+      },
+      "due_date": {
+       "value": "2026-11-06",
+       "words": "6 Nov 2026",
+       "page": 1
+      },
+      "subtotal": {
+       "value": "1181.00",
+       "words": "1,181.00",
+       "page": 1
+      },
+      "tax": {
+       "value": "118.10",
+       "words": "118.10",
+       "page": 1
+      },
+      "total": {
+       "value": "1299.10",
+       "words": "1,299.10",
+       "page": 1
+      }
+     },
+     "rows": [
+      {
+       "item": {
+        "value": "Oak board, planed all round, 2.4 m x 200 mm x 27 mm",
+        "words": "Oak board, planed all round, 2.4 m x 200 mm x 27 mm",
+        "page": 1
+       },
+       "quantity": {
+        "value": "14",
+        "words": "14",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "46.50",
+        "words": "46.50",
+        "page": 1
+       },
+       "line_total": {
+        "value": "651.00",
+        "words": "651.00",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Ash board, rough sawn, 3 m x 150 mm x 32 mm",
+        "words": "Ash board, rough sawn, 3 m x 150 mm x 32 mm",
+        "page": 1
+       },
+       "quantity": {
+        "value": "10",
+        "words": "10",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "38.20",
+        "words": "38.20",
+        "page": 1
+       },
+       "line_total": {
+        "value": "382.00",
+        "words": "382.00",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Wood glue, 5 kg",
+        "words": "Wood glue, 5 kg",
+        "page": 1
+       },
+       "quantity": {
+        "value": "4",
+        "words": "4",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "22.75",
+        "words": "22.75",
+        "page": 1
+       },
+       "line_total": {
+        "value": "91.00",
+        "words": "91.00",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Brass screws, box of 200",
+        "words": "Brass screws, box of 200",
+        "page": 1
+       },
+       "quantity": {
+        "value": "6",
+        "words": "6",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "9.50",
+        "words": "9.50",
+        "page": 1
+       },
+       "line_total": {
+        "value": "57.00",
+        "words": "57.00",
+        "page": 1
+       }
+      }
+     ]
+    },
+    "second": {
+     "values": {
+      "supplier": {
+       "value": "Pennywether Timber",
+       "words": "Pennywether Timber",
+       "page": 1
+      },
+      "customer": {
+       "value": "Oakenledge Joinery",
+       "words": "Oakenledge Joinery",
+       "page": 1
+      },
+      "invoice_number": {
+       "value": "PT-3381",
+       "words": "PT-3381",
+       "page": 1
+      },
+      "invoice_date": {
+       "value": "2026-10-07",
+       "words": "7 Oct 2026",
+       "page": 1
+      },
+      "due_date": {
+       "value": "2026-11-06",
+       "words": "6 Nov 2026",
+       "page": 1
+      },
+      "subtotal": {
+       "value": "1181.00",
+       "words": "1,181.00",
+       "page": 1
+      },
+      "tax": {
+       "value": "118.10",
+       "words": "118.10",
+       "page": 1
+      },
+      "total": {
+       "value": "1299.10",
+       "words": "1,299.10",
+       "page": 1
+      }
+     },
+     "rows": [
+      {
+       "item": {
+        "value": "Oak board, planed all round, 2.4 m x 200 mm x 27 mm",
+        "words": "Oak board, planed all round, 2.4 m x 200 mm x 27 mm",
+        "page": 1
+       },
+       "quantity": {
+        "value": "14",
+        "words": "14",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "46.50",
+        "words": "46.50",
+        "page": 1
+       },
+       "line_total": {
+        "value": "651.00",
+        "words": "651.00",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Ash board, rough sawn, 3 m x 150 mm x 32 mm",
+        "words": "Ash board, rough sawn, 3 m x 150 mm x 32 mm",
+        "page": 1
+       },
+       "quantity": {
+        "value": "10",
+        "words": "10",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "38.20",
+        "words": "38.20",
+        "page": 1
+       },
+       "line_total": {
+        "value": "382.00",
+        "words": "382.00",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Wood glue, 5 kg",
+        "words": "Wood glue, 5 kg",
+        "page": 1
+       },
+       "quantity": {
+        "value": "4",
+        "words": "4",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "22.75",
+        "words": "22.75",
+        "page": 1
+       },
+       "line_total": {
+        "value": "91.00",
+        "words": "91.00",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Brass screws, box of 200",
+        "words": "Brass screws, box of 200",
+        "page": 1
+       },
+       "quantity": {
+        "value": "6",
+        "words": "6",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "9.50",
+        "words": "9.50",
+        "page": 1
+       },
+       "line_total": {
+        "value": "57.00",
+        "words": "57.00",
+        "page": 1
+       }
+      }
+     ]
+    },
+    "second_failed": null,
+    "instructions": false,
+    "hidden_pages": [],
+    "calls": [
+     {
+      "reader": "first",
+      "model": "claude-code:claude-sonnet-5-6",
+      "usage": {
+       "inputTokens": 5577,
+       "outputTokens": 892
+      },
+      "error": null,
+      "latencyMs": 5856,
+      "detail": null
+     },
+     {
+      "reader": "second",
+      "model": "claude-code:claude-haiku-5-5",
+      "usage": {
+       "inputTokens": 5674,
+       "outputTokens": 1895
+      },
+      "error": null,
+      "latencyMs": 7560,
+      "detail": null
+     }
+    ]
+   },
+   "places": {},
+   "words": [
+    null
+   ]
+  },
+  {
+   "name": "invoice-fixings.pdf",
+   "found": {
+    "type": "invoice",
+    "problem": null,
+    "first": {
+     "values": {
+      "supplier": {
+       "value": "Pennywether Timber",
+       "words": "Pennywether Timber",
+       "page": 1
+      },
+      "customer": {
+       "value": "Oakenledge Joinery",
+       "words": "Oakenledge Joinery",
+       "page": 1
+      },
+      "invoice_number": {
+       "value": "PT-3402",
+       "words": "PT-3402",
+       "page": 1
+      },
+      "invoice_date": {
+       "value": "2026-10-21",
+       "words": "21 Oct 2026",
+       "page": 1
+      },
+      "due_date": {
+       "value": "2026-11-20",
+       "words": "20 Nov 2026",
+       "page": 1
+      },
+      "subtotal": {
+       "value": "389.00",
+       "words": "389.00",
+       "page": 1
+      },
+      "tax": {
+       "value": "38.90",
+       "words": "38.90",
+       "page": 1
+      },
+      "total": {
+       "value": "427.90",
+       "words": "427.90",
+       "page": 1
+      }
+     },
+     "rows": [
+      {
+       "item": {
+        "value": "Pine batten, 2.4 m",
+        "words": "Pine batten, 2.4 m",
+        "page": 1
+       },
+       "quantity": {
+        "value": "30",
+        "words": "30",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "3.20",
+        "words": "3.20",
+        "page": 1
+       },
+       "line_total": {
+        "value": "96.00",
+        "words": "96.00",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Wood screws, box of 500",
+        "words": "Wood screws, box of 500",
+        "page": 1
+       },
+       "quantity": {
+        "value": "8",
+        "words": "8",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "12.50",
+        "words": "12.50",
+        "page": 1
+       },
+       "line_total": {
+        "value": "100.00",
+        "words": "100.00",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Wood glue, 5 kg",
+        "words": "Wood glue, 5 kg",
+        "page": 1
+       },
+       "quantity": {
+        "value": "4",
+        "words": "4",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "22.75",
+        "words": "22.75",
+        "page": 1
+       },
+       "line_total": {
+        "value": "91.00",
+        "words": "91.00",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Brass screws, box of 200",
+        "words": "Brass screws, box of 200",
+        "page": 1
+       },
+       "quantity": {
+        "value": "6",
+        "words": "6",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "9.50",
+        "words": "9.50",
+        "page": 1
+       },
+       "line_total": {
+        "value": "57.00",
+        "words": "57.00",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Delivery, one pallet",
+        "words": "Delivery, one pallet",
+        "page": 1
+       },
+       "quantity": {
+        "value": "1",
+        "words": "1",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "45.00",
+        "words": "45.00",
+        "page": 1
+       },
+       "line_total": {
+        "value": "45.00",
+        "words": "45.00",
+        "page": 1
+       }
+      }
+     ]
+    },
+    "second": {
+     "values": {
+      "supplier": {
+       "value": "Pennywether Timber",
+       "words": "Pennywether Timber",
+       "page": 1
+      },
+      "customer": {
+       "value": "Oakenledge Joinery",
+       "words": "Oakenledge Joinery",
+       "page": 1
+      },
+      "invoice_number": {
+       "value": "PT-3402",
+       "words": "PT-3402",
+       "page": 1
+      },
+      "invoice_date": {
+       "value": "2026-10-21",
+       "words": "21 Oct 2026",
+       "page": 1
+      },
+      "due_date": {
+       "value": "2026-11-20",
+       "words": "20 Nov 2026",
+       "page": 1
+      },
+      "subtotal": {
+       "value": "389.00",
+       "words": "389.00",
+       "page": 1
+      },
+      "tax": {
+       "value": "38.90",
+       "words": "38.90",
+       "page": 1
+      },
+      "total": {
+       "value": "427.90",
+       "words": "427.90",
+       "page": 1
+      }
+     },
+     "rows": [
+      {
+       "item": {
+        "value": "Pine batten, 2.4 m",
+        "words": "Pine batten, 2.4 m",
+        "page": 1
+       },
+       "quantity": {
+        "value": "30",
+        "words": "30",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "3.20",
+        "words": "3.20",
+        "page": 1
+       },
+       "line_total": {
+        "value": "96.00",
+        "words": "96.00",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Wood screws, box of 500",
+        "words": "Wood screws, box of 500",
+        "page": 1
+       },
+       "quantity": {
+        "value": "8",
+        "words": "8",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "12.50",
+        "words": "12.50",
+        "page": 1
+       },
+       "line_total": {
+        "value": "100.00",
+        "words": "100.00",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Wood glue, 5 kg",
+        "words": "Wood glue, 5 kg",
+        "page": 1
+       },
+       "quantity": {
+        "value": "4",
+        "words": "4",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "22.75",
+        "words": "22.75",
+        "page": 1
+       },
+       "line_total": {
+        "value": "91.00",
+        "words": "91.00",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Brass screws, box of 200",
+        "words": "Brass screws, box of 200",
+        "page": 1
+       },
+       "quantity": {
+        "value": "6",
+        "words": "6",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "9.50",
+        "words": "9.50",
+        "page": 1
+       },
+       "line_total": {
+        "value": "57.00",
+        "words": "57.00",
+        "page": 1
+       }
+      },
+      {
+       "item": {
+        "value": "Delivery, one pallet",
+        "words": "Delivery, one pallet",
+        "page": 1
+       },
+       "quantity": {
+        "value": "1",
+        "words": "1",
+        "page": 1
+       },
+       "unit_price": {
+        "value": "45.00",
+        "words": "45.00",
+        "page": 1
+       },
+       "line_total": {
+        "value": "45.00",
+        "words": "45.00",
+        "page": 1
+       }
+      }
+     ]
+    },
+    "second_failed": null,
+    "instructions": false,
+    "hidden_pages": [],
+    "calls": [
+     {
+      "reader": "first",
+      "model": "claude-code:claude-sonnet-5-6",
+      "usage": {
+       "inputTokens": 5577,
+       "outputTokens": 945
+      },
+      "error": null,
+      "latencyMs": 6348,
+      "detail": null
+     },
+     {
+      "reader": "second",
+      "model": "claude-code:claude-haiku-5-5",
+      "usage": {
+       "inputTokens": 5675,
+       "outputTokens": 1641
+      },
+      "error": null,
+      "latencyMs": 6757,
+      "detail": null
+     }
+    ]
+   },
+   "places": {
+    "values.invoice_date": {
+     "page": 1,
+     "box": [
+      0.788,
+      0.225,
+      0.918,
+      0.241
+     ],
+     "by": "model"
+    },
+    "rows.0.item": {
+     "page": 1,
+     "box": [
+      0.08,
+      0.356,
+      0.261,
+      0.372
+     ],
+     "by": "model"
+    },
+    "rows.2.line_total": {
+     "page": 1,
+     "box": [
+      0.863,
+      0.438,
+      0.919,
+      0.453
+     ],
+     "by": "model"
+    },
+    "rows.4.unit_price": {
+     "page": 1,
+     "box": [
+      0.741,
+      0.524,
+      0.797,
+      0.539
+     ],
+     "by": "model"
+    }
+   },
+   "words": [
+    "Pennywether\nTimber\nBoards and fixings for joiners\nINVOICE\nBill to\nOakenledge Joinery\n2 Ledge Lane\nInvoice no.   PT-3402\nDate   21 Oct 2026\nDue   20 Nov 2026\nItem   Qty   Unit price   Total\nPine batten, 2.4 m   30   3.20   96.00\nWood screws, box of 500   8   12.50   100.00\nWood glue, 5 kg   4   22.75   91.00\nBrass screws, box of 200   6   9.50   57.00\nDelivery, one pallet   1   45.00   45.00\nSubtotal   389.00\nTax 10%   38.90\nTotal due   427.90\nSample project, made-up data"
+   ]
+  },
+  {
+   "name": "scan-0042.jpg",
+   "found": {
+    "type": null,
+    "problem": "type_unknown",
+    "first": null,
+    "second": null,
+    "second_failed": null,
+    "instructions": false,
+    "hidden_pages": [],
+    "calls": [
+     {
+      "reader": "first",
+      "model": "claude-code:claude-sonnet-5-6",
+      "usage": {
+       "inputTokens": 5405,
+       "outputTokens": 683
+      },
+      "error": null,
+      "latencyMs": 5876,
+      "detail": null
+     },
+     {
+      "reader": "second",
+      "model": "claude-code:claude-haiku-5-5",
+      "usage": {
+       "inputTokens": 5502,
+       "outputTokens": 492
+      },
+      "error": null,
+      "latencyMs": 3491,
+      "detail": null
+     }
+    ]
+   },
+   "places": {},
+   "sorted_on_try": 1,
+   "as": {
+    "invoice": {
+     "type": "invoice",
+     "problem": null,
+     "first": {
+      "values": {
+       "supplier": {
+        "value": "Quay Lane Blade Sharpening",
+        "words": "Quay Lane Blade Sharpening",
+        "page": 1
+       },
+       "customer": {
+        "value": "Oakenledge Joinery",
+        "words": "Oakenledge Joinery",
+        "page": 1
+       },
+       "invoice_number": {
+        "value": "QL-077",
+        "words": "QL-077",
+        "page": 1
+       },
+       "invoice_date": {
+        "value": null,
+        "words": null,
+        "page": null
+       },
+       "due_date": {
+        "value": "2026-11-18",
+        "words": "18 Nov 2026",
+        "page": 1
+       },
+       "subtotal": {
+        "value": "164.00",
+        "words": "164.00",
+        "page": 1
+       },
+       "tax": {
+        "value": "16.40",
+        "words": "16.40",
+        "page": 1
+       },
+       "total": {
+        "value": "180.40",
+        "words": "180.40",
+        "page": 1
+       }
+      },
+      "rows": [
+       {
+        "item": {
+         "value": "Circular blades",
+         "words": "Circular blades",
+         "page": 1
+        },
+        "quantity": {
+         "value": "12",
+         "words": "12",
+         "page": 1
+        },
+        "unit_price": {
+         "value": "9.00",
+         "words": "9.00",
+         "page": 1
+        },
+        "line_total": {
+         "value": "108.00",
+         "words": "108.00",
+         "page": 1
+        }
+       },
+       {
+        "item": {
+         "value": "Planer knives",
+         "words": "Planer knives",
+         "page": 1
+        },
+        "quantity": {
+         "value": "4",
+         "words": "4",
+         "page": 1
+        },
+        "unit_price": {
+         "value": "14.00",
+         "words": "14.00",
+         "page": 1
+        },
+        "line_total": {
+         "value": "56.00",
+         "words": "56.00",
+         "page": 1
+        }
+       }
+      ]
+     },
+     "second": {
+      "values": {
+       "supplier": {
+        "value": "Quay Lane Blade Sharpening",
+        "words": "Quay Lane Blade Sharpening",
+        "page": 1
+       },
+       "customer": {
+        "value": "Oakenledge Joinery",
+        "words": "Oakenledge Joinery",
+        "page": 1
+       },
+       "invoice_number": {
+        "value": "QL-077",
+        "words": "QL-077",
+        "page": 1
+       },
+       "invoice_date": {
+        "value": null,
+        "words": null,
+        "page": null
+       },
+       "due_date": {
+        "value": "2026-11-18",
+        "words": "18 Nov 2026",
+        "page": 1
+       },
+       "subtotal": {
+        "value": "164.00",
+        "words": "164.00",
+        "page": 1
+       },
+       "tax": {
+        "value": "16.40",
+        "words": "16.40",
+        "page": 1
+       },
+       "total": {
+        "value": "180.40",
+        "words": "180.40",
+        "page": 1
+       }
+      },
+      "rows": [
+       {
+        "item": {
+         "value": "Circular blades",
+         "words": "Circular blades",
+         "page": 1
+        },
+        "quantity": {
+         "value": "12",
+         "words": "12",
+         "page": 1
+        },
+        "unit_price": {
+         "value": "9.00",
+         "words": "9.00",
+         "page": 1
+        },
+        "line_total": {
+         "value": "108.00",
+         "words": "108.00",
+         "page": 1
+        }
+       },
+       {
+        "item": {
+         "value": "Planer knives",
+         "words": "Planer knives",
+         "page": 1
+        },
+        "quantity": {
+         "value": "4",
+         "words": "4",
+         "page": 1
+        },
+        "unit_price": {
+         "value": "14.00",
+         "words": "14.00",
+         "page": 1
+        },
+        "line_total": {
+         "value": "56.00",
+         "words": "56.00",
+         "page": 1
+        }
+       }
+      ]
+     },
+     "second_failed": null,
+     "instructions": false,
+     "hidden_pages": [],
+     "calls": [
+      {
+       "reader": "first",
+       "model": "claude-code:claude-sonnet-5-6",
+       "usage": {
+        "inputTokens": 4962,
+        "outputTokens": 729
+       },
+       "error": null,
+       "latencyMs": 5508,
+       "detail": null
+      },
+      {
+       "reader": "second",
+       "model": "claude-code:claude-haiku-5-5",
+       "usage": {
+        "inputTokens": 5063,
+        "outputTokens": 1910
+       },
+       "error": null,
+       "latencyMs": 8522,
+       "detail": null
+      }
+     ]
+    }
+   },
+   "words": [
+    "Quay Lane\nBlade Sharpening\nRequest for payment\nTo Oakenledge Joinery\nFor work finished on 19 Oct 2026:\nSharpening\nCircular blades, 12 at 9.00, comes to 108.00\nPlaner knives, 4 at 14.00, comes to 56.00\nWhat you owe\nWork 164.00, tax 16.40, together 180.40\nPlease pay by 18 Nov 2026 and quote QL-077.\nSample project, made-up data"
+   ]
+  }
+ ]
+}

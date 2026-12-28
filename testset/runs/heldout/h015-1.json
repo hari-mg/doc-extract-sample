@@ -1,0 +1,156 @@
+{
+ "id": "h015",
+ "run": 1,
+ "read_at": "2026-12-25T16:10:09+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 6.7,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "91b1f0e030dd6734793fd366d14897846a99ec0345e1ffd8255954e3f6a1cd5a"
+ },
+ "found": {
+  "type": "application_form",
+  "problem": null,
+  "first": {
+   "values": {
+    "business_name": {
+     "value": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+     "words": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Maelis Thrennet",
+     "words": "Maelis Thrennet",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-11-05",
+     "words": "5 Nov 2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "56500.00",
+     "words": "$56,500.00",
+     "page": 1
+    },
+    "term_months": {
+     "value": "48",
+     "words": "48",
+     "page": 1
+    },
+    "purpose": {
+     "value": "Vehicle purchase",
+     "words": "Vehicle purchase",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "247500.00",
+     "words": "$247,500.00",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "3400.00",
+     "words": "$3,400.00",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "41000.00",
+     "words": "$41,000.00",
+     "page": 1
+    },
+    "signed": {
+     "value": "no",
+     "words": "Authorised signature",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second": {
+   "values": {
+    "business_name": {
+     "value": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+     "words": "Bramblecask and Daughters Specialty Provisions and Catering Company",
+     "page": 1
+    },
+    "contact_name": {
+     "value": "Maelis Thrennet",
+     "words": "Maelis Thrennet",
+     "page": 1
+    },
+    "date": {
+     "value": "2026-11-05",
+     "words": "5 Nov 2026",
+     "page": 1
+    },
+    "amount_asked": {
+     "value": "56500.00",
+     "words": "$56,500.00",
+     "page": 1
+    },
+    "term_months": {
+     "value": "48",
+     "words": "48",
+     "page": 1
+    },
+    "purpose": {
+     "value": "Vehicle purchase",
+     "words": "Vehicle purchase",
+     "page": 1
+    },
+    "yearly_sales": {
+     "value": "247500.00",
+     "words": "$247,500.00",
+     "page": 1
+    },
+    "monthly_loan_payments": {
+     "value": "3400.00",
+     "words": "$3,400.00",
+     "page": 1
+    },
+    "owner_yearly_pay": {
+     "value": "41000.00",
+     "words": "$41,000.00",
+     "page": 1
+    },
+    "signed": {
+     "value": "no",
+     "words": "Authorised signature",
+     "page": 1
+    }
+   },
+   "rows": []
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 4632,
+     "outputTokens": 478
+    },
+    "error": null,
+    "latencyMs": 4644,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 4730,
+     "outputTokens": 1325
+    },
+    "error": null,
+    "latencyMs": 6712,
+    "detail": null
+   }
+  ]
+ }
+}

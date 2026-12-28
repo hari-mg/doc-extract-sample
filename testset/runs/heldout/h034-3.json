@@ -1,0 +1,964 @@
+{
+ "id": "h034",
+ "run": 3,
+ "read_at": "2026-12-25T16:20:11+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 19.7,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "5f46b5f427beb702c9563ab6baf491beb656cc08aff174cb25de6dfc11eba972"
+ },
+ "found": {
+  "type": "bank_statement",
+  "problem": null,
+  "first": {
+   "values": {
+    "bank": {
+     "value": "Tarnwhistle Credit Union",
+     "words": "Tarnwhistle Credit Union",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "words": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "2530",
+     "words": "2530",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-10-01",
+     "words": "Oct 1, 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-10-31",
+     "words": "Oct 31, 2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "1443.47",
+     "words": "$1,443.47",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "12187.05",
+     "words": "$12,187.05",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-10-03",
+      "words": "Oct 3, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Nettlespar Florists",
+      "words": "ACH credit Nettlespar Florists",
+      "page": 1
+     },
+     "amount": {
+      "value": "2555.17",
+      "words": "$2,555.17",
+      "page": 1
+     },
+     "balance": {
+      "value": "3998.64",
+      "words": "$3,998.64",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-05",
+      "words": "Oct 5, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "456.42",
+      "words": "$456.42",
+      "page": 1
+     },
+     "balance": {
+      "value": "4455.06",
+      "words": "$4,455.06",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-09",
+      "words": "Oct 9, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Sales tax payment",
+      "words": "Sales tax payment",
+      "page": 1
+     },
+     "amount": {
+      "value": "-414.41",
+      "words": "$414.41",
+      "page": 1
+     },
+     "balance": {
+      "value": "4040.65",
+      "words": "$4,040.65",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-09",
+      "words": "Oct 9, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1275.18",
+      "words": "$1,275.18",
+      "page": 1
+     },
+     "balance": {
+      "value": "2765.47",
+      "words": "$2,765.47",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-11",
+      "words": "Oct 11, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Wickerbeam Telecom broadband",
+      "words": "Wickerbeam Telecom broadband",
+      "page": 1
+     },
+     "amount": {
+      "value": "-87.14",
+      "words": "$87.14",
+      "page": 1
+     },
+     "balance": {
+      "value": "2678.33",
+      "words": "$2,678.33",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-15",
+      "words": "Oct 15, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Hollowreed Joinery",
+      "words": "ACH credit Hollowreed Joinery",
+      "page": 1
+     },
+     "amount": {
+      "value": "688.35",
+      "words": "$688.35",
+      "page": 1
+     },
+     "balance": {
+      "value": "3366.68",
+      "words": "$3,366.68",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-16",
+      "words": "Oct 16, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Glimmerquoin Hotel",
+      "words": "ACH credit Glimmerquoin Hotel",
+      "page": 1
+     },
+     "amount": {
+      "value": "3356.50",
+      "words": "$3,356.50",
+      "page": 1
+     },
+     "balance": {
+      "value": "6723.18",
+      "words": "$6,723.18",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-19",
+      "words": "Oct 19, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Hollowreed Joinery",
+      "words": "ACH credit Hollowreed Joinery",
+      "page": 1
+     },
+     "amount": {
+      "value": "1720.59",
+      "words": "$1,720.59",
+      "page": 1
+     },
+     "balance": {
+      "value": "8443.77",
+      "words": "$8,443.77",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-19",
+      "words": "Oct 19, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH debit Larkhythe Packaging Co.",
+      "words": "ACH debit Larkhythe Packaging Co.",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1434.93",
+      "words": "$1,434.93",
+      "page": 1
+     },
+     "balance": {
+      "value": "7008.84",
+      "words": "$7,008.84",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-23",
+      "words": "Oct 23, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Lanternreed Community Hall",
+      "words": "ACH credit Lanternreed Community Hall",
+      "page": 1
+     },
+     "amount": {
+      "value": "3690.02",
+      "words": "$3,690.02",
+      "page": 1
+     },
+     "balance": {
+      "value": "10698.86",
+      "words": "$10,698.86",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-24",
+      "words": "Oct 24, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Nettlespar Florists",
+      "words": "ACH credit Nettlespar Florists",
+      "page": 1
+     },
+     "amount": {
+      "value": "193.81",
+      "words": "$193.81",
+      "page": 1
+     },
+     "balance": {
+      "value": "10892.67",
+      "words": "$10,892.67",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-25",
+      "words": "Oct 25, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "3025.24",
+      "words": "$3,025.24",
+      "page": 1
+     },
+     "balance": {
+      "value": "13917.91",
+      "words": "$13,917.91",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-26",
+      "words": "Oct 26, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1966.95",
+      "words": "$1,966.95",
+      "page": 1
+     },
+     "balance": {
+      "value": "11950.96",
+      "words": "$11,950.96",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-27",
+      "words": "Oct 27, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Check no. 1936",
+      "words": "Check no. 1936",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1180.27",
+      "words": "$1,180.27",
+      "page": 1
+     },
+     "balance": {
+      "value": "10770.69",
+      "words": "$10,770.69",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-29",
+      "words": "Oct 29, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-23.67",
+      "words": "$23.67",
+      "page": 1
+     },
+     "balance": {
+      "value": "10747.02",
+      "words": "$10,747.02",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-30",
+      "words": "Oct 30, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Check no. 1560",
+      "words": "Check no. 1560",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1394.92",
+      "words": "$1,394.92",
+      "page": 1
+     },
+     "balance": {
+      "value": "9352.10",
+      "words": "$9,352.10",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-30",
+      "words": "Oct 30, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Pennywether Café",
+      "words": "ACH credit Pennywether Café",
+      "page": 1
+     },
+     "amount": {
+      "value": "2208.27",
+      "words": "$2,208.27",
+      "page": 1
+     },
+     "balance": {
+      "value": "11560.37",
+      "words": "$11,560.37",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-30",
+      "words": "Oct 30, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Bill payment Millquern Mill Supplies",
+      "words": "Bill payment Millquern Mill Supplies",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1820.34",
+      "words": "$1,820.34",
+      "page": 1
+     },
+     "balance": {
+      "value": "9740.03",
+      "words": "$9,740.03",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-31",
+      "words": "Oct 31, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Lanternreed Community Hall",
+      "words": "ACH credit Lanternreed Community Hall",
+      "page": 1
+     },
+     "amount": {
+      "value": "2447.02",
+      "words": "$2,447.02",
+      "page": 1
+     },
+     "balance": {
+      "value": "12187.05",
+      "words": "$12,187.05",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "bank": {
+     "value": "Tarnwhistle Credit Union",
+     "words": "Tarnwhistle Credit Union",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "words": "Thrushgable Home Furnishings and Upholstery Workshop LLC",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "2530",
+     "words": "Account number ending 2530",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-10-01",
+     "words": "From Oct 1, 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-10-31",
+     "words": "Through Oct 31, 2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "1443.47",
+     "words": "$1,443.47",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "12187.05",
+     "words": "$12,187.05",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-10-03",
+      "words": "Oct 3, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Nettlespar Florists",
+      "words": "ACH credit Nettlespar Florists",
+      "page": 1
+     },
+     "amount": {
+      "value": "2555.17",
+      "words": "$2,555.17",
+      "page": 1
+     },
+     "balance": {
+      "value": "3998.64",
+      "words": "$3,998.64",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-05",
+      "words": "Oct 5, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "456.42",
+      "words": "$456.42",
+      "page": 1
+     },
+     "balance": {
+      "value": "4455.06",
+      "words": "$4,455.06",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-09",
+      "words": "Oct 9, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Sales tax payment",
+      "words": "Sales tax payment",
+      "page": 1
+     },
+     "amount": {
+      "value": "-414.41",
+      "words": "$414.41",
+      "page": 1
+     },
+     "balance": {
+      "value": "4040.65",
+      "words": "$4,040.65",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-09",
+      "words": "Oct 9, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1275.18",
+      "words": "$1,275.18",
+      "page": 1
+     },
+     "balance": {
+      "value": "2765.47",
+      "words": "$2,765.47",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-11",
+      "words": "Oct 11, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Wickerbeam Telecom broadband",
+      "words": "Wickerbeam Telecom broadband",
+      "page": 1
+     },
+     "amount": {
+      "value": "-87.14",
+      "words": "$87.14",
+      "page": 1
+     },
+     "balance": {
+      "value": "2678.33",
+      "words": "$2,678.33",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-15",
+      "words": "Oct 15, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Hollowreed Joinery",
+      "words": "ACH credit Hollowreed Joinery",
+      "page": 1
+     },
+     "amount": {
+      "value": "688.35",
+      "words": "$688.35",
+      "page": 1
+     },
+     "balance": {
+      "value": "3366.68",
+      "words": "$3,366.68",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-16",
+      "words": "Oct 16, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Glimmerquoin Hotel",
+      "words": "ACH credit Glimmerquoin Hotel",
+      "page": 1
+     },
+     "amount": {
+      "value": "3356.50",
+      "words": "$3,356.50",
+      "page": 1
+     },
+     "balance": {
+      "value": "6723.18",
+      "words": "$6,723.18",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-19",
+      "words": "Oct 19, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Hollowreed Joinery",
+      "words": "ACH credit Hollowreed Joinery",
+      "page": 1
+     },
+     "amount": {
+      "value": "1720.59",
+      "words": "$1,720.59",
+      "page": 1
+     },
+     "balance": {
+      "value": "8443.77",
+      "words": "$8,443.77",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-19",
+      "words": "Oct 19, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH debit Larkhythe Packaging Co.",
+      "words": "ACH debit Larkhythe Packaging Co.",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1434.93",
+      "words": "$1,434.93",
+      "page": 1
+     },
+     "balance": {
+      "value": "7008.84",
+      "words": "$7,008.84",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-23",
+      "words": "Oct 23, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Lanternreed Community Hall",
+      "words": "ACH credit Lanternreed Community Hall",
+      "page": 1
+     },
+     "amount": {
+      "value": "3690.02",
+      "words": "$3,690.02",
+      "page": 1
+     },
+     "balance": {
+      "value": "10698.86",
+      "words": "$10,698.86",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-24",
+      "words": "Oct 24, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Nettlespar Florists",
+      "words": "ACH credit Nettlespar Florists",
+      "page": 1
+     },
+     "amount": {
+      "value": "193.81",
+      "words": "$193.81",
+      "page": 1
+     },
+     "balance": {
+      "value": "10892.67",
+      "words": "$10,892.67",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-25",
+      "words": "Oct 25, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "3025.24",
+      "words": "$3,025.24",
+      "page": 1
+     },
+     "balance": {
+      "value": "13917.91",
+      "words": "$13,917.91",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-26",
+      "words": "Oct 26, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1966.95",
+      "words": "$1,966.95",
+      "page": 1
+     },
+     "balance": {
+      "value": "11950.96",
+      "words": "$11,950.96",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-27",
+      "words": "Oct 27, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Check no. 1936",
+      "words": "Check no. 1936",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1180.27",
+      "words": "$1,180.27",
+      "page": 1
+     },
+     "balance": {
+      "value": "10770.69",
+      "words": "$10,770.69",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-29",
+      "words": "Oct 29, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-23.67",
+      "words": "$23.67",
+      "page": 1
+     },
+     "balance": {
+      "value": "10747.02",
+      "words": "$10,747.02",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-30",
+      "words": "Oct 30, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Check no. 1560",
+      "words": "Check no. 1560",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1394.92",
+      "words": "$1,394.92",
+      "page": 1
+     },
+     "balance": {
+      "value": "9352.10",
+      "words": "$9,352.10",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-30",
+      "words": "Oct 30, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Pennywether Café",
+      "words": "ACH credit Pennywether Café",
+      "page": 1
+     },
+     "amount": {
+      "value": "2208.27",
+      "words": "$2,208.27",
+      "page": 1
+     },
+     "balance": {
+      "value": "11560.37",
+      "words": "$11,560.37",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-30",
+      "words": "Oct 30, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Bill payment Millquern Mill Supplies",
+      "words": "Bill payment Millquern Mill Supplies",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1820.34",
+      "words": "$1,820.34",
+      "page": 1
+     },
+     "balance": {
+      "value": "9740.03",
+      "words": "$9,740.03",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-10-31",
+      "words": "Oct 31, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Lanternreed Community Hall",
+      "words": "ACH credit Lanternreed Community Hall",
+      "page": 1
+     },
+     "amount": {
+      "value": "2447.02",
+      "words": "$2,447.02",
+      "page": 1
+     },
+     "balance": {
+      "value": "12187.05",
+      "words": "$12,187.05",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 4738,
+     "outputTokens": 3174
+    },
+    "error": null,
+    "latencyMs": 16102,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 4837,
+     "outputTokens": 6025
+    },
+    "error": null,
+    "latencyMs": 19722,
+    "detail": null
+   }
+  ]
+ }
+}

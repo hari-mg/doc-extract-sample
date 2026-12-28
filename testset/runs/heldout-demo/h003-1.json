@@ -1,0 +1,226 @@
+{
+ "id": "h003",
+ "run": 1,
+ "read_at": "2026-12-28T06:03:40+00:00",
+ "readers": [
+  "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 14.4,
+ "made_with": {
+  "code": "a99d33d3d471434b42518477f1c8c74ed3934da9102b76724a3ae747515e424d",
+  "file": "d77f1c07cc44d8bb6fa7ce04f3bfadccad609a09b069e434356ee1a2815229f4"
+ },
+ "found": {
+  "type": "invoice",
+  "problem": null,
+  "first": {
+   "values": {
+    "supplier": {
+     "value": "Millquern Mill Supplies",
+     "words": "Millquern Mill Supplies",
+     "page": 1
+    },
+    "customer": {
+     "value": "Nettlespar Florists",
+     "words": "Nettlespar Florists",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "INV-MQ-89342",
+     "words": "INV-MQ-89342",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-10-24",
+     "words": "2026-10-24",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-11-23",
+     "words": "2026-11-23",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "3494.45",
+     "words": "$3,494.45",
+     "page": 1
+    },
+    "tax": {
+     "value": "279.56",
+     "words": "$279.56",
+     "page": 1
+    },
+    "total": {
+     "value": "3801.01",
+     "words": "$3,801.01",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Dried yeast, 5 kg",
+      "words": "Dried yeast, 5 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "12",
+      "words": "12",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "159.25",
+      "words": "$159.25",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1911.0",
+      "words": "$1,911.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Strong white flour, 25 kg",
+      "words": "Strong white flour, 25 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "11",
+      "words": "11",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "143.95",
+      "words": "$143.95",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1583.45",
+      "words": "$1,583.45",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "supplier": {
+     "value": "Millquern Mill Supplies",
+     "words": "Millquern Mill Supplies",
+     "page": 1
+    },
+    "customer": {
+     "value": "Nettlespar Florists",
+     "words": "Nettlespar Florists",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "INV-MQ-89342",
+     "words": "INV-MQ-89342",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-10-24",
+     "words": "2026-10-24",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-11-23",
+     "words": "2026-11-23",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "3494.45",
+     "words": "$3,494.45",
+     "page": 1
+    },
+    "tax": {
+     "value": "279.56",
+     "words": "$279.56",
+     "page": 1
+    },
+    "total": {
+     "value": "3801.01",
+     "words": "$3,801.01",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Dried yeast, 5 kg",
+      "words": "Dried yeast, 5 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "12",
+      "words": "12",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "159.25",
+      "words": "$159.25",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1911.00",
+      "words": "$1,911.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Strong white flour, 25 kg",
+      "words": "Strong white flour, 25 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "11",
+      "words": "11",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "143.95",
+      "words": "$143.95",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1583.45",
+      "words": "$1,583.45",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "workers-ai:@cf/google/gemma-4-26b-a4b-it",
+    "usage": {
+     "inputTokens": 1158,
+     "outputTokens": 555
+    },
+    "error": null,
+    "latencyMs": 14368,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5675,
+     "outputTokens": 1917
+    },
+    "error": null,
+    "latencyMs": 8320,
+    "detail": null
+   }
+  ]
+ }
+}

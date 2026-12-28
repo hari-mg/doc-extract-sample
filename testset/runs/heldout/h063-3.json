@@ -1,0 +1,876 @@
+{
+ "id": "h063",
+ "run": 3,
+ "read_at": "2026-12-25T16:33:56+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 20.0,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "9d16920609f46826f6b602d8618d763dfe44bd7c388788384482a8ebdeb938ed"
+ },
+ "found": {
+  "type": "bank_statement",
+  "problem": null,
+  "first": {
+   "values": {
+    "bank": {
+     "value": "Tarnwhistle Credit Union",
+     "words": "Tarnwhistle Credit Union",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Plumthatch Grocery",
+     "words": "Plumthatch Grocery",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "4679",
+     "words": "4679",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-09-01",
+     "words": "Sep 1, 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-09-30",
+     "words": "Sep 30, 2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "5446.57",
+     "words": "$5,446.57",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "7698.89",
+     "words": "$7,698.89",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-09-02",
+      "words": "Sep 2, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 1
+     },
+     "amount": {
+      "value": "-910.96",
+      "words": "$910.96",
+      "page": 1
+     },
+     "balance": {
+      "value": "4535.61",
+      "words": "$4,535.61",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-02",
+      "words": "Sep 2, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "1604.12",
+      "words": "$1,604.12",
+      "page": 1
+     },
+     "balance": {
+      "value": "6139.73",
+      "words": "$6,139.73",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-05",
+      "words": "Sep 5, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Hearthgrove Water and Power",
+      "words": "Hearthgrove Water and Power",
+      "page": 1
+     },
+     "amount": {
+      "value": "-602.16",
+      "words": "$602.16",
+      "page": 1
+     },
+     "balance": {
+      "value": "5537.57",
+      "words": "$5,537.57",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-06",
+      "words": "Sep 6, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Hollowreed Joinery inv 218",
+      "words": "Payment received Hollowreed Joinery inv 218",
+      "page": 1
+     },
+     "amount": {
+      "value": "1913.68",
+      "words": "$1,913.68",
+      "page": 1
+     },
+     "balance": {
+      "value": "7451.25",
+      "words": "$7,451.25",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-07",
+      "words": "Sep 7, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-303.74",
+      "words": "$303.74",
+      "page": 1
+     },
+     "balance": {
+      "value": "7147.51",
+      "words": "$7,147.51",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-07",
+      "words": "Sep 7, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-897.95",
+      "words": "$897.95",
+      "page": 1
+     },
+     "balance": {
+      "value": "6249.56",
+      "words": "$6,249.56",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-08",
+      "words": "Sep 8, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "793.29",
+      "words": "$793.29",
+      "page": 1
+     },
+     "balance": {
+      "value": "7042.85",
+      "words": "$7,042.85",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-09",
+      "words": "Sep 9, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "3457.48",
+      "words": "$3,457.48",
+      "page": 1
+     },
+     "balance": {
+      "value": "10500.33",
+      "words": "$10,500.33",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-10",
+      "words": "Sep 10, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1046.73",
+      "words": "$1,046.73",
+      "page": 1
+     },
+     "balance": {
+      "value": "9453.60",
+      "words": "$9,453.60",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-10",
+      "words": "Sep 10, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-122.62",
+      "words": "$122.62",
+      "page": 1
+     },
+     "balance": {
+      "value": "9330.98",
+      "words": "$9,330.98",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-16",
+      "words": "Sep 16, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1278.28",
+      "words": "$1,278.28",
+      "page": 1
+     },
+     "balance": {
+      "value": "8052.70",
+      "words": "$8,052.70",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-19",
+      "words": "Sep 19, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1185.99",
+      "words": "$1,185.99",
+      "page": 1
+     },
+     "balance": {
+      "value": "6866.71",
+      "words": "$6,866.71",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-20",
+      "words": "Sep 20, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-790.65",
+      "words": "$790.65",
+      "page": 1
+     },
+     "balance": {
+      "value": "6076.06",
+      "words": "$6,076.06",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-26",
+      "words": "Sep 26, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Bill payment Millquern Mill Supplies",
+      "words": "Bill payment Millquern Mill Supplies",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1466.23",
+      "words": "$1,466.23",
+      "page": 1
+     },
+     "balance": {
+      "value": "4609.83",
+      "words": "$4,609.83",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-27",
+      "words": "Sep 27, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Pennywether Café",
+      "words": "ACH credit Pennywether Café",
+      "page": 1
+     },
+     "amount": {
+      "value": "3869.40",
+      "words": "$3,869.40",
+      "page": 1
+     },
+     "balance": {
+      "value": "8479.23",
+      "words": "$8,479.23",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-27",
+      "words": "Sep 27, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-186.91",
+      "words": "$186.91",
+      "page": 1
+     },
+     "balance": {
+      "value": "8292.32",
+      "words": "$8,292.32",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-30",
+      "words": "Sep 30, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-584.43",
+      "words": "$584.43",
+      "page": 1
+     },
+     "balance": {
+      "value": "7707.89",
+      "words": "$7,707.89",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "bank": {
+     "value": "Tarnwhistle Credit Union",
+     "words": "Tarnwhistle Credit Union",
+     "page": 1
+    },
+    "account_holder": {
+     "value": "Plumthatch Grocery",
+     "words": "Plumthatch Grocery",
+     "page": 1
+    },
+    "account_last4": {
+     "value": "4679",
+     "words": "Account number ending 4679",
+     "page": 1
+    },
+    "period_start": {
+     "value": "2026-09-01",
+     "words": "From Sep 1, 2026",
+     "page": 1
+    },
+    "period_end": {
+     "value": "2026-09-30",
+     "words": "Through Sep 30, 2026",
+     "page": 1
+    },
+    "opening_balance": {
+     "value": "5446.57",
+     "words": "$5,446.57",
+     "page": 1
+    },
+    "closing_balance": {
+     "value": "7698.89",
+     "words": "$7,698.89",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "date": {
+      "value": "2026-09-02",
+      "words": "Sep 2, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 1
+     },
+     "amount": {
+      "value": "-910.96",
+      "words": "$910.96",
+      "page": 1
+     },
+     "balance": {
+      "value": "4535.61",
+      "words": "$4,535.61",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-02",
+      "words": "Sep 2, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Cash deposit at branch counter",
+      "words": "Cash deposit at branch counter",
+      "page": 1
+     },
+     "amount": {
+      "value": "1604.12",
+      "words": "$1,604.12",
+      "page": 1
+     },
+     "balance": {
+      "value": "6139.73",
+      "words": "$6,139.73",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-05",
+      "words": "Sep 5, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Hearthgrove Water and Power",
+      "words": "Hearthgrove Water and Power",
+      "page": 1
+     },
+     "amount": {
+      "value": "-602.16",
+      "words": "$602.16",
+      "page": 1
+     },
+     "balance": {
+      "value": "5537.57",
+      "words": "$5,537.57",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-06",
+      "words": "Sep 6, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payment received Hollowreed Joinery inv 218",
+      "words": "Payment received Hollowreed Joinery inv 218",
+      "page": 1
+     },
+     "amount": {
+      "value": "1913.68",
+      "words": "$1,913.68",
+      "page": 1
+     },
+     "balance": {
+      "value": "7451.25",
+      "words": "$7,451.25",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-07",
+      "words": "Sep 7, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Muddlecombe Freight delivery charges",
+      "words": "Muddlecombe Freight delivery charges",
+      "page": 1
+     },
+     "amount": {
+      "value": "-303.74",
+      "words": "$303.74",
+      "page": 1
+     },
+     "balance": {
+      "value": "7147.51",
+      "words": "$7,147.51",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-07",
+      "words": "Sep 7, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-897.95",
+      "words": "$897.95",
+      "page": 1
+     },
+     "balance": {
+      "value": "6249.56",
+      "words": "$6,249.56",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-08",
+      "words": "Sep 8, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Card settlement Tallyquill Card Services",
+      "words": "Card settlement Tallyquill Card Services",
+      "page": 1
+     },
+     "amount": {
+      "value": "793.29",
+      "words": "$793.29",
+      "page": 1
+     },
+     "balance": {
+      "value": "7042.85",
+      "words": "$7,042.85",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-09",
+      "words": "Sep 9, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Mobile check deposit",
+      "words": "Mobile check deposit",
+      "page": 1
+     },
+     "amount": {
+      "value": "3457.48",
+      "words": "$3,457.48",
+      "page": 1
+     },
+     "balance": {
+      "value": "10500.33",
+      "words": "$10,500.33",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-10",
+      "words": "Sep 10, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1046.73",
+      "words": "$1,046.73",
+      "page": 1
+     },
+     "balance": {
+      "value": "9453.60",
+      "words": "$9,453.60",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-10",
+      "words": "Sep 10, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-122.62",
+      "words": "$122.62",
+      "page": 1
+     },
+     "balance": {
+      "value": "9330.98",
+      "words": "$9,330.98",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-16",
+      "words": "Sep 16, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1278.28",
+      "words": "$1,278.28",
+      "page": 1
+     },
+     "balance": {
+      "value": "8052.70",
+      "words": "$8,052.70",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-19",
+      "words": "Sep 19, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Payroll transfer",
+      "words": "Payroll transfer",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1185.99",
+      "words": "$1,185.99",
+      "page": 1
+     },
+     "balance": {
+      "value": "6866.71",
+      "words": "$6,866.71",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-20",
+      "words": "Sep 20, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-790.65",
+      "words": "$790.65",
+      "page": 1
+     },
+     "balance": {
+      "value": "6076.06",
+      "words": "$6,076.06",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-26",
+      "words": "Sep 26, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Bill payment Millquern Mill Supplies",
+      "words": "Bill payment Millquern Mill Supplies",
+      "page": 1
+     },
+     "amount": {
+      "value": "-1466.23",
+      "words": "$1,466.23",
+      "page": 1
+     },
+     "balance": {
+      "value": "4609.83",
+      "words": "$4,609.83",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-27",
+      "words": "Sep 27, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "ACH credit Pennywether Café",
+      "words": "ACH credit Pennywether Café",
+      "page": 1
+     },
+     "amount": {
+      "value": "3869.40",
+      "words": "$3,869.40",
+      "page": 1
+     },
+     "balance": {
+      "value": "8479.23",
+      "words": "$8,479.23",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-27",
+      "words": "Sep 27, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Debit card purchase, hardware and sundries",
+      "words": "Debit card purchase, hardware and sundries",
+      "page": 1
+     },
+     "amount": {
+      "value": "-186.91",
+      "words": "$186.91",
+      "page": 1
+     },
+     "balance": {
+      "value": "8292.32",
+      "words": "$8,292.32",
+      "page": 1
+     }
+    },
+    {
+     "date": {
+      "value": "2026-09-30",
+      "words": "Sep 30, 2026",
+      "page": 1
+     },
+     "description": {
+      "value": "Owner transfer to personal account",
+      "words": "Owner transfer to personal account",
+      "page": 1
+     },
+     "amount": {
+      "value": "-584.43",
+      "words": "$584.43",
+      "page": 1
+     },
+     "balance": {
+      "value": "7707.89",
+      "words": "$7,707.89",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 4341,
+     "outputTokens": 2508
+    },
+    "error": null,
+    "latencyMs": 13283,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 4439,
+     "outputTokens": 5978
+    },
+    "error": null,
+    "latencyMs": 19998,
+    "detail": null
+   }
+  ]
+ }
+}

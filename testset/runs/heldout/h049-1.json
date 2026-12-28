@@ -1,0 +1,314 @@
+{
+ "id": "h049",
+ "run": 1,
+ "read_at": "2026-12-25T16:26:50+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 8.9,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "cddf49fd4920917d8337fe47a197b6613f76a5abefc58878e4c92308fe1540a2"
+ },
+ "found": {
+  "type": "invoice",
+  "problem": null,
+  "first": {
+   "values": {
+    "supplier": {
+     "value": "Saltmarrow Dairy and Deli Distributors",
+     "words": "Saltmarrow Dairy and Deli Distributors",
+     "page": 1
+    },
+    "customer": {
+     "value": "Marrowlark Print Studio",
+     "words": "Marrowlark Print Studio",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "INV-SD-4O708",
+     "words": "INV-SD-4O708",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-07-25",
+     "words": "2026-07-25",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-08-15",
+     "words": "2026-08-15",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "1627.35",
+     "words": "$1,627.35",
+     "page": 1
+    },
+    "tax": {
+     "value": "97.64",
+     "words": "$97.64",
+     "page": 1
+    },
+    "total": {
+     "value": "1724.99",
+     "words": "$1,724.99",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Free range eggs, 15 dozen",
+      "words": "Free range eggs, 15 dozen",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "16.00",
+      "words": "$16.00",
+      "page": 1
+     },
+     "line_total": {
+      "value": "128.00",
+      "words": "$128.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Mature cheddar, 5 kg",
+      "words": "Mature cheddar, 5 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "3",
+      "words": "3",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "79.95",
+      "words": "$79.95",
+      "page": 1
+     },
+     "line_total": {
+      "value": "239.85",
+      "words": "$239.85",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Cured ham, sliced, 2 kg",
+      "words": "Cured ham, sliced, 2 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "5",
+      "words": "5",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "131.50",
+      "words": "$131.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "657.50",
+      "words": "$657.50",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Double cream, 6 x 1 L",
+      "words": "Double cream, 6 x 1 L",
+      "page": 1
+     },
+     "quantity": {
+      "value": "7",
+      "words": "7",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "86.00",
+      "words": "$86.00",
+      "page": 1
+     },
+     "line_total": {
+      "value": "602.00",
+      "words": "$602.00",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "supplier": {
+     "value": "Saltmarrow Dairy and Deli Distributors",
+     "words": "Saltmarrow Dairy and Deli Distributors",
+     "page": 1
+    },
+    "customer": {
+     "value": "Marrowlark Print Studio",
+     "words": "Marrowlark Print Studio",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "INV-SD-4O708",
+     "words": "Our ref: INV-SD-4O708",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-07-25",
+     "words": "Dated: 2026-07-25",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-08-15",
+     "words": "Settle by: 2026-08-15",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "1627.35",
+     "words": "$1,627.35",
+     "page": 1
+    },
+    "tax": {
+     "value": "97.64",
+     "words": "$97.64",
+     "page": 1
+    },
+    "total": {
+     "value": "1724.99",
+     "words": "$1,724.99",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Free range eggs, 15 dozen",
+      "words": "Free range eggs, 15 dozen",
+      "page": 1
+     },
+     "quantity": {
+      "value": "8",
+      "words": "8",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "16.00",
+      "words": "$16.00",
+      "page": 1
+     },
+     "line_total": {
+      "value": "128.00",
+      "words": "$128.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Mature cheddar, 5 kg",
+      "words": "Mature cheddar, 5 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "3",
+      "words": "3",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "79.95",
+      "words": "$79.95",
+      "page": 1
+     },
+     "line_total": {
+      "value": "239.85",
+      "words": "$239.85",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Cured ham, sliced, 2 kg",
+      "words": "Cured ham, sliced, 2 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "5",
+      "words": "5",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "131.50",
+      "words": "$131.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "657.50",
+      "words": "$657.50",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Double cream, 6 x 1 L",
+      "words": "Double cream, 6 x 1 L",
+      "page": 1
+     },
+     "quantity": {
+      "value": "7",
+      "words": "7",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "86.00",
+      "words": "$86.00",
+      "page": 1
+     },
+     "line_total": {
+      "value": "602.00",
+      "words": "$602.00",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5577,
+     "outputTokens": 1066
+    },
+    "error": null,
+    "latencyMs": 7561,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5675,
+     "outputTokens": 2267
+    },
+    "error": null,
+    "latencyMs": 8936,
+    "detail": null
+   }
+  ]
+ }
+}

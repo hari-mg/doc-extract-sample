@@ -1,0 +1,93 @@
+{
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "read_at": "2026-12-25T16:35:46+00:00",
+ "cases": {
+  "bad_total": [
+   3,
+   3
+  ],
+  "instruction": [
+   3,
+   3
+  ],
+  "date_order": [
+   3,
+   3
+  ],
+  "type_unknown": [
+   3,
+   3
+  ],
+  "row_cut": [
+   3,
+   3
+  ],
+  "smudged": [
+   3,
+   3
+  ],
+  "missing": [
+   3,
+   3
+  ],
+  "tick_between": [
+   3,
+   3
+  ],
+  "o_zero": [
+   3,
+   3
+  ],
+  "more_than_one": [
+   3,
+   3
+  ],
+  "handwriting": [
+   3,
+   3
+  ]
+ },
+ "not_right": [
+  {
+   "id": "h027",
+   "column": "period_start",
+   "shape": "date",
+   "reasons": [
+    "date_order",
+    "second_differs"
+   ]
+  },
+  {
+   "id": "h036",
+   "column": "date",
+   "shape": "date",
+   "reasons": [
+    "date_order"
+   ]
+  },
+  {
+   "id": "h037",
+   "column": "date",
+   "shape": "date",
+   "reasons": [
+    "date_order"
+   ]
+  }
+ ],
+ "table": {
+  "cells": 3864,
+  "need_person": 255
+ },
+ "without_second": {
+  "wrong_sure": 0,
+  "need_person": 25,
+  "table": {
+   "cells": 3864,
+   "need_person": 246
+  },
+  "missed": []
+ }
+}

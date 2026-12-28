@@ -1,0 +1,7 @@
+// The forwarder testset/demo_run.py calls, run with `wrangler dev` on this machine only. Never deployed.
+{
+  "name": "doc-extract-demo-models",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "ai": { "binding": "AI" }
+}

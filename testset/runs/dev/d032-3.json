@@ -1,0 +1,402 @@
+{
+ "id": "d032",
+ "run": 3,
+ "read_at": "2026-12-25T16:00:25+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 9.3,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "5214c3622cc547b9e4633a7f2deabfb2c4b76299ecaa2fab8ba80430b9aab730"
+ },
+ "found": {
+  "type": "invoice",
+  "problem": null,
+  "first": {
+   "values": {
+    "supplier": {
+     "value": "Gorsewick Hygiene Wholesale",
+     "words": "Gorsewick Hygiene Wholesale",
+     "page": 1
+    },
+    "customer": {
+     "value": "Crumbfennel Tea Rooms Inc.",
+     "words": "Crumbfennel Tea Rooms Inc.",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "GH5O104",
+     "words": "GH5O104",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-08-21",
+     "words": "08/21/2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-09-20",
+     "words": "09/20/2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "3437.23",
+     "words": "3,437.23",
+     "page": 1
+    },
+    "tax": {
+     "value": "309.35",
+     "words": "309.35",
+     "page": 1
+    },
+    "total": {
+     "value": "3746.58",
+     "words": "$3,746.58",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Floor cleaner concentrate, 5 L",
+      "words": "Floor cleaner concentrate, 5 L",
+      "page": 1
+     },
+     "quantity": {
+      "value": "4",
+      "words": "4",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "44.74",
+      "words": "44.74",
+      "page": 1
+     },
+     "line_total": {
+      "value": "178.96",
+      "words": "178.96",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Nitrile gloves, box of 200",
+      "words": "Nitrile gloves, box of 200",
+      "page": 1
+     },
+     "quantity": {
+      "value": "4",
+      "words": "4",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "34.59",
+      "words": "34.59",
+      "page": 1
+     },
+     "line_total": {
+      "value": "138.36",
+      "words": "138.36",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Mop heads, pack of 5",
+      "words": "Mop heads, pack of 5",
+      "page": 1
+     },
+     "quantity": {
+      "value": "1",
+      "words": "1",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "146.59",
+      "words": "146.59",
+      "page": 1
+     },
+     "line_total": {
+      "value": "146.59",
+      "words": "146.59",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Surface sanitiser, 750 ml",
+      "words": "Surface sanitiser, 750 ml",
+      "page": 1
+     },
+     "quantity": {
+      "value": "12",
+      "words": "12",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "114.59",
+      "words": "114.59",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1375.08",
+      "words": "1,375.08",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Bin liners, case",
+      "words": "Bin liners, case",
+      "page": 1
+     },
+     "quantity": {
+      "value": "11",
+      "words": "11",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "132.34",
+      "words": "132.34",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1455.74",
+      "words": "1,455.74",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Blue roll, 6 pack",
+      "words": "Blue roll, 6 pack",
+      "page": 1
+     },
+     "quantity": {
+      "value": "3",
+      "words": "3",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "47.50",
+      "words": "47.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "142.50",
+      "words": "142.50",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "supplier": {
+     "value": "Gorsewick Hygiene Wholesale",
+     "words": "Gorsewick Hygiene Wholesale",
+     "page": 1
+    },
+    "customer": {
+     "value": "Crumbfennel Tea Rooms Inc.",
+     "words": "Crumbfennel Tea Rooms Inc.",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "GH5O104",
+     "words": "GH5O104",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-08-21",
+     "words": "08/21/2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-09-20",
+     "words": "09/20/2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "3437.23",
+     "words": "3,437.23",
+     "page": 1
+    },
+    "tax": {
+     "value": "309.35",
+     "words": "309.35",
+     "page": 1
+    },
+    "total": {
+     "value": "3746.58",
+     "words": "$3,746.58",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Floor cleaner concentrate, 5 L",
+      "words": "Floor cleaner concentrate, 5 L",
+      "page": 1
+     },
+     "quantity": {
+      "value": "4",
+      "words": "4",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "44.74",
+      "words": "44.74",
+      "page": 1
+     },
+     "line_total": {
+      "value": "178.96",
+      "words": "178.96",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Nitrile gloves, box of 200",
+      "words": "Nitrile gloves, box of 200",
+      "page": 1
+     },
+     "quantity": {
+      "value": "4",
+      "words": "4",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "34.59",
+      "words": "34.59",
+      "page": 1
+     },
+     "line_total": {
+      "value": "138.36",
+      "words": "138.36",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Mop heads, pack of 5",
+      "words": "Mop heads, pack of 5",
+      "page": 1
+     },
+     "quantity": {
+      "value": "1",
+      "words": "1",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "146.59",
+      "words": "146.59",
+      "page": 1
+     },
+     "line_total": {
+      "value": "146.59",
+      "words": "146.59",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Surface sanitiser, 750 ml",
+      "words": "Surface sanitiser, 750 ml",
+      "page": 1
+     },
+     "quantity": {
+      "value": "12",
+      "words": "12",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "114.59",
+      "words": "114.59",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1375.08",
+      "words": "1,375.08",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Bin liners, case",
+      "words": "Bin liners, case",
+      "page": 1
+     },
+     "quantity": {
+      "value": "11",
+      "words": "11",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "132.34",
+      "words": "132.34",
+      "page": 1
+     },
+     "line_total": {
+      "value": "1455.74",
+      "words": "1,455.74",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Blue roll, 6 pack",
+      "words": "Blue roll, 6 pack",
+      "page": 1
+     },
+     "quantity": {
+      "value": "3",
+      "words": "3",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "47.50",
+      "words": "47.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "142.50",
+      "words": "142.50",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 4442,
+     "outputTokens": 1200
+    },
+    "error": null,
+    "latencyMs": 7304,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 4540,
+     "outputTokens": 2434
+    },
+    "error": null,
+    "latencyMs": 9273,
+    "detail": null
+   }
+  ]
+ }
+}

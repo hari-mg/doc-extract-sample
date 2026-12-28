@@ -1,0 +1,358 @@
+{
+ "id": "h050",
+ "run": 2,
+ "read_at": "2026-12-25T16:27:22+00:00",
+ "readers": [
+  "claude-code:claude-sonnet-5-6",
+  "claude-code:claude-haiku-5-5"
+ ],
+ "seconds": 7.7,
+ "made_with": {
+  "code": "abfd310d967550d79f932d6a8fee0555dddc0cfcdcea946bc22ec0e35a4ca435",
+  "file": "c43239c6881667e7ada1354f3ed44b5b2982ace45d4a0f897a2f358b935e5089"
+ },
+ "found": {
+  "type": "invoice",
+  "problem": null,
+  "first": {
+   "values": {
+    "supplier": {
+     "value": "Millquern Mill Supplies",
+     "words": "Millquern Mill Supplies",
+     "page": 1
+    },
+    "customer": {
+     "value": "Pennywether Café",
+     "words": "Pennywether Café",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "MQ89531",
+     "words": "MQ89531",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-07-27",
+     "words": "07/27/2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-08-26",
+     "words": "08/26/2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "2531.46",
+     "words": "2,531.46",
+     "page": 1
+    },
+    "tax": {
+     "value": "189.86",
+     "words": "189.86",
+     "page": 1
+    },
+    "total": {
+     "value": "2721.32",
+     "words": "$2,721.32",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Proving baskets, set of 6",
+      "words": "Proving baskets, set of 6",
+      "page": 1
+     },
+     "quantity": {
+      "value": "6",
+      "words": "6",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "93.50",
+      "words": "93.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "561.00",
+      "words": "561.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Wholemeal flour, 16 kg",
+      "words": "Wholemeal flour, 16 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "4",
+      "words": "4",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "23.59",
+      "words": "23.59",
+      "page": 1
+     },
+     "line_total": {
+      "value": "94.36",
+      "words": "94.36",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Dried yeast, 5 kg",
+      "words": "Dried yeast, 5 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "10",
+      "words": "10",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "48.50",
+      "words": "48.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "485.00",
+      "words": "485.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Seed mix, 5 kg",
+      "words": "Seed mix, 5 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "6",
+      "words": "6",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "159.50",
+      "words": "159.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "957.00",
+      "words": "957.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Sea salt, 10 kg",
+      "words": "Sea salt, 10 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "3",
+      "words": "3",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "144.70",
+      "words": "144.70",
+      "page": 1
+     },
+     "line_total": {
+      "value": "434.10",
+      "words": "434.10",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second": {
+   "values": {
+    "supplier": {
+     "value": "Millquern Mill Supplies",
+     "words": "Millquern Mill Supplies",
+     "page": 1
+    },
+    "customer": {
+     "value": "Pennywether Café",
+     "words": "Pennywether Café",
+     "page": 1
+    },
+    "invoice_number": {
+     "value": "MQ89531",
+     "words": "MQ89531",
+     "page": 1
+    },
+    "invoice_date": {
+     "value": "2026-07-27",
+     "words": "07/27/2026",
+     "page": 1
+    },
+    "due_date": {
+     "value": "2026-08-26",
+     "words": "08/26/2026",
+     "page": 1
+    },
+    "subtotal": {
+     "value": "2531.46",
+     "words": "2,531.46",
+     "page": 1
+    },
+    "tax": {
+     "value": "189.86",
+     "words": "189.86",
+     "page": 1
+    },
+    "total": {
+     "value": "2721.32",
+     "words": "$2,721.32",
+     "page": 1
+    }
+   },
+   "rows": [
+    {
+     "item": {
+      "value": "Proving baskets, set of 6",
+      "words": "Proving baskets, set of 6",
+      "page": 1
+     },
+     "quantity": {
+      "value": "6",
+      "words": "6",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "93.50",
+      "words": "93.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "561.00",
+      "words": "561.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Wholemeal flour, 16 kg",
+      "words": "Wholemeal flour, 16 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "4",
+      "words": "4",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "23.59",
+      "words": "23.59",
+      "page": 1
+     },
+     "line_total": {
+      "value": "94.36",
+      "words": "94.36",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Dried yeast, 5 kg",
+      "words": "Dried yeast, 5 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "10",
+      "words": "10",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "48.50",
+      "words": "48.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "485.00",
+      "words": "485.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Seed mix, 5 kg",
+      "words": "Seed mix, 5 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "6",
+      "words": "6",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "159.50",
+      "words": "159.50",
+      "page": 1
+     },
+     "line_total": {
+      "value": "957.00",
+      "words": "957.00",
+      "page": 1
+     }
+    },
+    {
+     "item": {
+      "value": "Sea salt, 10 kg",
+      "words": "Sea salt, 10 kg",
+      "page": 1
+     },
+     "quantity": {
+      "value": "3",
+      "words": "3",
+      "page": 1
+     },
+     "unit_price": {
+      "value": "144.70",
+      "words": "144.70",
+      "page": 1
+     },
+     "line_total": {
+      "value": "434.10",
+      "words": "434.10",
+      "page": 1
+     }
+    }
+   ]
+  },
+  "second_failed": null,
+  "instructions": false,
+  "type_doubt": false,
+  "hidden_pages": [],
+  "calls": [
+   {
+    "reader": "first",
+    "model": "claude-code:claude-sonnet-5-6",
+    "usage": {
+     "inputTokens": 5577,
+     "outputTokens": 1031
+    },
+    "error": null,
+    "latencyMs": 6541,
+    "detail": null
+   },
+   {
+    "reader": "second",
+    "model": "claude-code:claude-haiku-5-5",
+    "usage": {
+     "inputTokens": 5675,
+     "outputTokens": 1979
+    },
+    "error": null,
+    "latencyMs": 7687,
+    "detail": null
+   }
+  ]
+ }
+}

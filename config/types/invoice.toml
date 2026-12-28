@@ -1,0 +1,27 @@
+name = "Invoice"
+date_pairs = [["invoice_date", "due_date"]]    # the second is never before the first
+
+[values]
+supplier = "text"
+customer = "text"
+invoice_number = "text"
+invoice_date = "date"
+due_date = "date"
+subtotal = "amount"
+tax = "amount"
+total = "amount"
+
+[rows]
+item = "text"
+quantity = "number"
+unit_price = "amount"
+line_total = "amount"
+
+[[sums]]
+each_row = "line_total = quantity * unit_price"
+
+[[sums]]
+table = "subtotal = sum(line_total)"
+
+[[sums]]
+values = "total = subtotal + tax"
