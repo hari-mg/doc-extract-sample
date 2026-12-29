@@ -7,8 +7,8 @@ WEB = Path(__file__).resolve().parents[1] / "web"
 # one file for each family, holding every weight between the two numbers
 FACES = {"Host Grotesk": (400, 800), "Atkinson Hyperlegible Next": (500, 800)}
 
-# the one outside address on the page: a link a visitor may press, which loads nothing by itself
-OWN_LINK = '<a href="https://hariharanmohan.com/samples/doc-extract/">'
+# the outside addresses on the page, each written out: links a visitor may press, which load nothing by themselves
+LINKS = ('<a href="https://hariharanmohan.com/samples/doc-extract/">', '<a href="https://github.com/hari-mg/doc-extract-sample">')
 
 
 def faces():
@@ -23,7 +23,9 @@ def faces():
 class Fonts(unittest.TestCase):
     def test_the_page_asks_no_other_host_for_anything(self):
         for name in ("index.html", "app.css", "app.js", "export.js"):
-            text = (WEB / name).read_text().replace(OWN_LINK, "<a>")
+            text = (WEB / name).read_text()
+            for link in LINKS:
+                text = text.replace(link, "<a>")
             with self.subTest(file=name):
                 self.assertEqual(re.findall(r"fonts\.g\w+\.com", text), [])
                 self.assertEqual(re.findall(r"""(?:src|href)=["']https?://|url\(["']?https?://|@import""", text), [])

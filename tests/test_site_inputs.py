@@ -274,6 +274,14 @@ class ReleaseReport(unittest.TestCase):
         self.assertIn("believed unless a check in the code stops it", meaning)
         self.assertIn("would send far more scanned values to a person", meaning)
 
+    def test_the_second_reader_taken_away_is_given_for_the_published_run(self):
+        published, demo = self.release()["runs"]
+        removed = published["measures"]["with_second_reader_removed"]
+        figures = json.loads((HELDOUT / "figures.json").read_text(encoding="utf-8"))["no_second_reader"]
+        self.assertEqual((removed["values_sent_to_a_person"], removed["wrong_values_marked_sure"],
+                          removed["table_values_sent_to_a_person"]),
+                         (figures["need_person"], figures["wrong_sure"], figures["table"]["need_person"]))
+
     def test_a_missed_error_would_fail_its_mark(self):
         report, figures, notes, key, demo = self.inputs()
         report["missed"] = [{"id": "h001", "run": 1, "place": "bank"}]
@@ -335,6 +343,10 @@ class WhatBroke(unittest.TestCase):
         for said in (f"{report['values']['right']} of {report['values']['total']}",
                      f"{figures['without_second']['need_person']}", f"{report['values']['need_person']}"):
             self.assertIn(said, text)
+        practice = json.loads((ROOT / "testset" / "runs" / "dev" / "figures.json").read_text(encoding="utf-8"))
+        self.assertIn(f"| Held-out | {report['values']['need_person']} | {figures['no_second_reader']['need_person']} "
+                      f"| {figures['without_second']['need_person']} | 0 |", text)
+        self.assertIn(f"| {practice['no_second_reader']['need_person']} | {practice['without_second']['need_person']} | 0 |", text)
 
     def test_it_is_said_to_be_made_up_and_is_plain(self):
         text = read(BROKE)

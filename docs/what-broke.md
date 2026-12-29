@@ -6,16 +6,19 @@ Sample project, made-up data. The documents, names and figures are all made up.
 
 On the held-out set, read once, each document three times: 492 of 495 values right before a person looks, and no wrong value marked Sure. The 3 not right are dates that can be read two ways, each sent to a person.
 
-**With the two Claude models, on both test sets the second reading stopped no wrong value** that the checks in code would have let through. Measured that way, it did send more values to a person.
+**With the two Claude models, on both test sets the second reading stopped no wrong value** that the checks in code would have let through. What it does save is a person's work, and how much depends on what it is held against.
 
-"Without it" is counted from the saved readings: one reading, believed unless a check in the code stops it. It is not how the demo works with one reader. As built, a value from a scan is only Sure with a second matching reading or a sum that proves it, so taking the second reader out would send far more to a person, not less.
+Both comparisons are counted from the saved readings:
 
-| Set | Single values to a person, without the second reading | With it | Wrong but sure, either way |
-| --- | --- | --- | --- |
-| Held-out | 25 | 38 | 0 |
-| Practice | 15 | 33 | 0 |
+- **Second reader removed** is how the demo works with one model: a value is then Sure only if a sum or the words on the page prove it.
+- **One reading trusted** is one reading, believed unless a check in the code stops it. It is a usual way to test a second checker, and the demo does not work this way.
 
-In the held-out tables, over the three readings, it was 246 table values to a person without it and 255 with it. It stays because `SPEC.md` names mistakes that code cannot see, such as two figures swapped or a supplier taken for the customer. Neither test set showed it catching one.
+| Set | Single values to a person, with both | Second reader removed | One reading trusted | Wrong but sure, all three |
+| --- | --- | --- | --- | --- |
+| Held-out | 38 | 215 | 25 | 0 |
+| Practice | 33 | 144 | 15 | 0 |
+
+In the held-out tables, over the three readings, it was 255 table values to a person with both, 1,017 with the second reader removed and 246 with one reading trusted. It stays because `SPEC.md` names mistakes that code cannot see, such as two figures swapped or a supplier taken for the customer. Neither test set showed it catching one.
 
 ## What broke
 

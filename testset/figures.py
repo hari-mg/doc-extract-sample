@@ -155,10 +155,9 @@ def main(args):
            "without_second": {"wrong_sure": len({(m["id"], m["place"]) for m in without["missed"]}),
                               "need_person": without["values"]["need_person"], "table": table_values(documents, alone),
                               "missed": without["missed"]}}
-    if given.demo:  # the published run's file stays as it was made
-        single = count(only)
-        out["no_second_reader"] = {"wrong_sure": len({(m["id"], m["place"]) for m in single["missed"]}),
-                                   "need_person": single["values"]["need_person"]}
+    single = count(only)
+    out["no_second_reader"] = {"wrong_sure": len({(m["id"], m["place"]) for m in single["missed"]}),
+                               "need_person": single["values"]["need_person"], "table": table_values(documents, only)}
     (folder / "figures.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(json.dumps({**out, "without_second": {**out["without_second"], "missed": without["missed"][:40]}}, ensure_ascii=False, indent=1))
 

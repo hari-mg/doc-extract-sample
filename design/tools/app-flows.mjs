@@ -211,21 +211,26 @@ has("those sent to a person are beside it", await text(".rep .first"), `${v.need
 for (const [what, said] of [["values right", `${v.right} of ${v.total} (99.4%)`], ["blanks left blank", `${run.planted_blank.kept} of ${run.planted_blank.total}`],
   ["whole documents", `${run.whole.all_right} of ${run.whole.documents}`], ["no person", `${run.whole.no_person} of ${run.whole.documents}`],
   ["rows", `${run.rows.found} of ${run.rows.in_key} (322 rows, each read 3 times)`], ["cost", "US$2.31"], ["time", "16 minutes"],
-  ["who read", "Claude Sonnet 5.6, with Claude Haiku 5.5"], ["without the second reading", `Single values sent to a person ${v.need_person} ${extra.without_second.need_person}`],
-  ["table values both ways", `Table values sent to a person, over 3 readings ${extra.table.need_person} ${extra.without_second.table.need_person}`],
+  ["who read", "Claude Sonnet 5.6, with Claude Haiku 5.5"], ["the three ways", "With both Second reader removed One reading trusted"],
+  ["wrong and sure, three ways", `Wrong but sure ${run.missed.length} ${extra.no_second_reader.wrong_sure} ${extra.without_second.wrong_sure}`],
+  ["without the second reading", `Single values sent to a person ${v.need_person} ${extra.no_second_reader.need_person} ${extra.without_second.need_person}`],
+  ["table values three ways", `Table values sent to a person, over 3 readings ${extra.table.need_person} ${extra.no_second_reader.table.need_person} ${extra.without_second.table.need_person}`],
+  ["what removed means", "Second reader removed is how this works with one model: a value is then sure only if a sum or the words on the page prove it."],
   ["table values beside the headline", `and so did ${extra.table.need_person} of the 3,864 table values, counted over 3 readings`],
   ["rows asked about", `${run.rows.asked} times, over 3 readings`], ["what was obeyed", "Instructions inside a document obeyed None 0 of 3"],
   ["how the misses went", "1 read wrong and 2 left empty"], ["files set aside", `${run.set_aside.due} more files`],
   ["how it was timed", "read one after another"], ["spot checks", "spot checks apart"], ["today's count", "give 493 of 495"],
   ["when", "Run on 26 Dec 2026, 00:35"],
-  ["what the comparison means", "one reading, believed unless a check in the code stops it"], ["which models the live demo reads with", "The live demo reads with Gemma 4, a free model, and Claude Haiku 5.5. That pair read the same test once, with its results above."],
+  ["what the comparison means", "One reading trusted is one reading, believed unless a check in the code stops it. The system does not work this way."], ["which models the live demo reads with", "The live demo reads with Gemma 4, a free model, and Claude Haiku 5.5. That pair read the same test once, with its results above."],
   ["the change since", "One date rule was changed after the published run"], ["the values not right", "3 values were not right before a person looked"],
   ["both ways dates", "All 3 were dates that can be read two ways"]]) has(`report: ${what}`, sheet, said);
 has("report: the answer comes first", await text(".rep .intro"),
   `${v.right} of ${v.total} values were right before anyone looked, and ${run.whole.no_person} of ${run.whole.documents} documents needed no person.`);
 for (const said of ["Each wrong value", "Layout seen while tuning", "New layout", "Tick between two boxes Left blank, needs a check",
   "It stays for what the checks in code cannot see, such as two figures swapped, or a supplier taken for the customer."]) has("report: said", sheet, said);
-for (const gone of ["Every one of them", "Never seen", "Not run", "has not been run"]) is(`report: ${gone} is gone`, sheet.includes(gone), false);
+for (const gone of ["Every one of them", "Never seen", "Not run", "has not been run", "once it is open"]) is(`report: ${gone} is gone`, sheet.includes(gone), false);
+is("report: the public code is linked", await page.locator('.rep a[href="https://github.com/hari-mg/doc-extract-sample"]').count(), 1);
+is("and in the page's own ink, not the browser's link blue", await page.locator('.rep a[href$="doc-extract-sample"]').evaluate((a) => getComputedStyle(a).color === getComputedStyle(a.parentElement).color), true);
 /* the demo's own two models, beside the published pair: every figure from their saved run */
 const demo = JSON.parse(await readFile(new URL("../../testset/runs/heldout-demo/report.json", import.meta.url)));
 const demoExtra = JSON.parse(await readFile(new URL("../../testset/runs/heldout-demo/figures.json", import.meta.url)));

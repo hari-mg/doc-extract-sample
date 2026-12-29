@@ -417,6 +417,10 @@
  },
  "no_second_reader": {
   "wrong_sure": 3,
-  "need_person": 225
+  "need_person": 225,
+  "table": {
+   "cells": 1296,
+   "need_person": 376
+  }
  }
 }

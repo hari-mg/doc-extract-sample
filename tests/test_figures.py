@@ -133,6 +133,13 @@ class TheHeldOutFigures(unittest.TestCase):
         self.assertEqual((with_it["cells"], without["cells"]), (cells, cells))
         self.assertGreaterEqual(with_it["need_person"], without["need_person"])
 
+    def test_the_second_reader_taken_away_is_counted_beside_them(self):
+        values, cells = self.report["values"], self.report["rows"]["cells"]
+        removed = self.figures["no_second_reader"]
+        self.assertEqual((removed["wrong_sure"], removed["need_person"], removed["table"]["cells"]), (0, 215, cells))
+        self.assertGreater(removed["need_person"], values["need_person"])
+        self.assertGreater(removed["table"]["need_person"], self.figures["table"]["need_person"])
+
     def test_it_names_who_read_and_when(self):
         self.assertEqual(self.figures["readers"], ["claude-code:claude-sonnet-5-6", "claude-code:claude-haiku-5-5"])
         self.assertTrue(self.figures["read_at"].startswith("2026-12-25T"), self.figures["read_at"])

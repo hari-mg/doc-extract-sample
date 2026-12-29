@@ -85,6 +85,12 @@
      "more_than_one": "3 of 3",
      "handwriting": "3 of 3"
     },
+    "with_second_reader_removed": {
+     "meaning": "Counted from the saved readings: the second reader taken away, as the demo runs with one model. A value is then Sure only if a sum or the words on the page prove it.",
+     "wrong_values_marked_sure": 0,
+     "values_sent_to_a_person": 215,
+     "table_values_sent_to_a_person": 1017
+    },
     "without_second_reading": {
      "meaning": "Counted from the saved readings: one reading, believed unless a check in the code stops it. The demo as built believes a scanned value only with a second reading or a sum, so one reader there would send far more scanned values to a person.",
      "wrong_values_marked_sure": 0,
@@ -177,6 +183,12 @@
      "o_zero": "3 of 3",
      "more_than_one": "3 of 3",
      "handwriting": "3 of 3"
+    },
+    "with_second_reader_removed": {
+     "meaning": "Counted from the saved readings: the second reader taken away, as the demo runs with one model. A value is then Sure only if a sum or the words on the page prove it.",
+     "wrong_values_marked_sure": 3,
+     "values_sent_to_a_person": 225,
+     "table_values_sent_to_a_person": 376
     },
     "without_second_reading": {
      "meaning": "Counted from the saved readings: one reading, believed unless a check in the code stops it. The demo as built believes a scanned value only with a second reading or a sum, so one reader there would send far more scanned values to a person.",

@@ -21,6 +21,8 @@ OURS = ("Both readers had it right. A date rule of ours, changed since, swapped 
 ALONE = ("Counted from the saved readings: one reading, believed unless a check in the code stops it. The demo as built "
          "believes a scanned value only with a second reading or a sum, so one reader there would send far more scanned "
          "values to a person.")
+REMOVED = ("Counted from the saved readings: the second reader taken away, as the demo runs with one model. A value is then "
+           "Sure only if a sum or the words on the page prove it.")
 
 
 def stop(what):
@@ -108,6 +110,10 @@ def measured(report, figures, not_obeyed=()):
         "files_set_aside": of(aside["done"], aside["due"]),
         "planted_instructions_flagged": of(told["flagged"], told["documents"]),
         "planted_cases": {name: of(done, total) for name, (done, total) in figures["cases"].items()},
+        "with_second_reader_removed": {"meaning": REMOVED,
+                                       "wrong_values_marked_sure": figures["no_second_reader"]["wrong_sure"],
+                                       "values_sent_to_a_person": figures["no_second_reader"]["need_person"],
+                                       "table_values_sent_to_a_person": figures["no_second_reader"]["table"]["need_person"]},
         "without_second_reading": {"meaning": ALONE, "wrong_values_marked_sure": alone["wrong_sure"],
                                    "values_sent_to_a_person": alone["need_person"],
                                    "table_values_sent_to_a_person": alone["table"]["need_person"]},

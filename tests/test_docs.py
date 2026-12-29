@@ -208,6 +208,13 @@ class TheFigures(unittest.TestCase):
                 self.assertIn(said, readme)
         self.assertNotIn("these figures are not about it", readme)
 
+    def test_it_says_what_the_second_reader_taken_away_would_do(self):
+        folder = "testset/runs/heldout"
+        removed = json.loads(text(f"{folder}/figures.json"))["no_second_reader"]["need_person"]
+        values = json.loads(text(f"{folder}/report.json"))["values"]
+        self.assertIn(f"{removed} of the {values['total']} single values would go to a person instead of {values['need_person']}",
+                      " ".join(text("README.md").split()))
+
     def test_no_other_count_or_share_is_written(self):
         wanted = figures()
         for name in DOCS:
@@ -287,6 +294,15 @@ class TheListingDrafts(unittest.TestCase):
             with self.subTest(picture):
                 self.assertTrue((ROOT / "docs" / "shots" / picture).is_file())
                 self.assertTrue(said.endswith("(Sample project, made-up data.)"), said)
+
+    def test_the_upwork_entry_fits_upworks_limits(self):
+        """A title of 70, a description of 600 and five skills (Upwork's help article, 2026-12-28). A text of 935
+        characters was agreed before anyone counted. A line end is counted as two, to leave room."""
+        upwork = text("docs/upwork-captions.md").split("## Upwork portfolio item")[1].split("## Contra project")[0]
+        described = upwork.split("**Description:**")[1].split("**Skills**")[0].strip()
+        self.assertLessEqual(len(re.search(r"\*\*Title:\*\* (.+)", upwork).group(1)), 70)
+        self.assertLessEqual(len(described) + described.count("\n"), 600)
+        self.assertLessEqual(len(re.search(r"\*\*Skills\*\*[^:\n]*:\*?\*?\s*(.+)", upwork).group(1).split(", ")), 5)
 
 
 class TheScreenPromisesWhatIsBuilt(unittest.TestCase):

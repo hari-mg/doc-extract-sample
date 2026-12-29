@@ -70,7 +70,7 @@ Read it with these limits:
 
 - The pages are made by a program and the scans are simulated. **Your documents will score differently**: label some of yours and run `score` (below).
 - The reader was written first, and the test documents by a helper told not to read its code.
-- On these pages, with the two Claude models, **the second reading stopped no wrong value** that the code checks would have let through, and it sent more single values to a person (38 against 25 without it). The pages are clean and made up; what it is worth on real scans is not measured.
+- On these pages, with the two Claude models, **the second reading stopped no wrong value** that the code checks would have let through, yet it saved a person much work: with the second reader removed, as the system runs with one model, 215 of the 495 single values would go to a person instead of 38. Against one reading simply trusted, which the system does not do, it sent more (38 against 25). The pages are clean and made up; what it is worth on real scans is not measured.
 - One date rule was changed after the run, so today's code **will not reproduce** the report exactly from the saved readings. (The report's `made_with_the_code_here: true` was so on the day of the run.)
 
 **The live demo's own two models** (Gemma 4 first, a free model; Claude Haiku 5.5 second) read the same pages once each, and did less well: 464 of 495 single values right, 3 wrong values marked Sure, 6 of 9 meant-blank values left blank. With no second reader at all, 225 of the 495 values would go to a person instead of 52, and 3 wrong values would be marked Sure, as many as with it (not all the same ones). Source: `testset/runs/heldout-demo/report.json` and `testset/runs/heldout-demo/figures.json`.

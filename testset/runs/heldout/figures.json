@@ -89,5 +89,13 @@
    "need_person": 246
   },
   "missed": []
+ },
+ "no_second_reader": {
+  "wrong_sure": 0,
+  "need_person": 215,
+  "table": {
+   "cells": 3864,
+   "need_person": 1017
+  }
  }
 }

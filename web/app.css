@@ -331,6 +331,9 @@ header .th{margin-inline-end:-12px}
 @media(max-width:999px){.iv th{white-space:normal}}
 @media(max-width:479px){.iv td:last-child{grid-row:3;grid-column:1/-1}.iv .ch{grid-row:4}}
 .rep table.sm thead th{white-space:nowrap}
+.rep a{color:inherit;text-underline-offset:3px}
+.rep table.sm.adds thead th{white-space:normal;vertical-align:bottom}
+.rep .scroll+.note+.note{margin-top:10px}
 .stk tr{padding-block:12px 4px}
 
 /* after the fresh review of the full look, 2026-12-23 */
