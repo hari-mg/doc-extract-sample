@@ -71,7 +71,7 @@ Read it with these limits:
 - The pages are made by a program and the scans are simulated. **Your documents will score differently**: label some of yours and run `score` (below).
 - The reader was written first, and the test documents by a helper told not to read its code.
 - On these pages, with the two Claude models, **the second reading stopped no wrong value** that the code checks would have let through, yet it saved a person much work: with the second reader removed, as the system runs with one model, 215 of the 495 single values would go to a person instead of 38. Against one reading simply trusted, which the system does not do, it sent more (38 against 25). The pages are clean and made up; what it is worth on real scans is not measured.
-- One date rule was changed after the run, so today's code **will not reproduce** the report exactly from the saved readings. (The report's `made_with_the_code_here: true` was so on the day of the run.)
+- One date rule was changed after the run. The recount below uses the rule of that day for that run, so it gives the published figures; with today's rule the same readings count 493 of 495.
 
 **The live demo's own two models** (Gemma 4 first, a free model; Claude Haiku 5.5 second) read the same pages once each, and did less well: 464 of 495 single values right, 3 wrong values marked Sure, 6 of 9 meant-blank values left blank. With no second reader at all, 225 of the 495 values would go to a person instead of 52, and 3 wrong values would be marked Sure, as many as with it (not all the same ones). Source: `testset/runs/heldout-demo/report.json` and `testset/runs/heldout-demo/figures.json`.
 
@@ -93,9 +93,20 @@ Stand-ins answer for the models.
 .venv/bin/python -B -m unittest discover -s tests
 ```
 
-About 990 tests; about 9 minutes on the Mac they were written on.
+About 1,020 tests; about 9 minutes on the Mac they were written on.
 
 The suite needs Node, because it checks that the Python and browser exporters write the same files. The screen tests skip without a browser driver, which the repo does not include, and the tests of the built container are off by default.
+
+### Count the published figures again, with no account
+
+Every reading is saved, so no model is called. Each command takes under a minute:
+
+```
+.venv/bin/python -B testset/report.py heldout
+.venv/bin/python -B testset/figures.py heldout
+```
+
+The first counts the results table above; the second, what the second reader was worth. They write over `testset/runs/heldout/report.json` and `testset/runs/heldout/figures.json`, and `git diff` then shows one line changed: `made_with_the_code_here`, which was true on the day of the run. Add `--demo` for the live demo's two models. Add `--todays-rule` to the first to count with today's date rule; that writes nothing.
 
 ### See the review screen, with no account
 

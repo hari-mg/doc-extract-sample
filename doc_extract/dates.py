@@ -130,6 +130,15 @@ def _clues(kind, first, second, shown):
     return clues
 
 
+def winning(clues, pointed, client_order):
+    """The order the unclear dates are read in, or None. clues are the orders the document's own dates vouch for.
+    pointed are the orders any of its dates only fits: one that fits the other order alone stops an order winning,
+    even when it is not sure enough to be a clue."""
+    if not clues:
+        return client_order
+    return next(iter(clues)) if len(clues) == 1 and pointed <= clues else None
+
+
 def settle(kind, first, second=None, client_order=None, shown=None):
     """Work out the dates of one document.
 
@@ -146,10 +155,9 @@ def settle(kind, first, second=None, client_order=None, shown=None):
         b = {key: cell for key, cell in b.items() if key[0] == "values"}
 
     clues = _clues(kind, a, b, shown)
-    # A date that only fits the other order stops one winning, even when it is not sure enough to be a clue.
     pointed = {order for reading in (a, b) if reading for key, cell in reading.items() if shape_of(kind, key) == "date"
                for stands in [_stands(cell)] if len(stands) == 1 for order in stands}
-    order = client_order if not clues else next(iter(clues)) if len(clues) == 1 and pointed <= clues else None
+    order = winning(clues, pointed, client_order)
 
     unclear, contradicted = set(), set()
     for reading in (first, second):

@@ -3,6 +3,9 @@ is what the product shows before any person looks. No model is called, and a doc
 is refused.
 
 .venv/bin/python -B testset/report.py dev [--runs 3]
+
+The published run is counted with the date rule of its day (date_rule.py). With --todays-rule it is counted with the
+rule the product has now, and shown only: report.json is left as it is.
 """
 import argparse
 import hashlib
@@ -17,6 +20,7 @@ sys.path.insert(0, str(HERE))
 from doc_extract import checks, pages, reader  # noqa: E402
 from doc_extract.score import most_missed, score, share_range  # noqa: E402
 from doc_extract.values import squash, tidy  # noqa: E402
+import date_rule  # noqa: E402
 import run  # noqa: E402
 
 SEEN = (1, 2)  # the layouts the development set holds; 3 and 4 are only in the held-out set
@@ -214,10 +218,11 @@ def main(args):
     parser.add_argument("set", choices=("dev", "heldout"))
     parser.add_argument("--runs", type=int)
     parser.add_argument("--demo", action="store_true")
+    parser.add_argument("--todays-rule", action="store_true")
     given = parser.parse_args(args)
     saved, readers, given.runs = which(given.set, given.demo, given.runs)
     documents = json.loads((HERE / given.set / "key.json").read_text(encoding="utf-8"))["documents"]
-    kinds, readings, records, files = run.types(), {}, [], {}
+    kinds, readings, records, files, pieces = run.types(), {}, [], {}, {}
     for d in documents:
         found = [saved / f"{d['id']}-{n}.json" for n in range(1, given.runs + 1)]
         found = [json.loads(path.read_text(encoding="utf-8")) for path in found if path.exists()]
@@ -226,17 +231,20 @@ def main(args):
         data = (HERE / given.set / d["file"]).read_bytes()
         files[d["id"]] = hashlib.sha256(data).hexdigest()
         records += [(d["id"], record) for record in found]
-        prepared = pages.prepare(data)
-        readings[d["id"]] = [{"document": reader.document(d["id"], prepared, kinds, record["found"]),
-                              "seconds": record["seconds"], "calls": record["found"]["calls"]} for record in found]
+        pieces[d["id"]] = pages.prepare(data), found
     codes = refuse(records, files, readers)
+    with date_rule.as_run(() if given.todays_rule else codes):
+        for id, (prepared, found) in pieces.items():
+            readings[id] = [{"document": reader.document(id, prepared, kinds, record["found"]),
+                             "seconds": record["seconds"], "calls": record["found"]["calls"]} for record in found]
     late = saved / "timeouts.jsonl"
     discarded = [json.loads(line) for line in late.read_text(encoding="utf-8").splitlines()] if late.exists() else []
     with open(HERE.parent / "config" / "settings.toml", "rb") as handle:
         prices = tomllib.load(handle)["report"]["usd_per_million"]
     out = measure(documents, readings, kinds, prices, runs=given.runs, discarded=discarded)
     out["made_with_the_code_here"] = codes == {run.made_with()}
-    (saved / "report.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    if not given.todays_rule:
+        (saved / "report.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(json.dumps(out, ensure_ascii=False, indent=1))
 
 

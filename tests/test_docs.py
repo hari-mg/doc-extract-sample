@@ -89,7 +89,8 @@ def figures():
     demo = demo_report()
     counts += [(demo["values"]["right"], demo["values"]["total"]),
                (demo_figures()["no_second_reader"]["need_person"], demo["values"]["total"]),
-               (demo["planted_blank"]["kept"], demo["planted_blank"]["total"])]
+               (demo["planted_blank"]["kept"], demo["planted_blank"]["total"]),
+               (493, 495)]  # with today's date rule: counted by tests/test_recount.py
     return {"counts": {f"{right} of {total}" for right, total in counts},
             "shares": {percent(values["right"] / values["total"]), percent(values["range"][0]),
                        percent(values["range"][1]), percent(values["most_missed"])},
@@ -223,9 +224,13 @@ class TheFigures(unittest.TestCase):
                 self.assertEqual(sorted(set(re.findall(r"\b\d+ of \d+\b", source)) - wanted["counts"]), [])
                 self.assertEqual(sorted(set(re.findall(r"\d+(?:\.\d+)?%", source)) - wanted["shares"] - {"95%"}), [])
 
-    def test_it_does_not_say_the_code_here_makes_the_report_again(self):
-        readme = text("README.md").lower()
-        self.assertIn("will not reproduce", readme)
+    def test_it_says_how_to_count_the_figures_again_and_which_date_rule_is_used(self):
+        readme = text("README.md")
+        for said in ("testset/report.py heldout\n", "testset/figures.py heldout\n", "--todays-rule",
+                     "made_with_the_code_here", "with today's rule the same readings count 493 of 495"):
+            with self.subTest(said):
+                self.assertIn(said, readme)
+        self.assertNotIn("will not reproduce", readme)
 
 
 class NothingPrivate(unittest.TestCase):

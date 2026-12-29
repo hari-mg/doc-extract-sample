@@ -1,7 +1,7 @@
 """The figures the report screen needs beyond report.json: how each planted case went, and the same saved readings
 with no second reading. No model is called. They are written to testset/runs/<set>/figures.json, and only when the
-code here counts report.json again exactly, so both belong to one run. After a later change to the checks, run this
-from the commit that made report.json.
+code here counts report.json again exactly, so both belong to one run. The published run is counted with the date rule
+of its day (date_rule.py).
 
 .venv/bin/python -B testset/figures.py heldout
 """
@@ -16,6 +16,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
 sys.path.insert(0, str(HERE))
 from doc_extract import checks, pages, reader  # noqa: E402
+import date_rule  # noqa: E402
 import make_sets  # noqa: E402
 import report  # noqa: E402
 import run  # noqa: E402
@@ -125,21 +126,20 @@ def main(args):
     folder, readers, given.runs = report.which(given.set, given.demo, given.runs)
     documents = json.loads((HERE / given.set / "key.json").read_text(encoding="utf-8"))["documents"]
     kinds = run.types()
-    readings, alone, only, records, files = {}, {}, {}, [], {}
+    readings, alone, only, records, files, pieces = {}, {}, {}, [], {}, {}
     for d in documents:
         saved = [json.loads((folder / f"{d['id']}-{n}.json").read_text(encoding="utf-8")) for n in range(1, given.runs + 1)]
         data = (HERE / given.set / d["file"]).read_bytes()
         files[d["id"]] = hashlib.sha256(data).hexdigest()
         records += [(d["id"], record) for record in saved]
-        prepared = pages.prepare(data)
-        shape = lambda found: reader.document(d["id"], prepared, kinds, found)
-        readings[d["id"]] = [{"document": shape(r["found"]), "seconds": r["seconds"], "calls": r["found"]["calls"]}
-                             for r in saved]
-        alone[d["id"]] = [{**one, "document": shape(one_reading(r["found"]))}
-                          for one, r in zip(readings[d["id"]], saved)]
-        only[d["id"]] = [{**one, "document": shape(no_second_reader(r["found"]))}
-                         for one, r in zip(readings[d["id"]], saved)]
-    report.refuse(records, files, readers)
+        pieces[d["id"]] = pages.prepare(data), saved
+    with date_rule.as_run(report.refuse(records, files, readers)):
+        for id, (prepared, saved) in pieces.items():
+            shape = lambda found: reader.document(id, prepared, kinds, found)
+            readings[id] = [{"document": shape(r["found"]), "seconds": r["seconds"], "calls": r["found"]["calls"]}
+                            for r in saved]
+            alone[id] = [{**one, "document": shape(one_reading(r["found"]))} for one, r in zip(readings[id], saved)]
+            only[id] = [{**one, "document": shape(no_second_reader(r["found"]))} for one, r in zip(readings[id], saved)]
     late = folder / "timeouts.jsonl"
     discarded = [json.loads(line) for line in late.read_text(encoding="utf-8").splitlines()] if late.exists() else []
     with open(HERE.parent / "config" / "settings.toml", "rb") as handle:
